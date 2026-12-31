@@ -1,0 +1,5 @@
+weight,winner,tolerance,verdict,upper_bound_pct,held_out_regret_pct,held_out_best,verdict_agrees_with_held_out
+W1 Black defendants,logit 7,0.05,certified,4.1,0.0,logit 7,yes
+"W2 Black, did not reoffend",logit 7,0.05,undetermined,17.0,3.2,tree 3,
+"W3 white, reoffended",logit 7,0.05,undetermined,54.8,38.9,COMPAS,
+W4 did not reoffend,logit 7,0.05,undetermined,12.9,4.7,tree 3,

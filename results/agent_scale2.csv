@@ -1,0 +1,28 @@
+row,K,n_bench,deployment,rr_table,rr_ucb,c05,c10,c20,x05,x10,x20
+"a: 24 agents, 2,294 tasks",24,2294,django alone,0.0,0.0,1,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,pytest alone,0.0,0.07980459475838574,0,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,scikit-learn alone,0.0,0.08828738490347998,0,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,sphinx alone,0.0,0.0,1,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,sympy alone,0.0,0.052151229503279446,0,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,xarray alone,0.0,0.08446623641531281,0,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,repositories equally,0.0,0.0,1,1,1,0,0,0
+"a: 24 agents, 2,294 tasks",24,2294,all but django,0.0,0.0,1,1,1,0,0,0
+"b: 24 agents, Verified 500",24,500,django alone,0.0,0.17716072553947534,0,0,1,0,0,0
+"b: 24 agents, Verified 500",24,500,matplotlib alone,0.0,0.5103910133784446,0,0,0,0,0,0
+"b: 24 agents, Verified 500",24,500,pytest alone,0.0,1.0154909262391627,0,0,0,0,0,0
+"b: 24 agents, Verified 500",24,500,scikit-learn alone,0.0,1.168877386718985,0,0,0,0,0,0
+"b: 24 agents, Verified 500",24,500,sphinx alone,0.0,1.3203141033659846,0,0,0,0,0,0
+"b: 24 agents, Verified 500",24,500,sympy alone,0.0,0.7374398868508948,0,0,0,0,0,0
+"b: 24 agents, Verified 500",24,500,xarray alone,0.0,0.9089375636116187,0,0,0,0,0,0
+"b: 24 agents, Verified 500",24,500,repositories equally,0.0,0.291997968100155,0,0,0,0,0,0
+"b: 24 agents, Verified 500",24,500,all but django,0.0,0.0,1,1,1,0,0,0
+"b: 173 agents, Verified 500",173,500,django alone,0.0,0.7632821264655058,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,matplotlib alone,0.0,1.6916789372321401,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,pytest alone,0.0,2.350818468695149,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,scikit-learn alone,0.1502403846153846,2.0761330193933647,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,sphinx alone,0.3277972027972028,2.781290390033001,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,sympy alone,0.06410256410256399,1.8022592023379274,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,xarray alone,0.2185314685314685,2.088107041255513,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,repositories equally,0.1854555349621136,1.9051612120865862,0,0,0,0,0,0
+"b: 173 agents, Verified 500",173,500,all but django,0.12510723477266228,0.9951811750420858,0,0,0,0,0,0

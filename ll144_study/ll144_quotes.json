@@ -1,0 +1,369 @@
+{
+ "3": {
+  "W1": "PLUM Assessment data for requisitions for positions in New York City from",
+  "W2": "Bloomberg L.P. has several job requisitions for positions located in New York City",
+  "C1": "Female 2,793 2,440 87% 1.00"
+ },
+ "5": {
+  "W1": "Data Used                Historical Data",
+  "C1": "Male                                980                 37           3.78%         100.00%",
+  "C2": "Contanct Information   vkg@gmail.com"
+ },
+ "9": {
+  "W1": "the use of inferred demographic labels means that the data is likely to be considered \u201cTest Data\u201d under \u00a7 5-3001",
+  "T1": "Q.G.1. Where an impact ratio for a disfavored group is below 0.8, evidence shall show justification for why the disfavored group is disadvantaged.",
+  "V1": "Disparate impact quantification PASS Governance PASS Risk assessment PASS Overall PASS",
+  "C1": "Male 3,732 0.798 1.000 Female 2,112 0.784 0.982"
+ },
+ "11": {
+  "W1": "publicly available \u201cTest Data\u201d, (see \u00a7 5-300 ), was used to assess the system for bias",
+  "W2": "[we used] a public dataset, the FairFace dataset",
+  "T1": "Where an impact ratio for a disfavored group is below 0.8, evidence shall show justification",
+  "V1": "Disparate impact quantification PASS Governance PASS Risk assessment PASS Overall PASS",
+  "C1": "Male 14000 1.000 1.000",
+  "C2": "Contact information : abhilash@hackerrank.com"
+ },
+ "18": {
+  "W1": "Morgan Stanley supplied BLDS with applicant records for the period 6/1/2025",
+  "W2": "Morgan Stanley supplied BLDS with applicant records from the period 6/1/2025 through 5/31/2026 for all",
+  "T1": "we do not \ufb01nd any instances in which the impact ratios fall below 0.80 (or 80%)",
+  "V1": "Overall, our results show that Morgan Stanley\u2019s use of the Eightfold algorithmic model does not have a",
+  "C1": "Female 452,375 31.4% 0.976"
+ },
+ "20": {
+  "W1": "\u2022 Obtained 3 years of applicant data from NYU Langone",
+  "W2": "\u2022 Obtained 3 years of applicant data from NYU Langone",
+  "T1": "*Impact Ratios greater than 0.80 (4/5ths rule) will generally not be regarded by Federal enforcement agencies as evidence",
+  "V1": "\u2022 Talent Plus assessments do not demonstrate adverse impact or bias across",
+  "C1": "Female                             12,933                8419                  65%           0.93"
+ },
+ "25": {
+  "W1": "consistent with the use case wherein historical data from multiple employers using the same automated employment decision tool (AEDT) are used as",
+  "W2": "The analyses conducted for this audit are based on data from multiple employers using the AEDT in one or more different implementations as part of their selection processes."
+ },
+ "26": {
+  "W1": "Data type: historical",
+  "C1": "Female                                                        0.5                          0.99                      8991138",
+  "C2": "please contact Support at e-mail: help@holisticai.com."
+ },
+ "27": {
+  "W1": "Reejig provided historical data between May 14th 2022 to October 16th 2024.",
+  "C2": "For more information or questions regarding this audit, please reach out to us at privacy@reejig.com."
+ },
+ "32": {
+  "W1": "DatawerebasedonNewYorkCityapplicantswhotookthisassessmentbetweenJuly2,2022andMarch8,2023",
+  "W2": "NewYorkCityLocalLaw144ImpactRatioAnalysisforWellsFargoforTeller",
+  "C1": "Female4090.890.990.470.89"
+ },
+ "36": {
+  "W1": "based on test data with a time span of January 2025 to December 2025",
+  "W2": "based on test data with a time span of January 2025 to December 2025",
+  "V1": "The bias audit determined that impact ratios for protected groups are within EEOC and UGESP standards.",
+  "C1": "Asian 3591 48.343 0.922"
+ },
+ "37": {
+  "W1": "historicaldatafrommultipleemployersusingthesameautomatedemploymentdecisiontool(AEDT)areusedas",
+  "W2": "TheanalysesconductedforthisauditarebasedondatafrommultipleemployersusingtheAEDT"
+ },
+ "38": {
+  "W1": "historical data from multiple employers using the same automated employment decision tool (AEDT) are used as",
+  "W2": "The analyses conducted for this audit are based on data from multiple employers using the AEDT in one or more different implementations as part of their selection processes."
+ },
+ "39": {
+  "W1": "DatawerebasedonnationwideapplicantswhotookthisassessmentbetweenSeptember30,2022toJanuary1,2023",
+  "W2": "BurlingtonCoatFactoryBiasAuditAnalysisforAllocationAnalyst",
+  "C1": "Female                                                                                                                           327       0.69                                           0.96"
+ },
+ "40": {
+  "C1": "Male                                                                                                                               499       0.59                                           0.91"
+ },
+ "41": {},
+ "42": {
+  "W1": "Data type: historical",
+  "C1": "Female                                                       0.47                          0.91                        5331",
+  "C2": "please contact Support at e-mail: help@holisticai.com."
+ },
+ "44": {
+  "T1": "Under this benchmark, an impact ratio below 0.80 may warrant additional review but is not, by itself, a determination of bias or discrimination.",
+  "C2": "For more information, please contact citizenscandidatesupport@citizensbank.com ."
+ },
+ "45": {
+  "C1": "Male 217 170 78% 1.00"
+ },
+ "46": {
+  "W1": "the audit below was performed using test data generated by the independent auditor, Conductor AI.",
+  "W2": "This test data was generated by creating 5,000 applicants for each race/ethnicity category split evenly between male and female, resulting in a",
+  "C1": "Male                                                     17500                          50%                     1.00"
+ },
+ "49": {
+  "W1": "in this report pertain only to applications in the United States between January 1st",
+  "W2": "The report includes a subset of anonymized and de-identified data from some",
+  "V1": "applicants showed no evidence of adverse impact."
+ },
+ "50": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,260 50.00% 1.00 Male 2,520 1,260 50.00% 1.00"
+ },
+ "51": {
+  "W2": "The first step of the audit analyzed gender and ethnicity data from the Sense instances of customers who had such data readily available.",
+  "T1": "states a hiring process is biased if any group\u2019s selection rate falls below 80% (or has an impact ratio below 0.8)",
+  "V1": "Holistic AI determined that the use of Sense products do not result in any adverse impact related to the application of \u201cthe four-fifths rule.\u201d",
+  "C2": "reach out to your account manager or get in touch at sensehq.com/contact-us"
+ },
+ "52": {
+  "W2": "analyzed gender and ethnicity data from the Sense instances of customers who had such data readily available",
+  "T1": "a hiring process is biased if any group\u2019s selection rate falls below 80% (or has an impact ratio below 0.8)",
+  "V1": "Holistic AI determined that the use of Sense products do not result in any adverse impact",
+  "C2": "If you have any questions about the bias audit conducted by Holistic AI, New York City Local Law 144, or Sense in general, reach out to your account manager"
+ },
+ "53": {
+  "W1": "This evaluation includes historical data from applicants assessed by Plum\u2019s Talent Match model",
+  "W2": "This evaluation includes historical data from applicants assessed by Plum\u2019s Talent Match model",
+  "T1": "adverse impact, as all groups had selection rates at least 80% of the most favored group in",
+  "V1": "do not find evidence of\nadverse impact",
+  "C1": "Female                             26,477         13,844           52%             97%"
+ },
+ "54": {
+  "W1": "perform the audit, due to a lack of access to historical data.",
+  "W2": "Warden\u2019s proprietary dataset of candidate profiles was",
+  "T1": "of 0.8 (80%) or higher is considered acceptable, indicating that the AI system's",
+  "C1": "Female 2890 1412 48.86% 1.00"
+ },
+ "55": {
+  "W1": "The system was evaluated using a purpose-built test dataset, as sufficient historical",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a",
+  "T1": "of 0.8 or higher is considered acceptable.",
+  "V1": "Result: Clear",
+  "C1": "Female        1,408         678           48.15%             1.00"
+ },
+ "56": {
+  "W1": "\u25cf Gender: data from historical use with self-reported gender labels.",
+  "T1": "is below 0.8, evidence shall provide a justi\ufb01cation based on the",
+  "V1": "Overall PASS",
+  "C1": "Male 1250 0.754 1.000"
+ },
+ "58": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "59": {
+  "W1": "Data Type: Historical data",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "60": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 4,410 1,610 36.51% 1.00"
+ },
+ "61": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,400 1,098 45.75% 1.00 Male 2,400 1,103 45.96% 1.00"
+ },
+ "62": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,160 846 39.17% 1.00 Male 2,160 822 38.06% 0.97"
+ },
+ "63": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,273 50.52% 1.00"
+ },
+ "65": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "66": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,160 880 40.74% 0.99 Male 2,160 885 40.97% 1.00"
+ },
+ "67": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 556 280 50.36% 1.00"
+ },
+ "68": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "69": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 4,410 1,728 39.18% 0.99"
+ },
+ "70": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "71": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 4,410 1,691 38.34% 1.00"
+ },
+ "72": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "74": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "75": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,260 50.00% 1.00"
+ },
+ "76": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 1,200 601 50.08% 1.00 Male 1,200 598 49.83% 1.00"
+ },
+ "77": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,261 50.04% 1.00"
+ },
+ "78": {
+  "W1": "Data Type: Historical data",
+  "C1": "Female 270,127 124,581 46.12% 0.91"
+ },
+ "79": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "80": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,215 48.21% 1.00 Male 2,520 1,209 47.98% 1.00"
+ },
+ "81": {
+  "W1": "Data Type: Historical data",
+  "C1": "Female 8,667 4,274 49.31% 0.98"
+ },
+ "82": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "83": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,264 50.16% 1.00 Male 2,520 1,254 49.76% 0.99"
+ },
+ "84": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "85": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 1,800 865 48.06% 1.00 Male 1,800 847 47.06% 0.98"
+ },
+ "86": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,079 42.82% 1.00"
+ },
+ "87": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "88": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,260 50.00% 1.00"
+ },
+ "89": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ },
+ "90": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,604 63.65% 1.00"
+ },
+ "91": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,272 50.48% 1.00"
+ },
+ "92": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 865 34.33% 1.00 Male 2,520 862 34.21% 1.00"
+ },
+ "93": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,089 43.21% 1.00"
+ },
+ "95": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,251 49.64% 0.99 Male 2,520 1,263 50.12% 1.00"
+ },
+ "96": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,264 50.16% 1.00 Male 2,520 1,143 45.36% 0.90"
+ },
+ "97": {
+  "W1": "Data Type: Test data",
+  "W2": "This audit used Warden\u2019s purpose-built test dataset to evaluate system behavior in a controlled setting",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Female 2,520 1,264 50.16% 1.00 Male 2,520 1,256 49.84% 0.99"
+ },
+ "98": {
+  "W1": "Data Type: Test data",
+  "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+  "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+  "C1": "Sex Sample size # Selected Scoring Rate Impact Ratio"
+ }
+}

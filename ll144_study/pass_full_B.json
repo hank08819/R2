@@ -1,0 +1,454 @@
+[
+ {
+  "row": 5,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "yes",
+  "quotes": {
+   "W1": "Data Used                Historical Data",
+   "C1": "Male                                980                 37           3.78%         100.00%",
+   "C2": "Contanct Information   vkg@gmail.com"
+  },
+  "note": "W2: lists 'Employer Dover' and 'AEDT Purveyor Staya Inc., dba Dover' but never says whose applicants the 2,865 rows are; coded no. C2: yes on the auditor's contact email listed in the report header."
+ },
+ {
+  "row": 20,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "own",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "yes",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "• Obtained 3 years of applicant data from NYU Langone",
+   "W2": "• Obtained 3 years of applicant data from NYU Langone",
+   "T1": "• Used 4/5ths rule to evaluate subgroup differences for subgroups for",
+   "V1": "• Talent Plus assessments do not demonstrate adverse impact or bias across",
+   "C1": "Female                             12,933                8419                  65%           0.93"
+  },
+  "note": "W1: the word 'historical' is not used; coded yes because it states 3 years of applicant data (Nov. 2019 - Nov. 2022). Auditor not named."
+ },
+ {
+  "row": 26,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "yes",
+  "quotes": {
+   "W1": "Data type: historical",
+   "C1": "Female                                                        0.5                          0.99                      8991138",
+   "C2": "please contact Support at e-mail: help@holisticai.com."
+  },
+  "note": "W2: data 'provided by Plum', global, 22493 candidates each scored on 1014 assessments; does not say whether one or several employers. Counts are candidate x assessment sample sizes with scoring rate."
+ },
+ {
+  "row": 27,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "no",
+  "C2": "yes",
+  "quotes": {
+   "W1": "Reejig provided historical data between May 14th 2022 to October 16th 2024.",
+   "C2": "For more information or questions regarding this audit, please reach out to us at privacy@reejig.com."
+  },
+  "note": "W2: 67,198 candidates from Reejig, split by 'Position ID'; employer(s) not stated. C1: result tables sit behind a drop-down and are not in the text."
+ },
+ {
+  "row": 38,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "pooled",
+  "W3": "no",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "no",
+  "C2": "no",
+  "quotes": {
+   "W1": "historical data from multiple employers using the same automated employment decision tool (AEDT) are used as",
+   "W2": "The analyses conducted for this audit are based on data from multiple employers using the AEDT in one or more different implementations as part of their selection processes."
+  },
+  "note": "C1: gives applicants and selection rate per group, but the report says aggregated impact ratios cannot be computed from the tabled rates; coded no. S1: per-employer analyses were run but not reported."
+ },
+ {
+  "row": 45,
+  "data": "unstated",
+  "W1": "no",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "C1": "Male 217 170 78% 1.00"
+  },
+  "note": "W2: says Cigna audited 'its' tool but not whose applicants the counts are; coded no. OCR text with some garbled cells."
+ },
+ {
+  "row": 49,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "pooled",
+  "W3": "no",
+  "T1": "no",
+  "V1": "yes",
+  "V2": "no",
+  "S1": "no",
+  "C1": "no",
+  "C2": "no",
+  "quotes": {
+   "W1": "This dataset included Phenom customer hiring data",
+   "W2": "The report includes a subset of anonymized and de-identified data from some",
+   "V1": "applicants showed no evidence of adverse impact."
+  },
+  "note": "W1: 'historical' not used for the audit data; coded yes because it states real customer hiring data (applications in 2023). T1: chart label 'Minimum acceptable threshold' has no number in the text and 4/5ths is only mentioned; no. V2: says statistical tests were run but gives no test result; no. C1: results are in a linked appendix, not in text. C2: contact named only for contributing data."
+ },
+ {
+  "row": 51,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "pooled",
+  "W3": "no",
+  "T1": "yes",
+  "V1": "yes",
+  "V2": "no",
+  "S1": "no",
+  "C1": "no",
+  "C2": "yes",
+  "quotes": {
+   "W1": "The second step used Applicant Tracking System (ATS) data that was provided by customers who integrate with a number of our partners.",
+   "W2": "The first step of the audit analyzed gender and ethnicity data from the Sense instances of customers who had such data readily available.",
+   "T1": "states a hiring process is biased if any group’s selection rate falls below 80% (or has an impact ratio below 0.8)",
+   "V1": "Holistic AI determined that the use of Sense products do not result in any adverse impact related to the application of “the four-fifths rule.”",
+   "C2": "reach out to your account manager or get in touch at sensehq.com/contact-us"
+  },
+  "note": "W1: 'historical' not used and no period given; coded yes because it states real customer ATS data (same standard as r020, r049). C1: result tables are not in the text (blog post)."
+ },
+ {
+  "row": 53,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "yes",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "This evaluation includes historical data from applicants assessed by Plum’s Talent Match model",
+   "T1": "adverse impact, as all groups had selection rates at least 80% of the most favored group in",
+   "V1": "Test results based on the scoring methodology outlined in this report do not find evidence of",
+   "C1": "Female                             26,477         13,844           52%             97%"
+  },
+  "note": "W2: 'applicants assessed by Plum's Talent Match model'; likely several employers but not said, so coded no/unclear. V1 sentence continues on the next line with 'adverse impact'."
+ },
+ {
+  "row": 58,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 1,200 591 49.25% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 59,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Historical data",
+   "C1": "Female 109,216 91,356 83.65% 0.99"
+  },
+  "note": "W2: 'historical data from real candidates who were processed by the AI system'; employer(s) not stated. No threshold sentence in this report. Report says the AI does not score or rank candidates."
+ },
+ {
+  "row": 65,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 1,200 464 38.67% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 68,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,167 46.31% 0.99"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 70,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,160 1,090 50.46% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 72,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,181 46.87% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 74,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 989 39.25% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 79,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 429 17.02% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 82,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 4,410 2,175 49.32% 0.99"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 84,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,280 921 40.39% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 87,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 993 39.40% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 89,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 1,200 611 50.92% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ },
+ {
+  "row": 98,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "Warden's independent data set of real candidate profiles was used to perform the audit, due to a lack of access to historical data.",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 951 37.74% 1.00"
+  },
+  "note": "V1: threshold stated but no determination; report says it is not a 'compliance determination'."
+ }
+]

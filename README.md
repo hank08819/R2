@@ -232,7 +232,55 @@ Run `u63`, then `u64` on a GPU machine (`embed <gpu> <ngpu>` per GPU, then `proj
 `u87`. `u83` combines all three for the conditional-shift decomposition. The plans in
 `prereg/` were committed before any model of the corresponding case was fitted.
 
+## Additions for the revision (2026-12-31)
+
+Everything below is new in this update. Paths are relative to the repository root.
+
+**Machine-checked proofs.** `lean/AIGDT.lean` (Lean 4, toolchain in `lean/lean-toolchain`, with
+Mathlib) states and proves the propositions of the paper: six in full and three in part. The file
+header says which part of each is proved. `lean/compile_output_2026-12-31.txt` is the compiler
+output: 26 theorems, no error, no warning, no `sorry`, standard axioms only. To check, put the file
+in a Lake project that depends on Mathlib and run `lake env lean AIGDT.lean`.
+
+**Coding agents at benchmark scale.** Data: `data/leaderboards/swebench/full/` (published
+per-task results of the agents on the full SWE-bench test split), `task_repo.csv` (task and
+repository of the 2,294 tasks) and `raw.csv` (the Verified board).
+
+| Script | What it does | Writes (`results/`) |
+|---|---|---|
+| `code/u129_agent_scale.py` | 24 agents, five splits, benchmarks of 250, 500 and about 1,144 tasks, nine deployments | `agent_scale.csv` |
+| `code/u131_agent_scale2.py` | all 2,294 tasks as the benchmark; 173 against 24 agents on the 500 Verified tasks | `agent_scale2.csv` |
+| `code/u134_agent_candidates.py` | 6, 12 and 24 candidates on all 2,294 tasks | `agent_candidates.csv` |
+| `code/u135_agent_spectrum.py` | rank, stable rank and data entropy of the agent loss matrices | `agent_spectrum.csv` |
+| `code/u136_determinacy_data.py` | the index of the proposition on determinate verdicts, on the 405 cells of `u129` | `determinacy_data.csv` |
+| `code/u133_determinacy_check.py` | simulation that tries to break the same proposition (prints to the screen) | none |
+
+**Other new analyses.** `code/u130_verdicts_by_shift.py` counts determinate verdicts by size of
+shift (`verdicts_by_shift.csv`). `code/u132_weather_after_step4.py` follows the weather choices
+certified at step 2 to the end of the tree (`weather_after_step4.csv`,
+`weather_after_step4_regret.csv`); it reads `weather_problems.csv`, `weather_spot.csv` and
+`e2e_weather.csv` from the results archive. Each script states its protocol at the top, and the
+protocol was written before the run.
+
+**Simulated audit.** `audit_packet/` is what each of six AI agents, one per auditor role, received:
+`README.md`, `rerun.py`, `drt.py`, the public COMPAS file in `data/` and `record_as_issued.csv`.
+`SIM_PROTOCOL.md` is the protocol. `sim_results.zip` holds, in folders `a1` to `a6`, every record and contest the
+agents produced, with each agent's `report.json`. Unzip it inside `audit_packet/`; then
+`u128_sim_readout.py` computes the counts reported in the paper. To reproduce the issued record: `python audit_packet/rerun.py`.
+
+**Published bias audits.** `ll144_study/` holds the coding of the bias-audit reports published
+under New York City Local Law 144: `CODEBOOK.md`, the scripts `u123` to `u127`, the codes
+(`ll144_codes.csv`), the supporting quotations (`ll144_quotes.json`), the independent readings
+(`pass_*.json`, `second_*.json`) and the fetch logs. The reports themselves are not
+redistributed; `u123_ll144_fetch.py` downloads them from the addresses in the public tracker at
+the commit it names.
+
+**Audit of the numbers.** `code/u10_audit_facct_v3.py` recomputes each number quoted in the
+revised manuscript, the reply letters and the rebuttal (392 items).
+
 ## Changes
+
+- 2026-12-31: revision. Added `lean/`, `audit_packet/`, `ll144_study/`, the scripts `u129` to `u136` with their result files, the per-task agent results, and `u10_audit_facct_v3.py`. See "Additions for the revision" above.
 
 - 2026-10-18: README updated to the submitted manuscript; `u10_audit.py` also reads the anonymized file names; `results_universal.zip` rebuilt from the current result files.
 - 2026-10-11: `certify.regret_test` treats a standard error at rounding level as zero. Before, a deployment resting on one instance could give a spuriously wide bound; on 200 ordinary random cases the output is unchanged.

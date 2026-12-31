@@ -1,0 +1,455 @@
+[
+ {
+  "row": 3,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "own",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "December 1, 2021 through November 23, 2022 are analyzed in this report.",
+   "W2": "PLUM Assessment data for requisitions for positions in New York City from",
+   "C1": "Female 2,793 2,440 87% 1.00"
+  },
+  "note": "Word 'historical' not used; dated real application data from Bloomberg's own requisitions described, coded historical/own."
+ },
+ {
+  "row": 25,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "pooled",
+  "W3": "no",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "no",
+  "C2": "no",
+  "quotes": {
+   "W1": "historical data from multiple employers using the same automated employment decision tool (AEDT) are used as",
+   "W2": "The analyses conducted for this audit are based on data from multiple employers using the AEDT"
+  },
+  "note": "C1 no: applicant counts and rates are given but report says aggregated impact ratios cannot be computed from the tabled rates; no selected counts."
+ },
+ {
+  "row": 26,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "yes",
+  "quotes": {
+   "W1": "Data type: historical",
+   "C1": "Female                                                        0.5                          0.99                      8991138",
+   "C2": "please contact Support at e-mail: help@holisticai.com."
+  },
+  "note": "Vendor-supplied global data; report does not say whether several employers are pooled, so pop unclear. 'to ensure no significant differences' is a purpose, not a determination. C1 rates rounded to 2 decimals."
+ },
+ {
+  "row": 32,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "own",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "DatawerebasedonNewYorkCityapplicantswhotookthisassessmentbetweenJuly2,2022andMarch8,2023",
+   "W2": "NewYorkCityLocalLaw144ImpactRatioAnalysisforWellsFargoforTeller",
+   "C1": "Female4090.890.990.470.89"
+  },
+  "note": "Word 'historical' not used; dated real-applicant data. 'Own' rests on the title (for Wells Fargo for Teller) plus applicants who took the assessment. C1: applicants with rounded rate, no selected counts."
+ },
+ {
+  "row": 39,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "own",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "DatawerebasedonnationwideapplicantswhotookthisassessmentbetweenSeptember30,2022toJanuary1,2023",
+   "W2": "144“BiasAudit”forBurlingtonCoatFactoryforAllocationAnalyst",
+   "C1": "Female                                                                                                                           327       0.69                                           0.96"
+  },
+  "note": "Word 'historical' not used; dated real-applicant data. 'Own' rests on the title plus 'applicant for the job'. C1: applicants with rounded rate; second-threshold columns are blank in the extracted text."
+ },
+ {
+  "row": 44,
+  "data": "unstated",
+  "W1": "no",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "no",
+  "C2": "yes",
+  "quotes": {
+   "T1": "Under this benchmark, an impact ratio below 0.80 may warrant additional review",
+   "C2": "For more information, please contact citizenscandidatesupport@citizensbank.com ."
+  },
+  "note": "Employer summary page; tables not in text. V1 no: it counts 57 of 640 comparisons below 0.80 but says this is not by itself a determination; no overall verdict. Data type and whose applicants (81,318 records) not stated."
+ },
+ {
+  "row": 45,
+  "data": "unstated",
+  "W1": "no",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "no",
+  "V1": "no",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "C1": "Male 217 170 78% 1.00"
+  },
+  "note": "OCR text; only tables and one sentence. Data type and whose applicants are not stated."
+ },
+ {
+  "row": 53,
+  "data": "historical",
+  "W1": "yes",
+  "W2": "no",
+  "pop": "unclear",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "yes",
+  "V2": "no",
+  "S1": "na",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "This evaluation includes historical data from applicants assessed by Plum’s Talent Match model",
+   "T1": "adverse impact, as all groups had selection rates at least 80% of the most favored group in",
+   "V1": "Test results based on the scoring methodology outlined in this report do not find evidence of",
+   "C1": "Female                             26,477         13,844           52%             97%"
+  },
+  "note": "Data are all applicants assessed by the vendor's model; likely several employers but the report does not say so, so pop unclear. Only a bare website (fairnow.ai), no contact."
+ },
+ {
+  "row": 54,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "yes",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "yes",
+  "quotes": {
+   "W1": "perform the audit, due to a lack of access to historical data.",
+   "W2": "Warden’s proprietary dataset of candidate profiles was",
+   "T1": "of 0.8 (80%) or higher is considered acceptable, indicating that the AI system's",
+   "V1": "and within the scope of our analysis, no significant issues were identified.",
+   "C1": "Female 2890 1412 48.86% 1.00",
+   "C2": "contact@warden-ai.com"
+  },
+  "note": "V1 yes rests on a sentence in the disclaimer ('no significant issues were identified'), not a results section. Auditor dataset of real profiles, coded test."
+ },
+ {
+  "row": 60,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 4,410 1,610 36.51% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 61,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,400 1,098 45.75% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 65,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 1,200 464 38.67% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 69,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 4,410 1,728 39.18% 0.99"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 72,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,181 46.87% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 76,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 1,200 601 50.08% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 77,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,261 50.04% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 82,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 4,410 2,175 49.32% 0.99"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 83,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,264 50.16% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 88,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,260 50.00% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 89,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 1,200 611 50.92% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 93,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,089 43.21% 1.00"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ },
+ {
+  "row": 95,
+  "data": "test",
+  "W1": "yes",
+  "W2": "yes",
+  "pop": "test",
+  "W3": "na",
+  "T1": "yes",
+  "V1": "no",
+  "V2": "no",
+  "S1": "no",
+  "C1": "yes",
+  "C2": "no",
+  "quotes": {
+   "W1": "Data Type: Test data",
+   "W2": "This audit used Warden’s purpose-built test dataset to evaluate system behavior in a controlled setting",
+   "T1": "An impact ratio of 0.8 or higher is considered acceptable.",
+   "C1": "Female 2,520 1,251 49.64% 0.99"
+  },
+  "note": "No verdict sentence for the tool; 'not a formal certification' is not a determination. No contact printed."
+ }
+]

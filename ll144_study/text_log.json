@@ -1,0 +1,548 @@
+[
+ {
+  "row": 3,
+  "src": "https://assets.bbhub.io/company/sites/51/2023/07/20230703-BLP-Bias-Audit-for-AEDT.pdf",
+  "chars": 7755,
+  "kw": 31,
+  "sha": "60a7bddede2649b9"
+ },
+ {
+  "row": 4,
+  "src": "https://bnppus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/xf-e678f51d2aa2/candidate/so/pm/1/pl/2/opp/809-2024-Full-Time-Analyst-CIB-Functions-Change-and-Solutions-Internal-Consulting/en-GB",
+  "chars": 1346,
+  "kw": 0,
+  "sha": "8df6d21bb4bb5abe"
+ },
+ {
+  "row": 5,
+  "src": "https://cdn.dover.io/compliance/Dover%20-%20Audit_Result.pdf",
+  "chars": 10223,
+  "kw": 14,
+  "sha": "613c12f7b96b07bf"
+ },
+ {
+  "row": 7,
+  "src": "https://eightfold.ai/nyc-eightfold-matching-model/",
+  "chars": 10028,
+  "kw": 0,
+  "sha": "d390f8be17121a5d"
+ },
+ {
+  "row": 9,
+  "src": "https://support.hackerrank.com/hc/en-us/articles/18060171781523-Summary-of-Bias-Audit-Results-of-the-HackerRank-s-Plagiarism-Detection-System-for-New-York-City-s-Local-Law-144",
+  "chars": 28044,
+  "kw": 40,
+  "sha": "9912334091c73766"
+ },
+ {
+  "row": 11,
+  "src": "https://support.hackerrank.com/hc/en-us/articles/18059959675539-Summary-of-Bias-Audit-Results-HackerRank-s-Image-Analysis-System",
+  "chars": 29052,
+  "kw": 42,
+  "sha": "af576de2b7fd084b"
+ },
+ {
+  "row": 14,
+  "src": "https://www.hiredscore.com/nyc-legal-law",
+  "chars": 16646,
+  "kw": 1,
+  "sha": "d808676b1ce3b641"
+ },
+ {
+  "row": 18,
+  "src": "https://www.morganstanley.com/content/dam/msdotcom/en/disclaimers/Bias_Audit_of_Morgan_Stanleys_Use_of_Eightfold_Model_For_Scoring_Applicants.pdf",
+  "chars": 11639,
+  "kw": 29,
+  "sha": "4d624615033effac"
+ },
+ {
+  "row": 20,
+  "src": "https://cdn-static.findly.com/wp-content/uploads/sites/641/2023/06/29155721/2023-Audit-Results-002.pdf",
+  "chars": 38390,
+  "kw": 35,
+  "sha": "45ac70869baab809"
+ },
+ {
+  "row": 21,
+  "src": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjMwODRmNjdmLTE0ZjEtNDM1Yy04ZmJiLTQyNDQ2ZWUwYzM4ZCIsInN5c3RlbUlkIjoiMzA4NGY2N2YtMTRmMS00MzVjLThmYmItNDI0NDZlZTBjMzhkIn0",
+  "chars": 48,
+  "kw": 0,
+  "sha": "13929c80c512d0c3"
+ },
+ {
+  "row": 22,
+  "src": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjU2MWM5MjZiLWQ5MzYtNGZlNy1iM2U2LThjZDEzZDcyY2ExOCIsInN5c3RlbUlkIjoiNTYxYzkyNmItZDkzNi00ZmU3LWIzZTYtOGNkMTNkNzJjYTE4In0",
+  "chars": 48,
+  "kw": 0,
+  "sha": "13929c80c512d0c3"
+ },
+ {
+  "row": 23,
+  "src": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6Ijk5MjA2OTA1LThiZGUtNDlhNy1iODhjLWM3NWZmYjkxZDk2YiIsInN5c3RlbUlkIjoiOTkyMDY5MDUtOGJkZS00OWE3LWI4OGMtYzc1ZmZiOTFkOTZiIn0",
+  "chars": 48,
+  "kw": 0,
+  "sha": "13929c80c512d0c3"
+ },
+ {
+  "row": 24,
+  "src": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjAwZmM3MzM2LTU2NmQtNGU5NS1iNDQ4LWMyOTM0ZjgzMjM3OCIsInN5c3RlbUlkIjoiMDBmYzczMzYtNTY2ZC00ZTk1LWI0NDgtYzI5MzRmODMyMzc4In0",
+  "chars": 48,
+  "kw": 0,
+  "sha": "13929c80c512d0c3"
+ },
+ {
+  "row": 25,
+  "src": "https://cdn.pfizer.com/pfizercom/2023-09/HireVue%202023%20Bias%20Report_2023Aug14.pdf",
+  "chars": 82944,
+  "kw": 151,
+  "sha": "03da770eaa8c00b7"
+ },
+ {
+  "row": 26,
+  "src": "https://use.plum.io/hubfs/Resources/Audit/2022-2023/2022-2023_Plum_Audit_Report_Summary.pdf",
+  "chars": 9381,
+  "kw": 12,
+  "sha": "1683bc82ac5ddab7"
+ },
+ {
+  "row": 27,
+  "src": "https://www.reejig.com/ethical-talent-ai-audit-results",
+  "chars": 9211,
+  "kw": 4,
+  "sha": "630f9d2b9576fe05"
+ },
+ {
+  "row": 28,
+  "src": "https://perma.cc/BXW6-7EMA",
+  "chars": 914,
+  "kw": 0,
+  "sha": "4604166a3f5b90e0"
+ },
+ {
+  "row": 31,
+  "src": "https://wellsuited.notion.site/Audit-Results-c01787a838974d53ae93e8ab5cbee291",
+  "chars": 8,
+  "kw": 0,
+  "sha": "c095f47734fcbbc1"
+ },
+ {
+  "row": 32,
+  "src": "https://www.wellsfargojobs.com/media/afddvztf/teller-impact-ratio-analysis.pdf",
+  "chars": 8890,
+  "kw": 45,
+  "sha": "79d826ce6e94f5a7"
+ },
+ {
+  "row": 35,
+  "src": "https://vervoe.com/ai-bias-audit-results/",
+  "chars": 9155,
+  "kw": 0,
+  "sha": "afabfd82b89aa02a"
+ },
+ {
+  "row": 36,
+  "src": "https://www.zoominfo.com/legal/nyc-local-law-144-notice",
+  "chars": 6013,
+  "kw": 8,
+  "sha": "1a7153d584383ba5"
+ },
+ {
+  "row": 37,
+  "src": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/AI%20audit%20for%20EC.pdf",
+  "chars": 239139,
+  "kw": 903,
+  "sha": "3bd98e01753045d3"
+ },
+ {
+  "row": 38,
+  "src": "https://seo.nlx.org/burlington/pdf/Burlington%20DCI%20Audit%20Results%20%28002%29.pdf",
+  "chars": 118691,
+  "kw": 387,
+  "sha": "dbf2adfbe18df1d9"
+ },
+ {
+  "row": 39,
+  "src": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/NYC%20Audit%20AA.pdf",
+  "chars": 16816,
+  "kw": 37,
+  "sha": "3845bf6a2f7b9f55"
+ },
+ {
+  "row": 40,
+  "src": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/NYC%20Audit%20Intern.pdf",
+  "chars": 16812,
+  "kw": 37,
+  "sha": "6804b2a6a7095849"
+ },
+ {
+  "row": 41,
+  "src": "https://framerusercontent.com/assets/VJW6JIM9p7ZG7H3gbRthHc3UFM.pdf",
+  "chars": 16709,
+  "kw": 12,
+  "sha": "bc08d7d83ec175d8"
+ },
+ {
+  "row": 42,
+  "src": "https://framerusercontent.com/assets/li09IQfzjxCZjmNyKNCEnZy5fM.pdf",
+  "chars": 8799,
+  "kw": 13,
+  "sha": "0c166eb787be4ef6"
+ },
+ {
+  "row": 44,
+  "src": "https://jobs.citizensbank.com/Annual-AI-Bias-Audit",
+  "chars": 7413,
+  "kw": 8,
+  "sha": "7fc192119a0ba59f"
+ },
+ {
+  "row": 45,
+  "src": "https://www.cigna.com/static/www-cigna-com/docs/nyc-aedt-bias-audit-2023.pdf",
+  "chars": 1254,
+  "kw": 4,
+  "sha": "c3d5a3258070bddc"
+ },
+ {
+  "row": 46,
+  "src": "https://assets-global.website-files.com/646e99830281b54b8ee06d17/649cab95673936630f6fbfe7_Alidoro%20Bias%20Audit.pdf",
+  "chars": 6142,
+  "kw": 7,
+  "sha": "bda851ea1c99c4a8"
+ },
+ {
+  "row": 48,
+  "src": "https://employer.gotlanded.com/nyc-audit-2024",
+  "chars": 447,
+  "kw": 0,
+  "sha": "c5ecb226a592d923"
+ },
+ {
+  "row": 49,
+  "src": "https://assets.phenom.com/hubfs/02_Assets/ebook/Phenom_Fit_Score_2024_Audit_Report.pdf",
+  "chars": 40768,
+  "kw": 7,
+  "sha": "2aae0792b258cb27"
+ },
+ {
+  "row": 50,
+  "src": "https://trust.warden-ai.com/beamery/ai-talent-match/nyc",
+  "chars": 7181,
+  "kw": 10,
+  "sha": "a4cdeef0149b7092"
+ },
+ {
+  "row": 51,
+  "src": "https://www.sensehq.com/blog/sense-passes-bias-audit-to-comply-with-nyc-hiring-law",
+  "chars": 21699,
+  "kw": 7,
+  "sha": "615062d46f16c079"
+ },
+ {
+  "row": 52,
+  "src": "https://www.sensehq.com/blog/sense-passes-bias-audit-to-comply-with-nyc-hiring-law",
+  "chars": 21699,
+  "kw": 7,
+  "sha": "615062d46f16c079"
+ },
+ {
+  "row": 53,
+  "src": "https://use.plum.io/hubfs/Resources/Audit/2025-2026/Plum-Talent_Match-bias-audit-nov-2025.pdf",
+  "chars": 11756,
+  "kw": 10,
+  "sha": "397234eac1c90a2b"
+ },
+ {
+  "row": 54,
+  "src": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/68dd8682ae5c5d9c292181d3_Juicebox%20-%20NYC%20LL%20144%20Audit%20Report%20-%202025-06-12.pdf",
+  "chars": 9880,
+  "kw": 21,
+  "sha": "731f2d5954246c05"
+ },
+ {
+  "row": 55,
+  "src": "https://cdn.prod.website-files.com/696f8ac812dcabe749e3aa8c/69e8e67b65b0c578fbb86ad0_Juicebox_-_Autopilot_-_NYC_LL_144_Audit_Report_-_2026-02-03.pdf",
+  "chars": 16740,
+  "kw": 21,
+  "sha": "e5a41c8639caf224"
+ },
+ {
+  "row": 56,
+  "src": "https://eightfold.ai/wp-content/uploads/eightfold-ai-interviewer-summary-of-bias-audit-results.pdf",
+  "chars": 34238,
+  "kw": 52,
+  "sha": "a1d43fd38f56a266"
+ },
+ {
+  "row": 57,
+  "src": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjAwZmM3MzM2LTU2NmQtNGU5NS1iNDQ4LWMyOTM0ZjgzMjM3OCIsInN5c3RlbUlkIjoiMDBmYzczMzYtNTY2ZC00ZTk1LWI0NDgtYzI5MzRmODMyMzc4In0",
+  "chars": 48,
+  "kw": 0,
+  "sha": "13929c80c512d0c3"
+ },
+ {
+  "row": 58,
+  "src": "https://trust.warden-ai.com/vonq/ai-screening/nyc",
+  "chars": 7093,
+  "kw": 10,
+  "sha": "7aabd822bd89c21a"
+ },
+ {
+  "row": 59,
+  "src": "https://trust.warden-ai.com/classet/ai-phone-interviewer/nyc",
+  "chars": 4863,
+  "kw": 8,
+  "sha": "49274df6537369a3"
+ },
+ {
+  "row": 60,
+  "src": "https://trust.warden-ai.com/greenhouse/talent-matching/nyc",
+  "chars": 7242,
+  "kw": 10,
+  "sha": "00388983d4f594b2"
+ },
+ {
+  "row": 61,
+  "src": "https://trust.warden-ai.com/modernloop/ai-interviewer/nyc",
+  "chars": 7250,
+  "kw": 10,
+  "sha": "eb30786f2af46df7"
+ },
+ {
+  "row": 62,
+  "src": "https://trust.warden-ai.com/hireology/ai-interview/nyc",
+  "chars": 7262,
+  "kw": 10,
+  "sha": "72565e028cad9a14"
+ },
+ {
+  "row": 63,
+  "src": "https://trust.warden-ai.com/alex/ai-interviewer/nyc",
+  "chars": 7056,
+  "kw": 10,
+  "sha": "b194274b495155c5"
+ },
+ {
+  "row": 65,
+  "src": "https://trust.warden-ai.com/juicebox/agent/nyc",
+  "chars": 7267,
+  "kw": 10,
+  "sha": "1dceef527d033106"
+ },
+ {
+  "row": 66,
+  "src": "https://trust.warden-ai.com/ashby/ai-interviewer/nyc",
+  "chars": 7196,
+  "kw": 10,
+  "sha": "9dbead74c44a5c19"
+ },
+ {
+  "row": 67,
+  "src": "https://trust.warden-ai.com/tribepad/ai-talent-matching/nyc",
+  "chars": 7013,
+  "kw": 10,
+  "sha": "8694472c06e338ca"
+ },
+ {
+  "row": 68,
+  "src": "https://trust.warden-ai.com/whippy/ai-interviewer/nyc",
+  "chars": 7184,
+  "kw": 10,
+  "sha": "2b5811f8dbac3639"
+ },
+ {
+  "row": 69,
+  "src": "https://trust.warden-ai.com/braintrust/ai-resume-screener/nyc",
+  "chars": 7268,
+  "kw": 10,
+  "sha": "338f4da14e115f81"
+ },
+ {
+  "row": 70,
+  "src": "https://trust.warden-ai.com/aquent/matching-engine/nyc",
+  "chars": 7262,
+  "kw": 10,
+  "sha": "c75f4e80e395cf97"
+ },
+ {
+  "row": 71,
+  "src": "https://trust.warden-ai.com/orbio/cv-screening/nyc",
+  "chars": 7308,
+  "kw": 10,
+  "sha": "c307fab0526915d2"
+ },
+ {
+  "row": 72,
+  "src": "https://trust.warden-ai.com/inploi/ai-application-scoring/nyc",
+  "chars": 6953,
+  "kw": 10,
+  "sha": "1703c2060842beeb"
+ },
+ {
+  "row": 74,
+  "src": "https://trust.warden-ai.com/tofu/ai-resume-review/nyc",
+  "chars": 7193,
+  "kw": 10,
+  "sha": "a44101dd0e3ccc95"
+ },
+ {
+  "row": 75,
+  "src": "https://trust.warden-ai.com/beamery/ai-talent-match/nyc",
+  "chars": 7181,
+  "kw": 10,
+  "sha": "a4cdeef0149b7092"
+ },
+ {
+  "row": 76,
+  "src": "https://trust.warden-ai.com/recruitmentsmart/ai-candidate-screening/nyc",
+  "chars": 7186,
+  "kw": 10,
+  "sha": "9e25bb916169c008"
+ },
+ {
+  "row": 77,
+  "src": "https://trust.warden-ai.com/popp/cv-analysis/nyc",
+  "chars": 6914,
+  "kw": 10,
+  "sha": "b0494b0277179582"
+ },
+ {
+  "row": 78,
+  "src": "https://trust.warden-ai.com/endorsed/ai-applicant-reviewer-historical/nyc",
+  "chars": 4887,
+  "kw": 8,
+  "sha": "111057810f8ac204"
+ },
+ {
+  "row": 79,
+  "src": "https://trust.warden-ai.com/metaview/application-review/nyc",
+  "chars": 7034,
+  "kw": 10,
+  "sha": "57523702f366e717"
+ },
+ {
+  "row": 80,
+  "src": "https://trust.warden-ai.com/kula/ai-scoring/nyc",
+  "chars": 7056,
+  "kw": 10,
+  "sha": "8aba6e63185934ee"
+ },
+ {
+  "row": 81,
+  "src": "https://trust.warden-ai.com/converzai/ai-candidate-matching-test-data/nyc",
+  "chars": 4774,
+  "kw": 8,
+  "sha": "6ae2703c3f30a24a"
+ },
+ {
+  "row": 82,
+  "src": "https://trust.warden-ai.com/scalis/ai-resume-screening/nyc",
+  "chars": 7231,
+  "kw": 10,
+  "sha": "5388e7b9702d6fff"
+ },
+ {
+  "row": 83,
+  "src": "https://trust.warden-ai.com/loxo/candidate-relevancy-engine/nyc",
+  "chars": 7312,
+  "kw": 10,
+  "sha": "2f174a268a1617aa"
+ },
+ {
+  "row": 84,
+  "src": "https://trust.warden-ai.com/sense/candidate-matching/nyc",
+  "chars": 7023,
+  "kw": 10,
+  "sha": "b49074f0a1f1362b"
+ },
+ {
+  "row": 85,
+  "src": "https://trust.warden-ai.com/hipeople/ai-application-screening/nyc",
+  "chars": 7164,
+  "kw": 10,
+  "sha": "e0264588e5521df3"
+ },
+ {
+  "row": 86,
+  "src": "https://trust.warden-ai.com/wellfound/ai-resume-screening/nyc",
+  "chars": 7163,
+  "kw": 10,
+  "sha": "acce276c5e47f99a"
+ },
+ {
+  "row": 87,
+  "src": "https://trust.warden-ai.com/factoryfix/ai-interviewer/nyc",
+  "chars": 7159,
+  "kw": 10,
+  "sha": "0fd3815abc648716"
+ },
+ {
+  "row": 88,
+  "src": "https://trust.warden-ai.com/hireez/candidate-sourcing/nyc",
+  "chars": 7172,
+  "kw": 10,
+  "sha": "b7aded4baccb20a9"
+ },
+ {
+  "row": 89,
+  "src": "https://trust.warden-ai.com/webbtree/resume-screening/nyc",
+  "chars": 7162,
+  "kw": 10,
+  "sha": "933ca78bfa639750"
+ },
+ {
+  "row": 90,
+  "src": "https://trust.warden-ai.com/findem/ai-applicant-matching/nyc",
+  "chars": 7297,
+  "kw": 10,
+  "sha": "0182707e05f1a261"
+ },
+ {
+  "row": 91,
+  "src": "https://trust.warden-ai.com/tenzo/ai-screening-agent/nyc",
+  "chars": 7157,
+  "kw": 10,
+  "sha": "c86b2a687b88e5fb"
+ },
+ {
+  "row": 92,
+  "src": "https://trust.warden-ai.com/heymilo/ai-candidate-screening/nyc",
+  "chars": 7026,
+  "kw": 10,
+  "sha": "9657db15a2359846"
+ },
+ {
+  "row": 93,
+  "src": "https://trust.warden-ai.com/jackandjill/ai-candidate-matching/nyc",
+  "chars": 7095,
+  "kw": 10,
+  "sha": "b63a743f0e6c5e6b"
+ },
+ {
+  "row": 95,
+  "src": "https://trust.warden-ai.com/daxtra/candidate-matching/nyc",
+  "chars": 7165,
+  "kw": 10,
+  "sha": "5c9da7cfdb4d8d37"
+ },
+ {
+  "row": 96,
+  "src": "https://trust.warden-ai.com/hallo/ai-assessment/nyc",
+  "chars": 7093,
+  "kw": 10,
+  "sha": "19ca38b7b60a3aa0"
+ },
+ {
+  "row": 97,
+  "src": "https://trust.warden-ai.com/clara/applicant-match-scoring/nyc",
+  "chars": 6976,
+  "kw": 10,
+  "sha": "11f533a838a90081"
+ },
+ {
+  "row": 98,
+  "src": "https://trust.warden-ai.com/pageup/skills-matching/nyc",
+  "chars": 7199,
+  "kw": 10,
+  "sha": "6e6748e9e38ee2d8"
+ }
+]

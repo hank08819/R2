@@ -1,0 +1,1212 @@
+[
+ {
+  "row": 1,
+  "kind": "perma",
+  "url": "https://perma.cc/KF5Y-5XY7",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 2,
+  "kind": "original",
+  "url": "https://www.adp.com/-/media/adp/no-cache/candidate-relevancy/candidate-relevancy-faq.pdf?",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 2,
+  "kind": "perma",
+  "url": "https://perma.cc/XFY4-BPSC",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 3,
+  "kind": "original",
+  "url": "https://assets.bbhub.io/company/sites/51/2023/07/20230703-BLP-Bias-Audit-for-AEDT.pdf",
+  "final": "https://assets.bbhub.io/company/sites/51/2023/07/20230703-BLP-Bias-Audit-for-AEDT.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 275613,
+  "sha": "2dbbf1464a094ed9"
+ },
+ {
+  "row": 3,
+  "kind": "perma",
+  "url": "https://perma.cc/2EMX-WNYU",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 4,
+  "kind": "original",
+  "url": "https://bnppus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/xf-e678f51d2aa2/candidate/so/pm/1/pl/2/opp/809-2024-Full-Time-Analyst-CIB-Functions-Change-and-Solutions-Internal-Consulting/en-GB",
+  "final": "https://bnppus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/2/opp/809-2024-Full-Time-Analyst-CIB-Functions-Change-and-Solutions-Internal-Consulting/en-GB",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 22191,
+  "sha": "ce2d5db0e2e7ee0a"
+ },
+ {
+  "row": 4,
+  "kind": "perma",
+  "url": "https://perma.cc/9KAQ-QXC3",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 5,
+  "kind": "original",
+  "url": "https://cdn.dover.io/compliance/Dover%20-%20Audit_Result.pdf",
+  "final": "https://cdn.dover.io/compliance/Dover%20-%20Audit_Result.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 73438,
+  "sha": "b5871e61bea574a4"
+ },
+ {
+  "row": 5,
+  "kind": "perma",
+  "url": "https://perma.cc/C4E7-XP63",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 6,
+  "kind": "perma",
+  "url": "https://perma.cc/TU38-FW6U",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 7,
+  "kind": "original",
+  "url": "https://eightfold.ai/nyc-eightfold-matching-model/",
+  "final": "https://eightfold.ai/nyc-eightfold-matching-model/",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 23344,
+  "sha": "17fad07ce9b4e756"
+ },
+ {
+  "row": 7,
+  "kind": "perma",
+  "url": "https://perma.cc/M5Q5-X9DW",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 8,
+  "kind": "perma",
+  "url": "https://perma.cc/V5D7-42ZK",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 9,
+  "kind": "original",
+  "url": "https://support.hackerrank.com/hc/en-us/articles/18060171781523-Summary-of-Bias-Audit-Results-of-the-HackerRank-s-Plagiarism-Detection-System-for-New-York-City-s-Local-Law-144",
+  "final": "https://support.hackerrank.com/articles/9355824728-summary-of-bias-audit-results-of-the-hackerrank%27s-plagiarism-detection-system-for-new-york-city%27s-local-law-144",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 84423,
+  "sha": "12491ad0f3e6804c"
+ },
+ {
+  "row": 9,
+  "kind": "perma",
+  "url": "https://perma.cc/NU4S-7UD2",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 10,
+  "kind": "perma",
+  "url": "https://perma.cc/7XQ4-UXLE",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 11,
+  "kind": "original",
+  "url": "https://support.hackerrank.com/hc/en-us/articles/18059959675539-Summary-of-Bias-Audit-Results-HackerRank-s-Image-Analysis-System",
+  "final": "https://support.hackerrank.com/articles/8514725302-summary-of-bias-audit-results-%28hackerrank%27s-image-analysis-system%29",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 84107,
+  "sha": "fda15bc7cadc4e42"
+ },
+ {
+  "row": 11,
+  "kind": "perma",
+  "url": "https://perma.cc/B4FS-G7QC",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 12,
+  "kind": "perma",
+  "url": "https://perma.cc/562P-52U4",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 13,
+  "kind": "perma",
+  "url": "https://perma.cc/96ZU-U5DE",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 14,
+  "kind": "original",
+  "url": "https://www.hiredscore.com/nyc-legal-law",
+  "final": "https://www.workday.com:443/en-us/legal/responsible-ai-and-bias-mitigation.html",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 195859,
+  "sha": "3b9571f222d6dac9"
+ },
+ {
+  "row": 14,
+  "kind": "perma",
+  "url": "https://perma.cc/8TGZ-7NND",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 15,
+  "kind": "perma",
+  "url": "https://perma.cc/6Z94-QW5E",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 16,
+  "kind": "original",
+  "url": "https://www.jetblue.com/legal/airport-operations-bias-audit",
+  "status": "fail",
+  "note": "HTTP Error 406: Not Acceptable"
+ },
+ {
+  "row": 16,
+  "kind": "perma",
+  "url": "https://perma.cc/8T9A-Y2NG",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 17,
+  "kind": "perma",
+  "url": "https://perma.cc/J844-MEBQ",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 18,
+  "kind": "original",
+  "url": "https://www.morganstanley.com/content/dam/msdotcom/en/disclaimers/Bias_Audit_of_Morgan_Stanleys_Use_of_Eightfold_Model_For_Scoring_Applicants.pdf",
+  "final": "https://www.morganstanley.com/content/dam/msdotcom/en/disclosures/Bias_Audit_of_Morgan_Stanleys_Use_of_Eightfold_Model_For_Scoring_Applicants.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 315016,
+  "sha": "29a6235885300680"
+ },
+ {
+  "row": 18,
+  "kind": "perma",
+  "url": "https://perma.cc/A8TT-MN38",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 19,
+  "kind": "perma",
+  "url": "https://perma.cc/YZ8T-CK5M",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 20,
+  "kind": "original",
+  "url": "https://cdn-static.findly.com/wp-content/uploads/sites/641/2023/06/29155721/2023-Audit-Results-002.pdf",
+  "final": "https://cdn-static.findly.com/wp-content/uploads/sites/641/2023/06/29155721/2023-Audit-Results-002.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 318246,
+  "sha": "ee8b9318284403fc"
+ },
+ {
+  "row": 20,
+  "kind": "perma",
+  "url": "https://perma.cc/83UA-BVJ9",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 21,
+  "kind": "original",
+  "url": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjMwODRmNjdmLTE0ZjEtNDM1Yy04ZmJiLTQyNDQ2ZWUwYzM4ZCIsInN5c3RlbUlkIjoiMzA4NGY2N2YtMTRmMS00MzVjLThmYmItNDI0NDZlZTBjMzhkIn0",
+  "final": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjMwODRmNjdmLTE0ZjEtNDM1Yy04ZmJiLTQyNDQ2ZWUwYzM4ZCIsInN5c3RlbUlkIjoiMzA4NGY2N2YtMTRmMS00MzVjLThmYmItNDI0NDZlZTBjMzhkIn0",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 583,
+  "sha": "37ce978c85328a40"
+ },
+ {
+  "row": 21,
+  "kind": "perma",
+  "url": "https://perma.cc/CSA8-S2RC",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 22,
+  "kind": "original",
+  "url": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjU2MWM5MjZiLWQ5MzYtNGZlNy1iM2U2LThjZDEzZDcyY2ExOCIsInN5c3RlbUlkIjoiNTYxYzkyNmItZDkzNi00ZmU3LWIzZTYtOGNkMTNkNzJjYTE4In0",
+  "final": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjU2MWM5MjZiLWQ5MzYtNGZlNy1iM2U2LThjZDEzZDcyY2ExOCIsInN5c3RlbUlkIjoiNTYxYzkyNmItZDkzNi00ZmU3LWIzZTYtOGNkMTNkNzJjYTE4In0",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 583,
+  "sha": "37ce978c85328a40"
+ },
+ {
+  "row": 22,
+  "kind": "perma",
+  "url": "https://perma.cc/UU6V-DX56",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 23,
+  "kind": "original",
+  "url": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6Ijk5MjA2OTA1LThiZGUtNDlhNy1iODhjLWM3NWZmYjkxZDk2YiIsInN5c3RlbUlkIjoiOTkyMDY5MDUtOGJkZS00OWE3LWI4OGMtYzc1ZmZiOTFkOTZiIn0",
+  "final": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6Ijk5MjA2OTA1LThiZGUtNDlhNy1iODhjLWM3NWZmYjkxZDk2YiIsInN5c3RlbUlkIjoiOTkyMDY5MDUtOGJkZS00OWE3LWI4OGMtYzc1ZmZiOTFkOTZiIn0",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 583,
+  "sha": "37ce978c85328a40"
+ },
+ {
+  "row": 23,
+  "kind": "perma",
+  "url": "https://perma.cc/SK87-ZFY5",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 24,
+  "kind": "original",
+  "url": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjAwZmM3MzM2LTU2NmQtNGU5NS1iNDQ4LWMyOTM0ZjgzMjM3OCIsInN5c3RlbUlkIjoiMDBmYzczMzYtNTY2ZC00ZTk1LWI0NDgtYzI5MzRmODMyMzc4In0",
+  "final": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjAwZmM3MzM2LTU2NmQtNGU5NS1iNDQ4LWMyOTM0ZjgzMjM3OCIsInN5c3RlbUlkIjoiMDBmYzczMzYtNTY2ZC00ZTk1LWI0NDgtYzI5MzRmODMyMzc4In0",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 583,
+  "sha": "37ce978c85328a40"
+ },
+ {
+  "row": 24,
+  "kind": "perma",
+  "url": "https://perma.cc/CE76-L7L4",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 25,
+  "kind": "original",
+  "url": "https://cdn.pfizer.com/pfizercom/2023-09/HireVue%202023%20Bias%20Report_2023Aug14.pdf",
+  "final": "https://cdn.pfizer.com/pfizercom/2023-09/HireVue%202023%20Bias%20Report_2023Aug14.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 248537,
+  "sha": "2a523ea75b42c963"
+ },
+ {
+  "row": 25,
+  "kind": "perma",
+  "url": "https://perma.cc/4EQP-MLYA",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 26,
+  "kind": "original",
+  "url": "https://use.plum.io/hubfs/Resources/Audit/2022-2023/2022-2023_Plum_Audit_Report_Summary.pdf",
+  "final": "https://use.plum.io/hubfs/Resources/Audit/2022-2023/2022-2023_Plum_Audit_Report_Summary.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 1320602,
+  "sha": "d79d1dba1e10fd6a"
+ },
+ {
+  "row": 26,
+  "kind": "perma",
+  "url": "https://perma.cc/955M-P4EU",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 27,
+  "kind": "original",
+  "url": "https://www.reejig.com/ethical-talent-ai-audit-results",
+  "final": "https://www.reejig.com/ethical-ai-audit-results",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 50941,
+  "sha": "0f2f008ee16db4a4"
+ },
+ {
+  "row": 27,
+  "kind": "perma",
+  "url": "https://perma.cc/MTD7-NTLM",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 28,
+  "kind": "perma",
+  "url": "https://perma.cc/BXW6-7EMA",
+  "final": "https://perma.cc/BXW6-7EMA",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 15804,
+  "sha": "02d68227105eeaa9"
+ },
+ {
+  "row": 29,
+  "kind": "original",
+  "url": "https://ripplematch.com/wp-content/uploads/2023/06/RippleMatch-Fit-Score-Algorithm-%E2%80%93-Public-Summary.pdf",
+  "status": "fail",
+  "note": "HTTP Error 404: Not Found"
+ },
+ {
+  "row": 29,
+  "kind": "perma",
+  "url": "https://perma.cc/A637-PUTT",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 30,
+  "kind": "perma",
+  "url": "https://perma.cc/8MA2-P6VB",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 31,
+  "kind": "original",
+  "url": "https://wellsuited.notion.site/Audit-Results-c01787a838974d53ae93e8ab5cbee291",
+  "final": "https://wellsuited.notion.site/Audit-Results-c01787a838974d53ae93e8ab5cbee291",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 28014,
+  "sha": "564bb7c62845974b"
+ },
+ {
+  "row": 31,
+  "kind": "perma",
+  "url": "https://perma.cc/GZY5-UKZN",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 32,
+  "kind": "original",
+  "url": "https://www.wellsfargojobs.com/media/afddvztf/teller-impact-ratio-analysis.pdf",
+  "final": "https://www.wellsfargojobs.com/media/afddvztf/teller-impact-ratio-analysis.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 209724,
+  "sha": "91272dec42afdcb1"
+ },
+ {
+  "row": 32,
+  "kind": "perma",
+  "url": "https://perma.cc/D7SW-K7WQ",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 33,
+  "kind": "perma",
+  "url": "https://perma.cc/WMG2-N8HH",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 34,
+  "kind": "original",
+  "url": "https://getcovey.com/nyc-local-law-144",
+  "status": "fail",
+  "note": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
+ {
+  "row": 34,
+  "kind": "perma",
+  "url": "https://perma.cc/79YC-5PJT",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 35,
+  "kind": "original",
+  "url": "https://vervoe.com/ai-bias-audit-results/",
+  "final": "https://vervoe.com/ai-bias-audit-results/",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 470037,
+  "sha": "f55fd3d375b9d5b6"
+ },
+ {
+  "row": 35,
+  "kind": "perma",
+  "url": "https://perma.cc/2G85-KUSG",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 36,
+  "kind": "original",
+  "url": "https://www.zoominfo.com/legal/nyc-local-law-144-notice",
+  "final": "https://www.zoominfo.com/legal/nyc-local-law-144-notice",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 252912,
+  "sha": "38e62a1d53df9139"
+ },
+ {
+  "row": 36,
+  "kind": "perma",
+  "url": "https://perma.cc/YHV4-XVFC",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 37,
+  "kind": "original",
+  "url": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/AI%20audit%20for%20EC.pdf",
+  "final": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/AI%20audit%20for%20EC.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 978365,
+  "sha": "704c0a30b8f4da6b"
+ },
+ {
+  "row": 37,
+  "kind": "perma",
+  "url": "https://perma.cc/9BK7-X4UB",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 38,
+  "kind": "original",
+  "url": "https://seo.nlx.org/burlington/pdf/Burlington%20DCI%20Audit%20Results%20%28002%29.pdf",
+  "final": "https://seo.nlx.org/burlington/pdf/Burlington%20DCI%20Audit%20Results%20%28002%29.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 1076291,
+  "sha": "e150a250ba3e831a"
+ },
+ {
+  "row": 38,
+  "kind": "perma",
+  "url": "https://perma.cc/RD7H-V44G",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 39,
+  "kind": "original",
+  "url": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/NYC%20Audit%20AA.pdf",
+  "final": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/NYC%20Audit%20AA.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 207309,
+  "sha": "b3922da009f52fac"
+ },
+ {
+  "row": 39,
+  "kind": "perma",
+  "url": "https://perma.cc/VL7X-5T5L",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 40,
+  "kind": "original",
+  "url": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/NYC%20Audit%20Intern.pdf",
+  "final": "https://dn9tckvz2rpxv.cloudfront.net/burlington/pdf/NYC%20Audit%20Intern.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 207272,
+  "sha": "4bc0e0bb84e9a972"
+ },
+ {
+  "row": 40,
+  "kind": "perma",
+  "url": "https://perma.cc/LA9R-UYXP",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 41,
+  "kind": "original",
+  "url": "https://framerusercontent.com/assets/VJW6JIM9p7ZG7H3gbRthHc3UFM.pdf",
+  "final": "https://framerusercontent.com/assets/VJW6JIM9p7ZG7H3gbRthHc3UFM.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 813252,
+  "sha": "3b893e9ef5ad812a"
+ },
+ {
+  "row": 41,
+  "kind": "perma",
+  "url": "https://perma.cc/NNR6-9DW3",
+  "final": "https://perma.cc/NNR6-9DW3",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 15475,
+  "sha": "f7a3a9e30d97f2bb"
+ },
+ {
+  "row": 42,
+  "kind": "original",
+  "url": "https://framerusercontent.com/assets/li09IQfzjxCZjmNyKNCEnZy5fM.pdf",
+  "final": "https://framerusercontent.com/assets/li09IQfzjxCZjmNyKNCEnZy5fM.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 1311776,
+  "sha": "4c63728715d7437f"
+ },
+ {
+  "row": 42,
+  "kind": "perma",
+  "url": "https://perma.cc/3TJD-EQE4",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 43,
+  "kind": "perma",
+  "url": "https://perma.cc/GD69-APXU",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 44,
+  "kind": "original",
+  "url": "https://jobs.citizensbank.com/Annual-AI-Bias-Audit",
+  "final": "https://jobs.citizensbank.com/Annual-AI-Bias-Audit",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 47718,
+  "sha": "f244ea10792df1af"
+ },
+ {
+  "row": 44,
+  "kind": "perma",
+  "url": "https://perma.cc/CT4J-PRQZ",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 45,
+  "kind": "original",
+  "url": "https://www.cigna.com/static/www-cigna-com/docs/nyc-aedt-bias-audit-2023.pdf",
+  "final": "https://www.cigna.com/static/www-cigna-com/docs/nyc-aedt-bias-audit-2023.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 484923,
+  "sha": "d033b99e033a5967"
+ },
+ {
+  "row": 45,
+  "kind": "perma",
+  "url": "https://perma.cc/8FUT-SLLJ",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 46,
+  "kind": "original",
+  "url": "https://assets-global.website-files.com/646e99830281b54b8ee06d17/649cab95673936630f6fbfe7_Alidoro%20Bias%20Audit.pdf",
+  "final": "https://assets-global.website-files.com/646e99830281b54b8ee06d17/649cab95673936630f6fbfe7_Alidoro%20Bias%20Audit.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 80088,
+  "sha": "689c7590a7c181c0"
+ },
+ {
+  "row": 46,
+  "kind": "perma",
+  "url": "https://perma.cc/HMT5-Q6Y4",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 47,
+  "kind": "original",
+  "url": "https://nyc-144-audits.s3.amazonaws.com/2024/smartrecruiters.pdf",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 47,
+  "kind": "perma",
+  "url": "https://perma.cc/T9RX-KV79",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 48,
+  "kind": "original",
+  "url": "https://employer.gotlanded.com/nyc-audit-2024",
+  "final": "https://employer.gotlanded.com/nyc-audit",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 19613,
+  "sha": "23cc54de6c2220fc"
+ },
+ {
+  "row": 48,
+  "kind": "perma",
+  "url": "https://perma.cc/9GZ9-UMGZ",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 49,
+  "kind": "original",
+  "url": "https://assets.phenom.com/hubfs/02_Assets/ebook/Phenom_Fit_Score_2024_Audit_Report.pdf",
+  "final": "https://assets.phenom.com/hubfs/02_Assets/ebook/Phenom_Fit_Score_2024_Audit_Report.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 355709,
+  "sha": "896162d4ef5d8a30"
+ },
+ {
+  "row": 49,
+  "kind": "perma",
+  "url": "https://perma.cc/B74J-AV5S",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 50,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/beamery",
+  "final": "https://trust.warden-ai.com/beamery/ai-talent-match",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 74432,
+  "sha": "a052ac296b0070e5"
+ },
+ {
+  "row": 50,
+  "kind": "perma",
+  "url": "https://perma.cc/AWA7-QCMW",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 51,
+  "kind": "original",
+  "url": "https://www.sensehq.com/blog/sense-passes-bias-audit-to-comply-with-nyc-hiring-law",
+  "final": "https://www.sensehq.com/blog/sense-passes-bias-audit-to-comply-with-nyc-hiring-law",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 149176,
+  "sha": "0a022f6f98f4c393"
+ },
+ {
+  "row": 51,
+  "kind": "perma",
+  "url": "https://perma.cc/M8DB-N6XX",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 52,
+  "kind": "original",
+  "url": "https://www.sensehq.com/blog/sense-passes-bias-audit-to-comply-with-nyc-hiring-law",
+  "final": "https://www.sensehq.com/blog/sense-passes-bias-audit-to-comply-with-nyc-hiring-law",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 149176,
+  "sha": "0a022f6f98f4c393"
+ },
+ {
+  "row": 52,
+  "kind": "perma",
+  "url": "https://perma.cc/M8DB-N6XX",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 53,
+  "kind": "original",
+  "url": "https://use.plum.io/hubfs/Resources/Audit/2025-2026/Plum-Talent_Match-bias-audit-nov-2025.pdf",
+  "final": "https://use.plum.io/hubfs/Resources/Audit/2025-2026/Plum-Talent_Match-bias-audit-nov-2025.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 745694,
+  "sha": "0c6a0f55f82115b1"
+ },
+ {
+  "row": 53,
+  "kind": "perma",
+  "url": "https://perma.cc/3ZMT-SADU",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 54,
+  "kind": "original",
+  "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/68dd8682ae5c5d9c292181d3_Juicebox%20-%20NYC%20LL%20144%20Audit%20Report%20-%202025-06-12.pdf",
+  "final": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/68dd8682ae5c5d9c292181d3_Juicebox%20-%20NYC%20LL%20144%20Audit%20Report%20-%202025-06-12.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 3157171,
+  "sha": "edc144cf1bb92c8e"
+ },
+ {
+  "row": 55,
+  "kind": "original",
+  "url": "https://cdn.prod.website-files.com/696f8ac812dcabe749e3aa8c/69e8e67b65b0c578fbb86ad0_Juicebox_-_Autopilot_-_NYC_LL_144_Audit_Report_-_2026-02-03.pdf",
+  "final": "https://cdn.prod.website-files.com/696f8ac812dcabe749e3aa8c/69e8e67b65b0c578fbb86ad0_Juicebox_-_Autopilot_-_NYC_LL_144_Audit_Report_-_2026-02-03.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 3620888,
+  "sha": "8398a454507b5b06"
+ },
+ {
+  "row": 56,
+  "kind": "original",
+  "url": "https://eightfold.ai/wp-content/uploads/eightfold-ai-interviewer-summary-of-bias-audit-results.pdf",
+  "final": "https://eightfold.ai/wp-content/uploads/eightfold-ai-interviewer-summary-of-bias-audit-results.pdf",
+  "status": "ok",
+  "ext": "pdf",
+  "bytes": 359815,
+  "sha": "2fca6263274d2a66"
+ },
+ {
+  "row": 57,
+  "kind": "original",
+  "url": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjAwZmM3MzM2LTU2NmQtNGU5NS1iNDQ4LWMyOTM0ZjgzMjM3OCIsInN5c3RlbUlkIjoiMDBmYzczMzYtNTY2ZC00ZTk1LWI0NDgtYzI5MzRmODMyMzc4In0",
+  "final": "https://trust.holisticai.com/nyc-bias-audit/eyJjbGllbnRJZCI6InBhcmFkb3gtcWpkbGEiLCJlbnRpdHlJZCI6IjAwZmM3MzM2LTU2NmQtNGU5NS1iNDQ4LWMyOTM0ZjgzMjM3OCIsInN5c3RlbUlkIjoiMDBmYzczMzYtNTY2ZC00ZTk1LWI0NDgtYzI5MzRmODMyMzc4In0",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 583,
+  "sha": "37ce978c85328a40"
+ },
+ {
+  "row": 57,
+  "kind": "perma",
+  "url": "https://perma.cc/CE76-L7L4",
+  "status": "fail",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ {
+  "row": 58,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/vonq/ai-screening",
+  "final": "https://trust.warden-ai.com/vonq/ai-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 97692,
+  "sha": "3fc6d825d2bf9858"
+ },
+ {
+  "row": 59,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/classet/ai-phone-interviewer",
+  "final": "https://trust.warden-ai.com/classet/ai-phone-interviewer",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 57515,
+  "sha": "1245ee5e85a0f278"
+ },
+ {
+  "row": 60,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/greenhouse/talent-matching",
+  "final": "https://trust.warden-ai.com/greenhouse/talent-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 147891,
+  "sha": "bf07ccb15395cb14"
+ },
+ {
+  "row": 61,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/modernloop/ai-interviewer",
+  "final": "https://trust.warden-ai.com/modernloop/ai-interviewer",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 130783,
+  "sha": "0c5514c23f92c457"
+ },
+ {
+  "row": 62,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/hireology/ai-interview",
+  "final": "https://trust.warden-ai.com/hireology/ai-interview",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 128650,
+  "sha": "95b5a8202b9d4192"
+ },
+ {
+  "row": 63,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/alex/ai-interviewer",
+  "final": "https://trust.warden-ai.com/alex/ai-interviewer",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 148606,
+  "sha": "a8b2f4c294f191d3"
+ },
+ {
+  "row": 64,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/elly/ai-candidate-matching",
+  "status": "fail",
+  "note": "HTTP Error 404: Not Found"
+ },
+ {
+  "row": 65,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/juicebox/autopilot",
+  "final": "https://trust.warden-ai.com/juicebox/agent",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 96411,
+  "sha": "af98c5a4a170e7a1"
+ },
+ {
+  "row": 66,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/ashby/ai-interviewer",
+  "final": "https://trust.warden-ai.com/ashby/ai-interviewer",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 96349,
+  "sha": "938ea94c8e3dfb9e"
+ },
+ {
+  "row": 67,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/tribepad/ai-talent-matching",
+  "final": "https://trust.warden-ai.com/tribepad/ai-talent-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 74763,
+  "sha": "5ca3239ff81d6609"
+ },
+ {
+  "row": 68,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/whippy/ai-interviewer",
+  "final": "https://trust.warden-ai.com/whippy/ai-interviewer",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 107835,
+  "sha": "789a1296f02641d9"
+ },
+ {
+  "row": 69,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/braintrust/ai-resume-screener",
+  "final": "https://trust.warden-ai.com/braintrust/ai-resume-screener",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 107132,
+  "sha": "0554bbde23bd7e99"
+ },
+ {
+  "row": 70,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/aquent/matching-engine",
+  "final": "https://trust.warden-ai.com/aquent/matching-engine",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 72355,
+  "sha": "a9c38e439c21df0f"
+ },
+ {
+  "row": 71,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/orbio/cv-screening",
+  "final": "https://trust.warden-ai.com/orbio/cv-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 155297,
+  "sha": "521739d9a383f9c4"
+ },
+ {
+  "row": 72,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/inploi/ai-application-scoring",
+  "final": "https://trust.warden-ai.com/inploi/ai-application-scoring",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 80106,
+  "sha": "54c40956e0d2fc33"
+ },
+ {
+  "row": 73,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/megahr/ai-resume-screening",
+  "status": "fail",
+  "note": "HTTP Error 404: Not Found"
+ },
+ {
+  "row": 74,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/tofu/ai-resume-review",
+  "final": "https://trust.warden-ai.com/tofu/ai-resume-review",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 63395,
+  "sha": "b5ab2386139e827d"
+ },
+ {
+  "row": 75,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/beamery/ai-talent-match",
+  "final": "https://trust.warden-ai.com/beamery/ai-talent-match",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 74432,
+  "sha": "a8db6318d346c7dd"
+ },
+ {
+  "row": 76,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/recruitmentsmart/ai-candidate-screening",
+  "final": "https://trust.warden-ai.com/recruitmentsmart/ai-candidate-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 96676,
+  "sha": "df871dcdf2cbe132"
+ },
+ {
+  "row": 77,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/popp/cv-analysis",
+  "final": "https://trust.warden-ai.com/popp/cv-analysis",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 163178,
+  "sha": "37845eebb22c6f53"
+ },
+ {
+  "row": 78,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/endorsed/ai-applicant-reviewer-historical",
+  "final": "https://trust.warden-ai.com/endorsed/ai-applicant-reviewer-historical",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 57758,
+  "sha": "790f50edb9b84292"
+ },
+ {
+  "row": 79,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/metaview/application-review",
+  "final": "https://trust.warden-ai.com/metaview/application-review",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 80372,
+  "sha": "93dd01082897d2ab"
+ },
+ {
+  "row": 80,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/kula/ai-scoring",
+  "final": "https://trust.warden-ai.com/kula/ai-scoring",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 95807,
+  "sha": "5050332a64f186eb"
+ },
+ {
+  "row": 81,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/converzai/ai-candidate-matching",
+  "final": "https://trust.warden-ai.com/converzai/ai-candidate-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 92967,
+  "sha": "3b79413b9dc86eb8"
+ },
+ {
+  "row": 82,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/scalis/ai-resume-screening",
+  "final": "https://trust.warden-ai.com/scalis/ai-resume-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 77927,
+  "sha": "4f29fb882ced35cb"
+ },
+ {
+  "row": 83,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/loxo/candidate-relevancy-engine",
+  "final": "https://trust.warden-ai.com/loxo/candidate-relevancy-engine",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 75405,
+  "sha": "1e8667c82ff8f2cd"
+ },
+ {
+  "row": 84,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/sense/candidate-matching",
+  "final": "https://trust.warden-ai.com/sense/candidate-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 130419,
+  "sha": "667adf580d321395"
+ },
+ {
+  "row": 85,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/hipeople/ai-application-screening",
+  "final": "https://trust.warden-ai.com/hipeople/ai-application-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 100908,
+  "sha": "774d75e8d8fb39f2"
+ },
+ {
+  "row": 86,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/wellfound/ai-resume-screening",
+  "final": "https://trust.warden-ai.com/wellfound/ai-resume-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 63531,
+  "sha": "6829ef5b920d160b"
+ },
+ {
+  "row": 87,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/factoryfix/ai-interviewer",
+  "final": "https://trust.warden-ai.com/factoryfix/ai-interviewer",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 80440,
+  "sha": "2084f329490d8d41"
+ },
+ {
+  "row": 88,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/hireez/candidate-sourcing",
+  "final": "https://trust.warden-ai.com/hireez/candidate-sourcing",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 92692,
+  "sha": "01182787e2ae2b0e"
+ },
+ {
+  "row": 89,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/webbtree/resume-screening",
+  "final": "https://trust.warden-ai.com/webbtree/resume-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 60431,
+  "sha": "ef141ea5d3bb3bfd"
+ },
+ {
+  "row": 90,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/findem/ai-applicant-matching",
+  "final": "https://trust.warden-ai.com/findem/ai-applicant-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 179151,
+  "sha": "83411c045df06966"
+ },
+ {
+  "row": 91,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/tenzo/ai-screening-agent",
+  "final": "https://trust.warden-ai.com/tenzo/ai-screening-agent",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 104191,
+  "sha": "ad04a3e39799ae11"
+ },
+ {
+  "row": 92,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/heymilo/ai-candidate-screening",
+  "final": "https://trust.warden-ai.com/heymilo/ai-candidate-screening",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 92984,
+  "sha": "0bdcde04a021e7f6"
+ },
+ {
+  "row": 93,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/jackandjill/ai-candidate-matching",
+  "final": "https://trust.warden-ai.com/jackandjill/ai-candidate-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 96545,
+  "sha": "620b65eb29da83f1"
+ },
+ {
+  "row": 94,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/kyloe/ai-candidate-ranking",
+  "status": "fail",
+  "note": "HTTP Error 404: Not Found"
+ },
+ {
+  "row": 95,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/daxtra/candidate-matching",
+  "final": "https://trust.warden-ai.com/daxtra/candidate-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 96300,
+  "sha": "daabcfd56542a7a8"
+ },
+ {
+  "row": 96,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/hallo/ai-assessment",
+  "final": "https://trust.warden-ai.com/hallo/ai-assessment",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 60147,
+  "sha": "0f99facd3bab51bd"
+ },
+ {
+  "row": 97,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/clara/applicant-match-scoring",
+  "final": "https://trust.warden-ai.com/clara/applicant-match-scoring",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 106304,
+  "sha": "2a09cd996d96f3ba"
+ },
+ {
+  "row": 98,
+  "kind": "original",
+  "url": "https://trust.warden-ai.com/pageup/skills-matching",
+  "final": "https://trust.warden-ai.com/pageup/skills-matching",
+  "status": "ok",
+  "ext": "html",
+  "bytes": 63546,
+  "sha": "bd5522a010bb7b28"
+ }
+]

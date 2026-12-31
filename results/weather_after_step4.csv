@@ -1,0 +1,5 @@
+labels,group,choices,flagged,mean_share_of_draws,median_regret
+500,within tolerance,32,0,0.006,0.0
+500,costly,25,8,0.416,0.316
+1000,within tolerance,32,0,0.013,0.0
+1000,costly,25,13,0.536,0.316
