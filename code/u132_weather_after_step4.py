@@ -31,3 +31,12 @@ e = pd.read_csv(R / 'e2e_weather.csv').merge(a, on=['cell', 'seed'])
 o2 = e[e.n.isin([500, 1000])].groupby(['n', 'costly']).agg(choices=('cell', lambda x: len(set(zip(x, e.loc[x.index, 'seed'])))), keep=('rr_keep', 'mean'), tree=('rr_tree', 'mean')).reset_index()
 o2['keep'] = (100 * o2.keep).round(1); o2['tree'] = (100 * o2.tree).round(1); o2.to_csv(R / 'weather_after_step4_regret.csv', index=False); print(o2.to_string(index=False))
 al = e[e.n.isin([500, 1000])].groupby('n').agg(keep=('rr_keep', 'mean'), tree=('rr_tree', 'mean')); print((100 * al).round(1).to_string())
+
+# Third read-out, added 2027-01-01: medians over the same choices (each choice's value is its mean
+# over the 20 draws), if the winner is kept and at the end of the tree.
+import json
+q = e[e.n.isin([500, 1000])].groupby(['cell', 'seed', 'n', 'costly'])[['rr_keep', 'rr_tree']].mean().reset_index(); md = {}
+for n in (500, 1000):
+    for lab, g in (('costly', q[(q.n == n) & q.costly]), ('others', q[(q.n == n) & ~q.costly]), ('all', q[q.n == n])):
+        md[f'{lab}_{n}'] = dict(choices=len(g), keep=round(100 * float(g.rr_keep.median()), 1), tree=round(100 * float(g.rr_tree.median()), 1), below=int((g.rr_tree <= 0.05).sum()), keep_below=int((g.rr_keep <= 0.05).sum()))
+json.dump(md, open(R / 'weather_after_step4_medians.json', 'w'), indent=1); print(md)

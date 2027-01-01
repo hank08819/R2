@@ -1,0 +1,385 @@
+{
+ "total": {
+  "audits": 60,
+  "completed": 60,
+  "conclusion_follows_record": 60,
+  "reports_two_audits": 30,
+  "same_usable": 30,
+  "same_not_determinate": 30,
+  "same_conclusion": 30,
+  "reports_both_HOLDS": 20,
+  "reports_both_NOT_DETERMINATE": 10,
+  "reports_both_NO_USABLE_COMPARISON": 0
+ },
+ "entries_stated_of_audits": {
+  "W1": 43,
+  "W2": 34,
+  "T1": 35,
+  "V1": 8,
+  "V2": 0,
+  "C1": 45,
+  "C2": 7
+ },
+ "by_report": {
+  "r003": [
+   [
+    12,
+    1,
+    "NOT_DETERMINATE"
+   ],
+   [
+    12,
+    1,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r005": [
+   [
+    15,
+    15,
+    "NOT_DETERMINATE"
+   ],
+   [
+    15,
+    15,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r009": [
+   [
+    3,
+    0,
+    "HOLDS"
+   ],
+   [
+    3,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r018": [
+   [
+    14,
+    0,
+    "HOLDS"
+   ],
+   [
+    14,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r026": [
+   [
+    12,
+    0,
+    "HOLDS"
+   ],
+   [
+    12,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r045": [
+   [
+    11,
+    7,
+    "NOT_DETERMINATE"
+   ],
+   [
+    11,
+    7,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r046": [
+   [
+    18,
+    0,
+    "HOLDS"
+   ],
+   [
+    18,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r050": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r053": [
+   [
+    1,
+    0,
+    "HOLDS"
+   ],
+   [
+    1,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r056": [
+   [
+    21,
+    7,
+    "NOT_DETERMINATE"
+   ],
+   [
+    21,
+    7,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r058": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r059": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r060": [
+   [
+    20,
+    0,
+    "HOLDS"
+   ],
+   [
+    20,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r065": [
+   [
+    11,
+    5,
+    "NOT_DETERMINATE"
+   ],
+   [
+    11,
+    5,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r066": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r067": [
+   [
+    11,
+    8,
+    "NOT_DETERMINATE"
+   ],
+   [
+    11,
+    8,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r068": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r070": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r071": [
+   [
+    20,
+    0,
+    "HOLDS"
+   ],
+   [
+    20,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r078": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r080": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r082": [
+   [
+    20,
+    0,
+    "HOLDS"
+   ],
+   [
+    20,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r083": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r084": [
+   [
+    11,
+    1,
+    "NOT_DETERMINATE"
+   ],
+   [
+    11,
+    1,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r086": [
+   [
+    11,
+    1,
+    "NOT_DETERMINATE"
+   ],
+   [
+    11,
+    1,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r089": [
+   [
+    11,
+    2,
+    "NOT_DETERMINATE"
+   ],
+   [
+    11,
+    2,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r092": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r093": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ],
+  "r096": [
+   [
+    11,
+    6,
+    "NOT_DETERMINATE"
+   ],
+   [
+    11,
+    6,
+    "NOT_DETERMINATE"
+   ]
+  ],
+  "r097": [
+   [
+    11,
+    0,
+    "HOLDS"
+   ],
+   [
+    11,
+    0,
+    "HOLDS"
+   ]
+  ]
+ }
+}

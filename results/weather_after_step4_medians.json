@@ -1,0 +1,44 @@
+{
+ "costly_500": {
+  "choices": 25,
+  "keep": 33.6,
+  "tree": 7.9,
+  "below": 6,
+  "keep_below": 0
+ },
+ "others_500": {
+  "choices": 32,
+  "keep": 0.0,
+  "tree": 0.0,
+  "below": 32,
+  "keep_below": 32
+ },
+ "all_500": {
+  "choices": 57,
+  "keep": 3.4,
+  "tree": 0.9,
+  "below": 38,
+  "keep_below": 32
+ },
+ "costly_1000": {
+  "choices": 25,
+  "keep": 33.6,
+  "tree": 5.5,
+  "below": 12,
+  "keep_below": 0
+ },
+ "others_1000": {
+  "choices": 32,
+  "keep": 0.0,
+  "tree": 0.0,
+  "below": 32,
+  "keep_below": 32
+ },
+ "all_1000": {
+  "choices": 57,
+  "keep": 3.4,
+  "tree": 0.7,
+  "below": 44,
+  "keep_below": 32
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "identical_comparison_lists": 54,
+ "entry_agreement": {
+  "W1": 52,
+  "W2": 53,
+  "T1": 54,
+  "V1": 54,
+  "V2": 54,
+  "C1": 54,
+  "C2": 54
+ },
+ "entries_all_agree": 52,
+ "entry_pairs_agree": 375,
+ "entry_pairs": 378,
+ "all_determinate": 33,
+ "all_determinate_with_below": 1,
+ "yes_of_108": {
+  "W1": 102,
+  "W2": 87,
+  "T1": 80,
+  "V1": 16,
+  "V2": 0,
+  "C1": 104,
+  "C2": 14
+ }
+}

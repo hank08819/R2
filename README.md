@@ -313,9 +313,51 @@ redistributed here; `u123_ll144_fetch.py` and `u123b_ll144_text.py` download the
 tracker into `ll144_study/text/`, which the script needs for its check that each count is printed. It uses the uncertainty entry of the
 record, not the deployment regret test.
 
-**Audit of the numbers.** `code/u10_audit_facct_v3.py` now covers 406 items.
+**Every certification under an estimated weight.** `code/u143_after_step4_all.py` follows every
+step-2 certification of the three studies at a new place or time, under all three estimated
+weights, to the end of the tree (`results/after_step4_all.csv`, `results/after_step4_all_choices.json`). It reads existing result files only.
+
+**A weight set by a third party.** `code/u144_msb_external_weight.py` repeats the Multi-SWE-bench
+study with the deployment weight taken from the language shares of the Stack Overflow Developer
+Survey 2024, for each of its three groups of respondents (`results/msb_external_weight.csv`). The
+shares are written in the script with their source.
+
+**Third simulated audit.** `audit_packet_v3/` holds a decision task: twelve cases (six on COMPAS,
+six on Multi-SWE-bench), each with the benchmark losses; an agent answers accept, reject or need
+labels, and the answers are scored on a held-out half the agents did not have. `SIM3_PROTOCOL.md` is
+the protocol; it describes two arms (with and without the record). `u146_sim3_gen.py` builds the
+cases and the agent folders, `rerun3.py` recomputes a record from a loss table, and
+`sim3_results.zip` holds the decisions of the twelve agents, the key and the read-out. Unzip it
+inside `audit_packet_v3/`; then `u147_sim3_readout.py` recomputes the counts.
+
+**Simulated audit on published reports.** `audit_packet_v4/` is the task on the 54 published Local
+Law 144 reports: an agent codes the entries of the record, copies every table and runs
+`make_record.py`, which adds a 95 percent interval to each printed impact ratio. Every report is
+audited by two agents on different language models. `SIM4_PROTOCOL.md` is the protocol, with the
+two later draws marked as added after the first was read (`u148`, `u150`, `u151` build the three
+draws of 12, 12 and 30 reports). `sim4_results.zip` holds the 108 records by draw and agent, the
+read-outs, the row-by-row check (`sim4_checks.json`) and the durations. Free-text fields written by
+the agents are removed; no category, employer or auditor is recorded. Unzip it inside
+`audit_packet_v4/`; then `python u149_sim4_readout.py sim4_results/draw1` (or `draw2`, `draw3`)
+recomputes the counts. The report texts are not redistributed.
+
+**Simulated audit on premarket summaries.** `audit_packet_v5/` is the same task on 36 public
+510(k) summaries of AI-enabled medical devices. `fda_study/ai_enabled_devices_list.csv` is the FDA
+list as downloaded on 2027-01-01, `u152_fda_draw.py` draws and downloads the summaries
+(`fda_study/draw.json`, `fda_study/key.json`), and `SIM5_PROTOCOL.md` is the protocol, written
+before any summary of the sample was read, with the clarifications made after a pilot on three
+summaries outside the sample. `make_record5.py` adds a 95 percent Wilson interval to each
+proportion reported with its number of cases. `sim5_results.zip` holds the 72 records by batch and
+agent, the pilot records, the read-out and the durations; unzip it inside `audit_packet_v5/`, then
+`u154_sim5_readout.py` recomputes the counts. The summaries themselves are not redistributed.
+
+All of these are simulations by AI agents; no human auditor took part.
+
+**Audit of the numbers.** `code/u10_audit_facct_v3.py` now covers 423 items.
 
 ## Changes
+
+- 2027-01-01 (second update): added `audit_packet_v3/`, `audit_packet_v4/`, `audit_packet_v5/` and `fda_study/` (three further simulated audits), their read-outs in `results/`, and the audit script at 423 items.
 
 - 2027-01-01: added `u137`, `u138`, `u141` with their result files, the Multi-SWE-bench results, `audit_packet_v2/` (second simulated audit), and `ll144_study/u142_ll144_recalc.py` with `ll144_study/recalc/`. See "Additions of 2027-01-01" above.
 

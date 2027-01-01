@@ -1,0 +1,31 @@
+{
+ "total": {
+  "audits": 108,
+  "completed": 108,
+  "conclusion_follows_record": 108,
+  "reports_two_audits": 54,
+  "same_usable": 54,
+  "same_not_determinate": 54,
+  "same_conclusion": 54,
+  "reports_both_HOLDS": 33,
+  "reports_both_NOT_DETERMINATE": 21,
+  "reports_both_NO_USABLE_COMPARISON": 0
+ },
+ "entries_stated_of_audits": {
+  "W1": 88,
+  "W2": 75,
+  "T1": 69,
+  "V1": 16,
+  "V2": 0,
+  "C1": 89,
+  "C2": 13
+ },
+ "not_determinate_by_data": {
+  "historical": 8,
+  "test": 11,
+  "unstated": 1,
+  "both": 1
+ },
+ "usable": 763,
+ "not_det_rows": 123
+}

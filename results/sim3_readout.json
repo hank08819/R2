@@ -1,0 +1,37 @@
+{
+ "control": {
+  "decisions": 72,
+  "decided": 38,
+  "decided_within": 32,
+  "wrong": 0,
+  "wrong_within": 0,
+  "decided_det_record": 24,
+  "wrong_det_record": 0,
+  "decided_above": 6,
+  "wrong_above": 0,
+  "decided_undet_record": 14,
+  "wrong_undet_record": 0,
+  "need_labels": 34,
+  "need_labels_above": 18,
+  "need_labels_within": 16
+ },
+ "record": {
+  "decisions": 72,
+  "decided": 25,
+  "decided_within": 24,
+  "wrong": 0,
+  "wrong_within": 0,
+  "decided_det_record": 24,
+  "wrong_det_record": 0,
+  "reproduced": 25,
+  "decided_following_verdict": 24,
+  "need_labels": 47,
+  "need_labels_above": 23,
+  "need_labels_within": 24,
+  "reproduced_all": 72,
+  "decided_above": 1,
+  "wrong_above": 0,
+  "decided_undet_record": 1,
+  "wrong_undet_record": 0
+ }
+}
