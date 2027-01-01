@@ -20,9 +20,9 @@ First unpack the result files, which creates `results/universal/`:
 unzip results_universal.zip -d results
 ```
 
-To check the paper against the result files, without rerunning any experiment, put
-`NMI_V9_anon.tex` and `NMI_V9_SI_anon.tex` (or the named `NMI_V9.tex` and `NMI_V9_SI.tex`)
-in `paper/` and run:
+To check the paper against the result files, without rerunning any experiment, put the
+manuscript source files in `paper/`, under the file names listed in `_PAIRS` at the top of the
+script, and run:
 
 ```
 python3 code/u10_audit.py          # 143 numbers; exits with an error if any has drifted
