@@ -1,4 +1,4 @@
-# Code for "When can benchmark rankings be trusted for AI deployment?"
+# Code for "A Regret Test for Auditable Model and Agent Selection Under Deployment Shift"
 
 Analysis code for the manuscript. Every number in the paper is produced by one of these
 scripts and written to a CSV file under `results/universal/`.
@@ -234,7 +234,8 @@ Run `u63`, then `u64` on a GPU machine (`embed <gpu> <ngpu>` per GPU, then `proj
 
 ## Additions for the revision (2026-12-31)
 
-Everything below is new in this update. Paths are relative to the repository root.
+Everything below is new in this update. Paths are relative to the repository root. The scripts write their
+tables to `results/universal/`; copies of the eight new tables are in `results/`.
 
 **Machine-checked proofs.** `lean/AIGDT.lean` (Lean 4, toolchain in `lean/lean-toolchain`, with
 Mathlib) states and proves the propositions of the paper: six in full and three in part. The file
@@ -246,7 +247,7 @@ in a Lake project that depends on Mathlib and run `lake env lean AIGDT.lean`.
 per-task results of the agents on the full SWE-bench test split), `task_repo.csv` (task and
 repository of the 2,294 tasks) and `raw.csv` (the Verified board).
 
-| Script | What it does | Writes (`results/`) |
+| Script | What it does | Writes (`results/universal/`) |
 |---|---|---|
 | `code/u129_agent_scale.py` | 24 agents, five splits, benchmarks of 250, 500 and about 1,144 tasks, nine deployments | `agent_scale.csv` |
 | `code/u131_agent_scale2.py` | all 2,294 tasks as the benchmark; 173 against 24 agents on the 500 Verified tasks | `agent_scale2.csv` |

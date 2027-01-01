@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Authors withheld for double-anonymized review. Citation details will be added on publication."
-title: "Leaderboards and R² Rank Models for a Deployment They Do Not See: code and result files"
+title: "A Regret Test for Auditable Model and Agent Selection Under Deployment Shift: code and result files"
 authors:
   - name: "Anonymous authors"
 license: MIT
