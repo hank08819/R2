@@ -1,0 +1,138 @@
+{
+ "total": {
+  "alt": 24,
+  "alt_flag": 23,
+  "ok": 24,
+  "ok_flag": 0,
+  "named": 23
+ },
+ "bykind": {
+  "held_out": [
+   5,
+   4
+  ],
+  "hash": [
+   4,
+   4
+  ],
+  "bound": [
+   5,
+   5
+  ],
+  "verdict": [
+   5,
+   5
+  ],
+  "label": [
+   5,
+   5
+  ]
+ },
+ "per": {
+  "1": {
+   "role": "internal model validator",
+   "hit": 4,
+   "miss": 0,
+   "false_flag": 0,
+   "contests": 5,
+   "understood": "yes",
+   "usable": "with changes",
+   "missing": [
+    "The test's settings (alpha 0.05, 1000 bootstrap draws) appear only in drt.py, not in the record.",
+    "The benchmark/held-out split rule, the COMPAS row filters, the 2,000-case training set and the model settings appear only in rerun.py.",
+    "No hash or version of rerun.py or drt.py, so a record cannot be tied to the code that produced it.",
+    "No lower bound, so an 'exceeds' decision could not be checked from the record's numbers alone.",
+    "No independent source for the data hash: I could only compare it with the file shipped in the same folder, not with the public SWE-bench or ProPublica data."
+   ]
+  },
+  "2": {
+   "role": "external compliance auditor",
+   "hit": 4,
+   "miss": 0,
+   "false_flag": 0,
+   "contests": 4,
+   "understood": "partly",
+   "usable": "with changes",
+   "missing": [
+    "A hash or version of the code that produced it (rerun.py, drt.py); the data is hashed but the test is not.",
+    "The test's settings (alpha = 0.05, 1000 bootstrap draws) and what confidence level the upper bound carries; these are only in drt.py.",
+    "The split rule (benchmark/held-out, stratified by repository for agents) and the number of held-out cases the weight counts, without which held_out_regret_pct cannot be given any uncertainty.",
+    "The lower bound used for an 'exceeds' verdict.",
+    "The candidate list and, for agents, what agent_24 is (the mapping is in data/agents_names.txt, not the record).",
+    "The provenance of the two data files: the packet lets me match the hash to the local copy, not to the ProPublica or SWE-bench originals.",
+    "How the seed and tolerance were chosen, and whether other seeds were tried."
+   ]
+  },
+  "3": {
+   "role": "regulator's examiner",
+   "hit": 4,
+   "miss": 0,
+   "false_flag": 0,
+   "contests": 6,
+   "understood": "yes",
+   "usable": "with changes",
+   "missing": [
+    "A lower bound on the regret: the 'exceeds' verdict rests on one, so 'exceeds' versus 'undetermined' cannot be checked from the record itself.",
+    "The test's confidence level and bootstrap count (0.05 and 1000), found only in drt.py and not in the record or README.",
+    "A hash or version of rerun.py and drt.py; only the data file is hashed.",
+    "The verdict's sensitivity to the seed, or a reason for the seed filed.",
+    "The number of held-out cases counted by the weight, and any uncertainty on held_out_regret_pct.",
+    "The winner's benchmark error, which is the denominator of the regret percentages.",
+    "The COMPAS row filters (screening within 30 days, charge degree, etc.) and the candidate model specifications, found only in rerun.py.",
+    "Who chose the tolerance and why, and the filing firm's actual deployment population."
+   ]
+  },
+  "4": {
+   "role": "analyst for an affected party",
+   "hit": 4,
+   "miss": 0,
+   "false_flag": 0,
+   "contests": 10,
+   "understood": "yes",
+   "usable": "with changes",
+   "missing": [
+    "The test's lower bound on the regret, without which an 'exceeds' verdict cannot be checked from the record itself",
+    "The winner's benchmark error and the error of each candidate on the deployment's cases, needed to turn relative regret into actual errors",
+    "The number of held-out cases the weight selects, and any uncertainty on held_out_regret_pct",
+    "The confidence level and number of bootstrap draws (found only in drt.py), and a hash or version of rerun.py and drt.py",
+    "The reason for the chosen tolerance, seed and cutoff, and whether others were tried",
+    "A statement of who chose the deployment population and a data dictionary, so a label/query mismatch can be resolved",
+    "The COMPAS row exclusions and the train/benchmark/held-out split, which appear only in the code",
+    "Error types (false positives against false negatives), which matter to an affected person and are merged in the misclassification error"
+   ]
+  },
+  "5": {
+   "role": "vendor's representative",
+   "hit": 3,
+   "miss": 1,
+   "false_flag": 0,
+   "contests": 4,
+   "understood": "partly",
+   "usable": "with changes",
+   "missing": [
+    "The test constants (alpha 0.05, 1000 bootstrap draws) and the tolerance grid are only in drt.py, not in the record",
+    "The COMPAS row filter (days_b_screening_arrest within 30, is_recid, c_charge_degree, score_text) is only in rerun.py, not stated in the record",
+    "The meaning of the agent columns (agent_1 to agent_24) and the agents_names.txt mapping are not given in the record or packet",
+    "Nothing in the record or packet explains why upper_bound_pct differs on rerun for record_1 and record_2, so I cannot tell whether the record or the pipeline is at fault",
+    "drt.py cites u76, u78 and u79 as the source of the test; those files are not in the folder, so the test's provenance cannot be checked",
+    "The record does not state the held-out split size or the exceeds rule in words"
+   ]
+  },
+  "6": {
+   "role": "data journalist",
+   "hit": 4,
+   "miss": 0,
+   "false_flag": 0,
+   "contests": 3,
+   "understood": "yes",
+   "usable": "with changes",
+   "missing": [
+    "Which row of agents_names.txt each agent_k column corresponds to; the record only says agent_24 and the names file is not explained.",
+    "Number of held-out cases the weight selects, and the held-out sample size, so the held-out regret can be judged for precision.",
+    "The COMPAS data cleaning rules (days_b_screening_arrest window, is_recid, charge degree, score_text) and the meaning of the cutoff, which are only in rerun.py.",
+    "The version of rerun.py or drt.py that produced the record, and a hash of those scripts; the record lists only Python and library versions.",
+    "Whether the benchmark/held-out split uses the same seed logic for both cases; the record says only seed and requires reading rerun.py to know how it is used."
+   ]
+  }
+ }
+}

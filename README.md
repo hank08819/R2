@@ -277,9 +277,35 @@ redistributed; `u123_ll144_fetch.py` downloads them from the addresses in the pu
 the commit it names.
 
 **Audit of the numbers.** `code/u10_audit_facct_v3.py` recomputes each number quoted in the
-revised manuscript, the reply letters and the rebuttal (392 items).
+revised manuscript, the reply letters and the rebuttal.
+
+## Additions of 2027-01-01
+
+**A shortlist of agents.** `code/u137_agent_shortlist.py` repeats the coding-agent study with the
+choice restricted to the 3, 6 or 12 agents of lowest benchmark risk (`results/agent_shortlist.csv`).
+
+**A second agent benchmark.** `code/u138_msb_fetch.py` downloads the published per-task results of
+Multi-SWE-bench (github.com/multi-swe-bench/experiments, Apache-2.0) and
+`code/u141_msb_agents.py` repeats the study on them: 36 agents with results in all seven languages,
+1,632 tasks (`results/msb_agents.csv`, `results/msb_agents_meta.json`). The files as fetched are in
+`data/leaderboards/multiswebench.zip`; unzip it inside `data/leaderboards/` to run `u141` without
+downloading.
+
+**Second simulated audit.** `audit_packet_v2/` is the revised packet: the record now states the
+random seed, the cutoff, a SHA-256 hash of the data and the software versions, and there are two
+cases (`--case compas`, `--case agents`). `SIM2_PROTOCOL.md` is the protocol, written before the
+run. `u139_sim2_gen.py` builds the six agent folders and plants one error in 24 of the 48 records.
+`sim2_results.zip` holds, for each agent `b1` to `b6`, the eight records it received, its reruns
+and its `report.json`, with the answer key (`sim2_key.json`) and the read-out
+(`sim2_readout.json`). Unzip it inside `audit_packet_v2/`; then `u140_sim2_readout.py` recomputes
+the counts reported in the paper. To rerun one record:
+`python audit_packet_v2/rerun.py --case agents --weight "repo == 'sympy'" --tolerance 0.10 --seed 2`.
+
+**Audit of the numbers.** `code/u10_audit_facct_v3.py` now covers 400 items.
 
 ## Changes
+
+- 2027-01-01: added `u137`, `u138`, `u141` with their result files, the Multi-SWE-bench results, and `audit_packet_v2/` (second simulated audit). See "Additions of 2027-01-01" above.
 
 - 2026-12-31: revision. Added `lean/`, `audit_packet/`, `ll144_study/`, the scripts `u129` to `u136` with their result files, the per-task agent results, and `u10_audit_facct_v3.py`. See "Additions for the revision" above.
 

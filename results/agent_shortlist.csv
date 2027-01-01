@@ -1,0 +1,217 @@
+design,seed,k,deployment,rr,rr_ucb,c05,c10,c20,x05,x10,x20
+held-out,0,3,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,0,3,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,0,3,pytest alone,0.0,0.1936425458556716,0,0,1,0,0,0
+held-out,0,3,scikit-learn alone,0.0,0.0,1,1,1,0,0,0
+held-out,0,3,sphinx alone,0.0,0.03317606738051336,1,1,1,0,0,0
+held-out,0,3,sympy alone,0.0,0.008329798931900492,1,1,1,0,0,0
+held-out,0,3,xarray alone,0.0,0.0638540399277753,0,1,1,0,0,0
+held-out,0,3,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,0,3,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,0,6,django alone,0.0,0.012776662174235598,1,1,1,0,0,0
+held-out,0,6,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,0,6,pytest alone,0.0,0.24569275480316322,0,0,0,0,0,0
+held-out,0,6,scikit-learn alone,0.0,0.016659949883440318,1,1,1,0,0,0
+held-out,0,6,sphinx alone,0.0,0.07098465106455028,0,1,1,0,0,0
+held-out,0,6,sympy alone,0.0,0.037022782555522556,1,1,1,0,0,0
+held-out,0,6,xarray alone,0.0,0.1094227586989969,0,0,1,0,0,0
+held-out,0,6,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,0,6,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,0,12,django alone,0.0,0.032818599441550446,1,1,1,0,0,0
+held-out,0,12,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,0,12,pytest alone,0.0,0.29210166692162065,0,0,0,0,0,0
+held-out,0,12,scikit-learn alone,0.0,0.047928406671916814,1,1,1,0,0,0
+held-out,0,12,sphinx alone,0.0,0.11691566900738092,0,0,1,0,0,0
+held-out,0,12,sympy alone,0.0,0.058332352820128865,0,1,1,0,0,0
+held-out,0,12,xarray alone,0.0,0.15716012964645187,0,0,1,0,0,0
+held-out,0,12,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,0,12,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,0,24,django alone,0.0,0.042341521384211746,1,1,1,0,0,0
+held-out,0,24,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,0,24,pytest alone,0.0,0.33124858426363113,0,0,0,0,0,0
+held-out,0,24,scikit-learn alone,0.0,0.07961896547943957,0,1,1,0,0,0
+held-out,0,24,sphinx alone,0.0,0.1349373965394865,0,0,1,0,0,0
+held-out,0,24,sympy alone,0.0,0.07407002609780824,0,1,1,0,0,0
+held-out,0,24,xarray alone,0.0,0.19337769432588942,0,0,1,0,0,0
+held-out,0,24,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,0,24,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,1,3,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,1,3,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,1,3,pytest alone,0.0,0.26436917834761653,0,0,0,0,0,0
+held-out,1,3,scikit-learn alone,0.0,0.10222744681996007,0,0,1,0,0,0
+held-out,1,3,sphinx alone,0.0,0.018709028941091527,1,1,1,0,0,0
+held-out,1,3,sympy alone,0.0,0.04136627504475967,1,1,1,0,0,0
+held-out,1,3,xarray alone,0.0,0.13583856013865783,0,0,1,0,0,0
+held-out,1,3,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,1,3,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,1,6,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,1,6,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,1,6,pytest alone,0.0,0.2929617876937836,0,0,0,0,0,0
+held-out,1,6,scikit-learn alone,0.0,0.1241730139223621,0,0,1,0,0,0
+held-out,1,6,sphinx alone,0.0,0.04285677324727142,1,1,1,0,0,0
+held-out,1,6,sympy alone,0.0,0.060281195045857154,0,1,1,0,0,0
+held-out,1,6,xarray alone,0.0,0.16898248918778785,0,0,1,0,0,0
+held-out,1,6,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,1,6,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,1,12,django alone,0.0,0.001903039391008181,1,1,1,0,0,0
+held-out,1,12,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,1,12,pytest alone,0.0,0.345277386528561,0,0,0,0,0,0
+held-out,1,12,scikit-learn alone,0.0,0.16134998303118606,0,0,1,0,0,0
+held-out,1,12,sphinx alone,0.0,0.07483184324849382,0,1,1,0,0,0
+held-out,1,12,sympy alone,0.0,0.08021179388724868,0,1,1,0,0,0
+held-out,1,12,xarray alone,0.0,0.21684577175916744,0,0,0,0,0,0
+held-out,1,12,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,1,12,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,1,24,django alone,0.0,0.014991393152519001,1,1,1,0,0,0
+held-out,1,24,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,1,24,pytest alone,0.0,0.3672762424068089,0,0,0,0,0,0
+held-out,1,24,scikit-learn alone,0.0,0.1875250764425133,0,0,1,0,0,0
+held-out,1,24,sphinx alone,0.0,0.09528471343111694,0,1,1,0,0,0
+held-out,1,24,sympy alone,0.0,0.09485105706332639,0,1,1,0,0,0
+held-out,1,24,xarray alone,0.0,0.24790018567640698,0,0,0,0,0,0
+held-out,1,24,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,1,24,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,2,3,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,3,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,3,pytest alone,0.0,0.08899290907185885,0,1,1,0,0,0
+held-out,2,3,scikit-learn alone,0.0,0.16218742947129638,0,0,1,0,0,0
+held-out,2,3,sphinx alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,3,sympy alone,0.0,0.0011018587567434136,1,1,1,0,0,0
+held-out,2,3,xarray alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,3,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,2,3,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,2,6,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,6,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,6,pytest alone,0.0,0.12378724601803409,0,0,1,0,0,0
+held-out,2,6,scikit-learn alone,0.0,0.19778970963943815,0,0,1,0,0,0
+held-out,2,6,sphinx alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,6,sympy alone,0.0,0.022000748649203053,1,1,1,0,0,0
+held-out,2,6,xarray alone,0.0,0.08698171258295972,0,1,1,0,0,0
+held-out,2,6,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,2,6,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,2,12,django alone,0.0,0.0012537739870966955,1,1,1,0,0,0
+held-out,2,12,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,12,pytest alone,0.0,0.17047906930012627,0,0,1,0,0,0
+held-out,2,12,scikit-learn alone,0.0,0.2293612650672907,0,0,0,0,0,0
+held-out,2,12,sphinx alone,0.0,0.019349843424355653,1,1,1,0,0,0
+held-out,2,12,sympy alone,0.0,0.04888099739774263,1,1,1,0,0,0
+held-out,2,12,xarray alone,0.0,0.13419368532975245,0,0,1,0,0,0
+held-out,2,12,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,2,12,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,2,24,django alone,0.0,0.016643173992005062,1,1,1,0,0,0
+held-out,2,24,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,2,24,pytest alone,0.0,0.1998147969326489,0,0,1,0,0,0
+held-out,2,24,scikit-learn alone,0.0,0.25691502991985965,0,0,0,0,0,0
+held-out,2,24,sphinx alone,0.0,0.03773654718992686,1,1,1,0,0,0
+held-out,2,24,sympy alone,0.0,0.07711598689714924,0,1,1,0,0,0
+held-out,2,24,xarray alone,0.0,0.16452366989780023,0,0,1,0,0,0
+held-out,2,24,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,2,24,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,3,3,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,3,3,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,3,3,pytest alone,0.0,0.04489995886321359,1,1,1,0,0,0
+held-out,3,3,scikit-learn alone,0.0,0.08311681565191956,0,1,1,0,0,0
+held-out,3,3,sphinx alone,0.0,0.0,1,1,1,0,0,0
+held-out,3,3,sympy alone,0.0,0.09214777536299708,0,1,1,0,0,0
+held-out,3,3,xarray alone,0.0,0.016700143092189073,1,1,1,0,0,0
+held-out,3,3,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,3,3,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,3,6,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,3,6,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,3,6,pytest alone,0.0,0.07506159904893668,0,1,1,0,0,0
+held-out,3,6,scikit-learn alone,0.0,0.11219597775617804,0,0,1,0,0,0
+held-out,3,6,sphinx alone,0.0,0.019529399338991962,1,1,1,0,0,0
+held-out,3,6,sympy alone,0.0,0.12167424858344962,0,0,1,0,0,0
+held-out,3,6,xarray alone,0.0,0.170818906884345,0,0,1,0,0,0
+held-out,3,6,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,3,6,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,3,12,django alone,0.0,0.009432473274199785,1,1,1,0,0,0
+held-out,3,12,matplotlib alone,0.0,0.015342678929502584,1,1,1,0,0,0
+held-out,3,12,pytest alone,0.0,0.11991391661479871,0,0,1,0,0,0
+held-out,3,12,scikit-learn alone,0.0,0.1514251830980465,0,0,1,0,0,0
+held-out,3,12,sphinx alone,0.0,0.05790834926842508,0,1,1,0,0,0
+held-out,3,12,sympy alone,0.0,0.14476595985794552,0,0,1,0,0,0
+held-out,3,12,xarray alone,0.0,0.21785850688858674,0,0,0,0,0,0
+held-out,3,12,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,3,12,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,3,24,django alone,0.0,0.02077990398885312,1,1,1,0,0,0
+held-out,3,24,matplotlib alone,0.0,0.0415676189543999,1,1,1,0,0,0
+held-out,3,24,pytest alone,0.0,0.14838022091697942,0,0,1,0,0,0
+held-out,3,24,scikit-learn alone,0.0,0.17367865676497846,0,0,1,0,0,0
+held-out,3,24,sphinx alone,0.0,0.07630904460487324,0,1,1,0,0,0
+held-out,3,24,sympy alone,0.0,0.16307583644545268,0,0,1,0,0,0
+held-out,3,24,xarray alone,0.0,0.2446223418297834,0,0,0,0,0,0
+held-out,3,24,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,3,24,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,4,3,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,3,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,3,pytest alone,0.0,0.18053966982771422,0,0,1,0,0,0
+held-out,4,3,scikit-learn alone,0.0,0.12500346145458482,0,0,1,0,0,0
+held-out,4,3,sphinx alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,3,sympy alone,0.0,0.014927555688963144,1,1,1,0,0,0
+held-out,4,3,xarray alone,0.0,0.01759037310673986,1,1,1,0,0,0
+held-out,4,3,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,4,3,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,4,6,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,6,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,6,pytest alone,0.0,0.20816448635953133,0,0,0,0,0,0
+held-out,4,6,scikit-learn alone,0.0,0.15865871984226904,0,0,1,0,0,0
+held-out,4,6,sphinx alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,6,sympy alone,0.0,0.03666459514796105,1,1,1,0,0,0
+held-out,4,6,xarray alone,0.0,0.16874304640459695,0,0,1,0,0,0
+held-out,4,6,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,4,6,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,4,12,django alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,12,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,12,pytest alone,0.0,0.24189841098010742,0,0,0,0,0,0
+held-out,4,12,scikit-learn alone,0.0,0.18830062400466202,0,0,1,0,0,0
+held-out,4,12,sphinx alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,12,sympy alone,0.0,0.05545040582189321,0,1,1,0,0,0
+held-out,4,12,xarray alone,0.0,0.20452457330357401,0,0,0,0,0,0
+held-out,4,12,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,4,12,all but django,0.0,0.0,1,1,1,0,0,0
+held-out,4,24,django alone,0.0,0.011116741993571107,1,1,1,0,0,0
+held-out,4,24,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,24,pytest alone,0.0,0.2599640820178092,0,0,0,0,0,0
+held-out,4,24,scikit-learn alone,0.0,0.21074108026086616,0,0,0,0,0,0
+held-out,4,24,sphinx alone,0.0,0.0,1,1,1,0,0,0
+held-out,4,24,sympy alone,0.0,0.07137125500961028,0,1,1,0,0,0
+held-out,4,24,xarray alone,0.0,0.24590769728438583,0,0,0,0,0,0
+held-out,4,24,repositories equally,0.0,0.0,1,1,1,0,0,0
+held-out,4,24,all but django,0.0,0.0,1,1,1,0,0,0
+whole,0,3,django alone,0.0,0.0,1,1,1,0,0,0
+whole,0,3,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+whole,0,3,pytest alone,0.0,0.0,1,1,1,0,0,0
+whole,0,3,scikit-learn alone,0.0,0.025867848758439345,1,1,1,0,0,0
+whole,0,3,sphinx alone,0.0,0.0,1,1,1,0,0,0
+whole,0,3,sympy alone,0.0,0.008110669929460811,1,1,1,0,0,0
+whole,0,3,xarray alone,0.0,0.016093009259704003,1,1,1,0,0,0
+whole,0,3,repositories equally,0.0,0.0,1,1,1,0,0,0
+whole,0,3,all but django,0.0,0.0,1,1,1,0,0,0
+whole,0,6,django alone,0.0,0.0,1,1,1,0,0,0
+whole,0,6,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+whole,0,6,pytest alone,0.0,0.026742310881666908,1,1,1,0,0,0
+whole,0,6,scikit-learn alone,0.0,0.04899604704038213,1,1,1,0,0,0
+whole,0,6,sphinx alone,0.0,0.0,1,1,1,0,0,0
+whole,0,6,sympy alone,0.0,0.025486201061778586,1,1,1,0,0,0
+whole,0,6,xarray alone,0.0,0.0436452372172432,1,1,1,0,0,0
+whole,0,6,repositories equally,0.0,0.0,1,1,1,0,0,0
+whole,0,6,all but django,0.0,0.0,1,1,1,0,0,0
+whole,0,12,django alone,0.0,0.0,1,1,1,0,0,0
+whole,0,12,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+whole,0,12,pytest alone,0.0,0.05478516987042676,0,1,1,0,0,0
+whole,0,12,scikit-learn alone,0.0,0.06942988393491151,0,1,1,0,0,0
+whole,0,12,sphinx alone,0.0,0.0,1,1,1,0,0,0
+whole,0,12,sympy alone,0.0,0.04081211231104743,1,1,1,0,0,0
+whole,0,12,xarray alone,0.0,0.06865739767209306,0,1,1,0,0,0
+whole,0,12,repositories equally,0.0,0.0,1,1,1,0,0,0
+whole,0,12,all but django,0.0,0.0,1,1,1,0,0,0
+whole,0,24,django alone,0.0,0.0,1,1,1,0,0,0
+whole,0,24,matplotlib alone,0.0,0.0,1,1,1,0,0,0
+whole,0,24,pytest alone,0.0,0.07980459475838574,0,1,1,0,0,0
+whole,0,24,scikit-learn alone,0.0,0.08828738490347998,0,1,1,0,0,0
+whole,0,24,sphinx alone,0.0,0.0,1,1,1,0,0,0
+whole,0,24,sympy alone,0.0,0.052151229503279446,0,1,1,0,0,0
+whole,0,24,xarray alone,0.0,0.08446623641531281,0,1,1,0,0,0
+whole,0,24,repositories equally,0.0,0.0,1,1,1,0,0,0
+whole,0,24,all but django,0.0,0.0,1,1,1,0,0,0
