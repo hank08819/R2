@@ -67,7 +67,7 @@ deployment regret test (DRT): a selection-adjusted 95% upper bound on the regret
 the benchmark winner, valid although that winner was chosen on the same benchmark, and a
 verdict against a tolerance fixed in advance (`tol`, default 10%): certified, exceeds or
 undetermined. For a new place or time, a certified verdict is confirmed with a labeled
-spot-check, as the paper's decision tree prescribes.
+spot-check, as the paper's deployment tree prescribes.
 
 ```python
 from certify import certify
@@ -301,11 +301,23 @@ and its `report.json`, with the answer key (`sim2_key.json`) and the read-out
 the counts reported in the paper. To rerun one record:
 `python audit_packet_v2/rerun.py --case agents --weight "repo == 'sympy'" --tolerance 0.10 --seed 2`.
 
-**Audit of the numbers.** `code/u10_audit_facct_v3.py` now covers 400 items.
+**Published audits, read with the record.** `ll144_study/u142_ll144_recalc.py` adds a 95 percent
+sampling interval to the impact ratios printed in the published Local Law 144 bias-audit reports
+and counts the comparisons with the 0.8 threshold that are not determinate. Its header is the
+protocol, fixed before any table was copied; one rule added afterwards (a table printed again in
+another report is counted once) is marked there. `ll144_study/recalc/passA` and `passB` are the two
+independent copies of the tables (applicants, rate, printed ratio; no category, employer or auditor
+is recorded). `recalc/ll144_recalc_rows.csv` has one line per comparison and
+`recalc/ll144_recalc_readout.json` the counts reported in the paper. The report texts are not
+redistributed here; `u123_ll144_fetch.py` and `u123b_ll144_text.py` download them from the public
+tracker into `ll144_study/text/`, which the script needs for its check that each count is printed. It uses the uncertainty entry of the
+record, not the deployment regret test.
+
+**Audit of the numbers.** `code/u10_audit_facct_v3.py` now covers 406 items.
 
 ## Changes
 
-- 2027-01-01: added `u137`, `u138`, `u141` with their result files, the Multi-SWE-bench results, and `audit_packet_v2/` (second simulated audit). See "Additions of 2027-01-01" above.
+- 2027-01-01: added `u137`, `u138`, `u141` with their result files, the Multi-SWE-bench results, `audit_packet_v2/` (second simulated audit), and `ll144_study/u142_ll144_recalc.py` with `ll144_study/recalc/`. See "Additions of 2027-01-01" above.
 
 - 2026-12-31: revision. Added `lean/`, `audit_packet/`, `ll144_study/`, the scripts `u129` to `u136` with their result files, the per-task agent results, and `u10_audit_facct_v3.py`. See "Additions for the revision" above.
 

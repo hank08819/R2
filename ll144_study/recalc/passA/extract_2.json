@@ -1,0 +1,284 @@
+[
+{"report": 5, "states_08": "no", "prints_uncertainty": "no", "tables": [
+{"kind": "selection", "rows": [
+{"n": 980, "rate": 0.0378, "impact_ratio": 1.0},
+{"n": 1885, "rate": 0.0324, "impact_ratio": 0.8571}
+]},
+{"kind": "selection", "rows": [
+{"n": 65, "rate": 0.0615, "impact_ratio": 0.4718},
+{"n": 379, "rate": 0.0475, "impact_ratio": 0.3641},
+{"n": 130, "rate": 0.0923, "impact_ratio": 0.7077},
+{"n": 23, "rate": 0.1304, "impact_ratio": 1.0},
+{"n": 95, "rate": 0.0737, "impact_ratio": 0.5649},
+{"n": 0, "rate": null, "impact_ratio": 0.0},
+{"n": 0, "rate": null, "impact_ratio": 0.0}
+]},
+{"kind": "selection", "rows": [
+{"n": 20, "rate": 0.10, "impact_ratio": 0.50},
+{"n": 45, "rate": 0.0444, "impact_ratio": 0.2222},
+{"n": 153, "rate": 0.0458, "impact_ratio": 0.2288},
+{"n": 35, "rate": 0.0857, "impact_ratio": 0.4286},
+{"n": 10, "rate": 0.20, "impact_ratio": 1.0},
+{"n": 45, "rate": 0.0667, "impact_ratio": 0.3333},
+{"n": 0, "rate": null, "impact_ratio": 0.0},
+{"n": 0, "rate": null, "impact_ratio": 0.0},
+{"n": 226, "rate": 0.0487, "impact_ratio": 0.2434},
+{"n": 95, "rate": 0.0947, "impact_ratio": 0.4737},
+{"n": 13, "rate": 0.0769, "impact_ratio": 0.3846},
+{"n": 50, "rate": 0.08, "impact_ratio": 0.40},
+{"n": 0, "rate": null, "impact_ratio": 0.0},
+{"n": 0, "rate": null, "impact_ratio": 0.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 980, "rate": 0.4041, "impact_ratio": 0.8138},
+{"n": 1885, "rate": 0.4966, "impact_ratio": 1.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 65, "rate": 0.4769, "impact_ratio": 0.964},
+{"n": 379, "rate": 0.4354, "impact_ratio": 0.88},
+{"n": 130, "rate": 0.4692, "impact_ratio": 0.9484},
+{"n": 23, "rate": 0.4783, "impact_ratio": 0.9667},
+{"n": 95, "rate": 0.4947, "impact_ratio": 1.0},
+{"n": 0, "rate": 0.0, "impact_ratio": 0.0},
+{"n": 0, "rate": 0.0, "impact_ratio": 0.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 20, "rate": 0.40, "impact_ratio": 0.80},
+{"n": 45, "rate": 0.4444, "impact_ratio": 0.8889},
+{"n": 153, "rate": 0.4771, "impact_ratio": 0.9542},
+{"n": 35, "rate": 0.4857, "impact_ratio": 0.9714},
+{"n": 10, "rate": 0.50, "impact_ratio": 1.0},
+{"n": 45, "rate": 0.4889, "impact_ratio": 0.9778},
+{"n": 0, "rate": 0.0, "impact_ratio": 0.0},
+{"n": 0, "rate": 0.0, "impact_ratio": 0.0},
+{"n": 226, "rate": 0.4071, "impact_ratio": 0.8142},
+{"n": 95, "rate": 0.4316, "impact_ratio": 0.8632},
+{"n": 13, "rate": 0.4615, "impact_ratio": 0.9231},
+{"n": 50, "rate": 0.48, "impact_ratio": 0.96},
+{"n": 0, "rate": 0.0, "impact_ratio": 0.0},
+{"n": 0, "rate": 0.0, "impact_ratio": 0.0}
+]}
+], "note": "Selection tables: zero-count rows print a single 0%, recorded as impact_ratio 0 with rate null (column placement of the last two intersectional rows is ambiguous)."},
+{"report": 27, "states_08": "no", "prints_uncertainty": "no", "tables": [], "note": "Web page text has no result tables."},
+{"report": 42, "states_08": "no", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n": 5331, "rate": 0.47, "impact_ratio": 0.91},
+{"n": 7294, "rate": 0.52, "impact_ratio": 1.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 91, "rate": 0.55, "impact_ratio": null},
+{"n": 1088, "rate": 0.47, "impact_ratio": 0.91},
+{"n": 2158, "rate": 0.49, "impact_ratio": 0.95},
+{"n": 1457, "rate": 0.51, "impact_ratio": 0.98},
+{"n": 28, "rate": 0.43, "impact_ratio": null},
+{"n": 800, "rate": 0.52, "impact_ratio": 1.0},
+{"n": 6852, "rate": 0.5, "impact_ratio": 0.97}
+]},
+{"kind": "scoring", "rows": [
+{"n": 35, "rate": 0.54, "impact_ratio": null},
+{"n": 451, "rate": 0.45, "impact_ratio": 0.84},
+{"n": 1050, "rate": 0.48, "impact_ratio": 0.89},
+{"n": 551, "rate": 0.46, "impact_ratio": 0.86},
+{"n": 11, "rate": 0.36, "impact_ratio": null},
+{"n": 339, "rate": 0.53, "impact_ratio": 0.97},
+{"n": 2832, "rate": 0.47, "impact_ratio": 0.87},
+{"n": 56, "rate": 0.55, "impact_ratio": null},
+{"n": 637, "rate": 0.49, "impact_ratio": 0.9},
+{"n": 1108, "rate": 0.5, "impact_ratio": 0.93},
+{"n": 906, "rate": 0.54, "impact_ratio": 1.0},
+{"n": 17, "rate": 0.47, "impact_ratio": null},
+{"n": 461, "rate": 0.51, "impact_ratio": 0.95},
+{"n": 4020, "rate": 0.53, "impact_ratio": 0.97}
+]}
+], "note": ""},
+{"report": 53, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n": 26477, "rate": 0.52, "impact_ratio": 0.97},
+{"n": 52560, "rate": 0.54, "impact_ratio": 1.0},
+{"n": 151, "rate": 0.49, "impact_ratio": null}
+]},
+{"kind": "scoring", "rows": [
+{"n": 43293, "rate": 0.54, "impact_ratio": 0.98},
+{"n": 8861, "rate": 0.53, "impact_ratio": 0.97},
+{"n": 123, "rate": 0.59, "impact_ratio": null},
+{"n": 5051, "rate": 0.53, "impact_ratio": 0.97},
+{"n": 1927, "rate": 0.55, "impact_ratio": 1.0},
+{"n": 11065, "rate": 0.51, "impact_ratio": 0.94}
+]},
+{"kind": "scoring", "rows": [
+{"n": 14261, "rate": 0.53, "impact_ratio": 0.98},
+{"n": 28844, "rate": 0.54, "impact_ratio": 1.0},
+{"n": 56, "rate": 0.57, "impact_ratio": null},
+{"n": 3001, "rate": 0.51, "impact_ratio": 0.94},
+{"n": 5842, "rate": 0.54, "impact_ratio": 1.0},
+{"n": 4, "rate": 0.50, "impact_ratio": null},
+{"n": 42, "rate": 0.52, "impact_ratio": null},
+{"n": 74, "rate": 0.59, "impact_ratio": null},
+{"n": 6, "rate": 0.83, "impact_ratio": null},
+{"n": 1610, "rate": 0.53, "impact_ratio": 0.98},
+{"n": 3404, "rate": 0.53, "impact_ratio": 0.97},
+{"n": 8, "rate": 0.38, "impact_ratio": null},
+{"n": 587, "rate": 0.53, "impact_ratio": null},
+{"n": 1281, "rate": 0.55, "impact_ratio": null},
+{"n": 15, "rate": 0.73, "impact_ratio": null},
+{"n": 3361, "rate": 0.50, "impact_ratio": 0.92},
+{"n": 7616, "rate": 0.52, "impact_ratio": 0.96},
+{"n": 54, "rate": 0.28, "impact_ratio": null}
+]}
+], "note": ""},
+{"report": 61, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n": 2400, "rate": 0.4575, "impact_ratio": 1.0},
+{"n": 2400, "rate": 0.4596, "impact_ratio": 1.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 1200, "rate": 0.4583, "impact_ratio": 0.99},
+{"n": 1200, "rate": 0.4558, "impact_ratio": 0.99},
+{"n": 1200, "rate": 0.4608, "impact_ratio": 1.0},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 1200, "rate": 0.4592, "impact_ratio": 1.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 600, "rate": 0.4633, "impact_ratio": 0.99},
+{"n": 600, "rate": 0.4533, "impact_ratio": 0.97},
+{"n": 600, "rate": 0.4533, "impact_ratio": 0.97},
+{"n": 600, "rate": 0.4583, "impact_ratio": 0.98},
+{"n": 600, "rate": 0.4550, "impact_ratio": 0.97},
+{"n": 600, "rate": 0.4667, "impact_ratio": 1.0},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 600, "rate": 0.4583, "impact_ratio": 0.98},
+{"n": 600, "rate": 0.4600, "impact_ratio": 0.99}
+]}
+], "note": ""},
+{"report": 69, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n": 4410, "rate": 0.3918, "impact_ratio": 0.99},
+{"n": 4410, "rate": 0.3968, "impact_ratio": 1.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 1260, "rate": 0.40, "impact_ratio": 1.0},
+{"n": 1260, "rate": 0.3929, "impact_ratio": 0.98},
+{"n": 1260, "rate": 0.3968, "impact_ratio": 0.99},
+{"n": 1260, "rate": 0.3984, "impact_ratio": 1.0},
+{"n": 1260, "rate": 0.3937, "impact_ratio": 0.98},
+{"n": 1260, "rate": 0.3905, "impact_ratio": 0.98},
+{"n": 1260, "rate": 0.3881, "impact_ratio": 0.97}
+]},
+{"kind": "scoring", "rows": [
+{"n": 630, "rate": 0.4032, "impact_ratio": 0.98},
+{"n": 630, "rate": 0.3968, "impact_ratio": 0.97},
+{"n": 630, "rate": 0.3857, "impact_ratio": 0.94},
+{"n": 630, "rate": 0.40, "impact_ratio": 0.98},
+{"n": 630, "rate": 0.3841, "impact_ratio": 0.94},
+{"n": 630, "rate": 0.4095, "impact_ratio": 1.0},
+{"n": 630, "rate": 0.3984, "impact_ratio": 0.97},
+{"n": 630, "rate": 0.3984, "impact_ratio": 0.97},
+{"n": 630, "rate": 0.3937, "impact_ratio": 0.96},
+{"n": 630, "rate": 0.3937, "impact_ratio": 0.96},
+{"n": 630, "rate": 0.3952, "impact_ratio": 0.97},
+{"n": 630, "rate": 0.3857, "impact_ratio": 0.94},
+{"n": 630, "rate": 0.3825, "impact_ratio": 0.93},
+{"n": 630, "rate": 0.3937, "impact_ratio": 0.96}
+]}
+], "note": ""},
+{"report": 78, "states_08": "no", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n": 270127, "rate": 0.4612, "impact_ratio": 0.91},
+{"n": 489448, "rate": 0.5084, "impact_ratio": 1.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 324104, "rate": 0.5180, "impact_ratio": 1.0},
+{"n": 238974, "rate": 0.4797, "impact_ratio": 0.93},
+{"n": 62290, "rate": 0.4545, "impact_ratio": 0.88},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 418272, "rate": 0.4841, "impact_ratio": 0.93}
+]},
+{"kind": "scoring", "rows": [
+{"n": 51317, "rate": 0.4884, "impact_ratio": 0.92},
+{"n": 101566, "rate": 0.5332, "impact_ratio": 1.0},
+{"n": 54492, "rate": 0.4505, "impact_ratio": 0.84},
+{"n": 148204, "rate": 0.5029, "impact_ratio": 0.94},
+{"n": 22359, "rate": 0.4359, "impact_ratio": 0.82},
+{"n": 31469, "rate": 0.4730, "impact_ratio": 0.89},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 139779, "rate": 0.4601, "impact_ratio": 0.86},
+{"n": 198612, "rate": 0.5102, "impact_ratio": 0.96}
+]}
+], "note": ""},
+{"report": 85, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n": 1800, "rate": 0.4806, "impact_ratio": 1.0},
+{"n": 1800, "rate": 0.4706, "impact_ratio": 0.98}
+]},
+{"kind": "scoring", "rows": [
+{"n": 900, "rate": 0.4733, "impact_ratio": 0.98},
+{"n": 900, "rate": 0.4733, "impact_ratio": 0.98},
+{"n": 900, "rate": 0.4811, "impact_ratio": 1.0},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 900, "rate": 0.4744, "impact_ratio": 0.99}
+]},
+{"kind": "scoring", "rows": [
+{"n": 450, "rate": 0.4822, "impact_ratio": 0.99},
+{"n": 450, "rate": 0.4644, "impact_ratio": 0.95},
+{"n": 450, "rate": 0.4733, "impact_ratio": 0.97},
+{"n": 450, "rate": 0.4733, "impact_ratio": 0.97},
+{"n": 450, "rate": 0.4889, "impact_ratio": 1.0},
+{"n": 450, "rate": 0.4733, "impact_ratio": 0.97},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 450, "rate": 0.4778, "impact_ratio": 0.98},
+{"n": 450, "rate": 0.4711, "impact_ratio": 0.96}
+]}
+], "note": ""},
+{"report": 92, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n": 2520, "rate": 0.3433, "impact_ratio": 1.0},
+{"n": 2520, "rate": 0.3421, "impact_ratio": 1.0}
+]},
+{"kind": "scoring", "rows": [
+{"n": 1260, "rate": 0.3405, "impact_ratio": 0.97},
+{"n": 1260, "rate": 0.3444, "impact_ratio": 0.98},
+{"n": 1260, "rate": 0.35, "impact_ratio": 1.0},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 1260, "rate": 0.3357, "impact_ratio": 0.96}
+]},
+{"kind": "scoring", "rows": [
+{"n": 630, "rate": 0.3413, "impact_ratio": 0.96},
+{"n": 630, "rate": 0.3397, "impact_ratio": 0.95},
+{"n": 630, "rate": 0.3508, "impact_ratio": 0.98},
+{"n": 630, "rate": 0.3381, "impact_ratio": 0.95},
+{"n": 630, "rate": 0.3429, "impact_ratio": 0.96},
+{"n": 630, "rate": 0.3571, "impact_ratio": 1.0},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 0, "rate": null, "impact_ratio": null},
+{"n": 630, "rate": 0.3381, "impact_ratio": 0.95},
+{"n": 630, "rate": 0.3333, "impact_ratio": 0.93}
+]}
+], "note": ""}
+]

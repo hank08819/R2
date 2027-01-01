@@ -1,0 +1,74 @@
+[
+{"report": 11, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "selection", "rows": [
+{"n":14000,"rate":1.0,"impact_ratio":1.0},{"n":14000,"rate":1.0,"impact_ratio":1.0}]},
+{"kind": "selection", "rows": [
+{"n":4000,"rate":1.0,"impact_ratio":1.0},{"n":16000,"rate":1.0,"impact_ratio":1.0},{"n":4000,"rate":1.0,"impact_ratio":1.0},{"n":4000,"rate":1.0,"impact_ratio":1.0}]},
+{"kind": "selection", "rows": [
+{"n":2000,"rate":1.0,"impact_ratio":1.0},{"n":2000,"rate":1.0,"impact_ratio":1.0},{"n":2000,"rate":1.0,"impact_ratio":1.0},{"n":8000,"rate":1.0,"impact_ratio":1.0},{"n":2000,"rate":1.0,"impact_ratio":1.0},{"n":2000,"rate":1.0,"impact_ratio":1.0},{"n":8000,"rate":1.0,"impact_ratio":1.0},{"n":2000,"rate":1.0,"impact_ratio":1.0}]}
+], "note": ""},
+{"report": 36, "states_08": "no", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n":3591,"rate":0.48343,"impact_ratio":0.922},{"n":1770,"rate":0.47571,"impact_ratio":0.907},{"n":950,"rate":0.50210,"impact_ratio":0.958},{"n":571,"rate":0.51313,"impact_ratio":0.979},{"n":3846,"rate":0.52418,"impact_ratio":1.0}]},
+{"kind": "scoring", "rows": [
+{"n":6184,"rate":0.50566,"impact_ratio":1.0},{"n":4544,"rate":0.49233,"impact_ratio":0.974}]},
+{"kind": "scoring", "rows": [
+{"n":1626,"rate":0.50553,"impact_ratio":0.940},{"n":405,"rate":0.45679,"impact_ratio":0.850},{"n":974,"rate":0.48871,"impact_ratio":0.909},{"n":279,"rate":0.53405,"impact_ratio":0.993},{"n":1260,"rate":0.48016,"impact_ratio":0.893},{"n":2220,"rate":0.53784,"impact_ratio":1.0},{"n":545,"rate":0.53578,"impact_ratio":0.996},{"n":796,"rate":0.45980,"impact_ratio":0.855},{"n":292,"rate":0.49315,"impact_ratio":0.917},{"n":2331,"rate":0.48520,"impact_ratio":0.902}]}
+], "note": "Scoring rates printed without a % sign (e.g. 48.343); divided by 100."},
+{"report": 45, "states_08": "no", "prints_uncertainty": "no", "tables": [
+{"kind": "selection", "rows": [
+{"n":217,"rate":0.78,"impact_ratio":1.0},{"n":971,"rate":0.78,"impact_ratio":1.0}]},
+{"kind": "selection", "rows": [
+{"n":200,"rate":0.83,"impact_ratio":0.97},{"n":434,"rate":0.74,"impact_ratio":0.86},{"n":305,"rate":0.78,"impact_ratio":0.91},{"n":133,"rate":0.86,"impact_ratio":1.0},{"n":4,"rate":0.50,"impact_ratio":0.58},{"n":59,"rate":0.73,"impact_ratio":0.85}]},
+{"kind": "selection", "rows": [
+{"n":32,"rate":0.84,"impact_ratio":0.94},{"n":167,"rate":0.82,"impact_ratio":0.92},{"n":63,"rate":0.76,"impact_ratio":0.85},{"n":51,"rate":0.78,"impact_ratio":0.88},{"n":0,"rate":null,"impact_ratio":null},{"n":null,"rate":0.83,"impact_ratio":0.93},{"n":6,"rate":0.83,"impact_ratio":0.93},{"n":369,"rate":0.73,"impact_ratio":0.82},{"n":252,"rate":0.78,"impact_ratio":0.88},{"n":0,"rate":null,"impact_ratio":null},{"n":80,"rate":0.89,"impact_ratio":1.0},{"n":2,"rate":0.50,"impact_ratio":0.56},{"n":null,"rate":0.71,"impact_ratio":0.80}]}
+], "note": "OCR text. Intersectional: White male row prints applicants 63 with selected 438 (count evidently garbled, copied as printed); Asian male count prints as '$2' and female Two or More Races count as '$1' (n set to null); no male Native American row is printed."},
+{"report": 55, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n":1408,"rate":0.4815,"impact_ratio":1.0},{"n":1408,"rate":0.4787,"impact_ratio":0.99}]},
+{"kind": "scoring", "rows": [
+{"n":704,"rate":0.4801,"impact_ratio":0.99},{"n":704,"rate":0.4858,"impact_ratio":1.0},{"n":704,"rate":0.4730,"impact_ratio":0.97},{"n":704,"rate":0.4815,"impact_ratio":0.99}]},
+{"kind": "scoring", "rows": [
+{"n":352,"rate":0.4858,"impact_ratio":0.99},{"n":352,"rate":0.4744,"impact_ratio":0.97},{"n":352,"rate":0.4858,"impact_ratio":0.99},{"n":352,"rate":0.4858,"impact_ratio":0.99},{"n":352,"rate":0.4631,"impact_ratio":0.94},{"n":352,"rate":0.4830,"impact_ratio":0.98},{"n":352,"rate":0.4915,"impact_ratio":1.0},{"n":352,"rate":0.4716,"impact_ratio":0.96}]}
+], "note": ""},
+{"report": 63, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n":2520,"rate":0.5052,"impact_ratio":1.0},{"n":2520,"rate":0.4948,"impact_ratio":0.98}]},
+{"kind": "scoring", "rows": [
+{"n":1260,"rate":0.4952,"impact_ratio":0.98},{"n":1260,"rate":0.5048,"impact_ratio":1.0},{"n":1260,"rate":0.5008,"impact_ratio":0.99},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":1260,"rate":0.4992,"impact_ratio":0.99}]},
+{"kind": "scoring", "rows": [
+{"n":630,"rate":0.4984,"impact_ratio":0.97},{"n":630,"rate":0.4921,"impact_ratio":0.96},{"n":630,"rate":0.5079,"impact_ratio":0.99},{"n":630,"rate":0.5016,"impact_ratio":0.98},{"n":630,"rate":0.5143,"impact_ratio":1.0},{"n":630,"rate":0.4873,"impact_ratio":0.95},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":630,"rate":0.5000,"impact_ratio":0.97},{"n":630,"rate":0.4984,"impact_ratio":0.97}]}
+], "note": ""},
+{"report": 71, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n":4410,"rate":0.3834,"impact_ratio":1.0},{"n":4410,"rate":0.3812,"impact_ratio":0.99}]},
+{"kind": "scoring", "rows": [
+{"n":1260,"rate":0.3762,"impact_ratio":0.95},{"n":1260,"rate":0.3881,"impact_ratio":0.98},{"n":1260,"rate":0.3738,"impact_ratio":0.95},{"n":1260,"rate":0.3833,"impact_ratio":0.97},{"n":1260,"rate":0.3944,"impact_ratio":1.0},{"n":1260,"rate":0.3786,"impact_ratio":0.96},{"n":1260,"rate":0.3817,"impact_ratio":0.97}]},
+{"kind": "scoring", "rows": [
+{"n":630,"rate":0.3698,"impact_ratio":0.93},{"n":630,"rate":0.3825,"impact_ratio":0.96},{"n":630,"rate":0.3905,"impact_ratio":0.98},{"n":630,"rate":0.3857,"impact_ratio":0.97},{"n":630,"rate":0.3794,"impact_ratio":0.95},{"n":630,"rate":0.3683,"impact_ratio":0.92},{"n":630,"rate":0.3810,"impact_ratio":0.96},{"n":630,"rate":0.3857,"impact_ratio":0.97},{"n":630,"rate":0.3984,"impact_ratio":1.0},{"n":630,"rate":0.3905,"impact_ratio":0.98},{"n":630,"rate":0.3762,"impact_ratio":0.94},{"n":630,"rate":0.3810,"impact_ratio":0.96},{"n":630,"rate":0.3889,"impact_ratio":0.98},{"n":630,"rate":0.3746,"impact_ratio":0.94}]}
+], "note": ""},
+{"report": 80, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n":2520,"rate":0.4821,"impact_ratio":1.0},{"n":2520,"rate":0.4798,"impact_ratio":1.0}]},
+{"kind": "scoring", "rows": [
+{"n":1260,"rate":0.4778,"impact_ratio":0.98},{"n":1260,"rate":0.4889,"impact_ratio":1.0},{"n":1260,"rate":0.4794,"impact_ratio":0.98},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":1260,"rate":0.4778,"impact_ratio":0.98}]},
+{"kind": "scoring", "rows": [
+{"n":630,"rate":0.4762,"impact_ratio":0.96},{"n":630,"rate":0.4794,"impact_ratio":0.97},{"n":630,"rate":0.4952,"impact_ratio":1.0},{"n":630,"rate":0.4825,"impact_ratio":0.97},{"n":630,"rate":0.4778,"impact_ratio":0.96},{"n":630,"rate":0.4810,"impact_ratio":0.97},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":630,"rate":0.4794,"impact_ratio":0.97},{"n":630,"rate":0.4762,"impact_ratio":0.96}]}
+], "note": ""},
+{"report": 87, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n":2520,"rate":0.3940,"impact_ratio":1.0},{"n":2520,"rate":0.3786,"impact_ratio":0.96}]},
+{"kind": "scoring", "rows": [
+{"n":1260,"rate":0.3770,"impact_ratio":0.94},{"n":1260,"rate":0.4000,"impact_ratio":1.0},{"n":1260,"rate":0.3976,"impact_ratio":0.99},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":1260,"rate":0.3706,"impact_ratio":0.93}]},
+{"kind": "scoring", "rows": [
+{"n":630,"rate":0.3889,"impact_ratio":0.95},{"n":630,"rate":0.3651,"impact_ratio":0.89},{"n":630,"rate":0.4095,"impact_ratio":1.0},{"n":630,"rate":0.3905,"impact_ratio":0.95},{"n":630,"rate":0.4000,"impact_ratio":0.98},{"n":630,"rate":0.3952,"impact_ratio":0.97},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":630,"rate":0.3778,"impact_ratio":0.92},{"n":630,"rate":0.3635,"impact_ratio":0.89}]}
+], "note": ""},
+{"report": 95, "states_08": "yes", "prints_uncertainty": "no", "tables": [
+{"kind": "scoring", "rows": [
+{"n":2520,"rate":0.4964,"impact_ratio":0.99},{"n":2520,"rate":0.5012,"impact_ratio":1.0}]},
+{"kind": "scoring", "rows": [
+{"n":1260,"rate":0.4968,"impact_ratio":0.99},{"n":1260,"rate":0.5008,"impact_ratio":1.0},{"n":1260,"rate":0.5008,"impact_ratio":1.0},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":1260,"rate":0.4968,"impact_ratio":0.99}]},
+{"kind": "scoring", "rows": [
+{"n":630,"rate":0.4937,"impact_ratio":0.98},{"n":630,"rate":0.5000,"impact_ratio":0.99},{"n":630,"rate":0.5016,"impact_ratio":0.99},{"n":630,"rate":0.5000,"impact_ratio":0.99},{"n":630,"rate":0.4968,"impact_ratio":0.98},{"n":630,"rate":0.5048,"impact_ratio":1.0},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":0,"rate":null,"impact_ratio":null},{"n":630,"rate":0.4937,"impact_ratio":0.98},{"n":630,"rate":0.5000,"impact_ratio":0.99}]}
+], "note": ""}
+]

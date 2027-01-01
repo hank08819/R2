@@ -1,0 +1,3903 @@
+[
+ {
+  "report": 20,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 26731,
+      "rate": 0.63,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 61117,
+      "rate": 0.65,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 23862,
+      "rate": 0.65,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 18582,
+      "rate": 0.65,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 21871,
+      "rate": 0.67,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 315,
+      "rate": 0.7,
+      "impact_ratio": null
+     },
+     {
+      "n": 14735,
+      "rate": 0.59,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 227,
+      "rate": 0.67,
+      "impact_ratio": null
+     },
+     {
+      "n": 3709,
+      "rate": 0.69,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 12933,
+      "rate": 0.65,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 5570,
+      "rate": 0.64,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 15243,
+      "rate": 0.67,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 16648,
+      "rate": 0.66,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 174,
+      "rate": 0.68,
+      "impact_ratio": null
+     },
+     {
+      "n": 9596,
+      "rate": 0.6,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 249,
+      "rate": 0.73,
+      "impact_ratio": null
+     },
+     {
+      "n": 2603,
+      "rate": 0.7,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 6489,
+      "rate": 0.64,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 7170,
+      "rate": 0.64,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 51,
+      "rate": 0.61,
+      "impact_ratio": null
+     },
+     {
+      "n": 5092,
+      "rate": 0.57,
+      "impact_ratio": 0.81
+     },
+     {
+      "n": 105,
+      "rate": 0.62,
+      "impact_ratio": null
+     },
+     {
+      "n": 1067,
+      "rate": 0.65,
+      "impact_ratio": 0.93
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 13358,
+      "rate": 0.74,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 61117,
+      "rate": 0.71,
+      "impact_ratio": 0.97
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 16146,
+      "rate": 0.71,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 12843,
+      "rate": 0.71,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 26287,
+      "rate": 0.74,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 260,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 12856,
+      "rate": 0.69,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 153,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 2545,
+      "rate": 0.75,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 12843,
+      "rate": 0.71,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 55702,
+      "rate": 0.72,
+      "impact_ratio": 0.99
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 10458,
+      "rate": 0.71,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 2357,
+      "rate": 0.72,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 21957,
+      "rate": 0.74,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 13553,
+      "rate": 0.7,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 108,
+      "rate": 0.76,
+      "impact_ratio": null
+     },
+     {
+      "n": 9827,
+      "rate": 0.68,
+      "impact_ratio": 0.89
+     },
+     {
+      "n": 213,
+      "rate": 0.75,
+      "impact_ratio": null
+     },
+     {
+      "n": 2081,
+      "rate": 0.75,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 4261,
+      "rate": 0.76,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 2574,
+      "rate": 0.75,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 43,
+      "rate": 0.7,
+      "impact_ratio": null
+     },
+     {
+      "n": 3004,
+      "rate": 0.71,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 45,
+      "rate": 0.69,
+      "impact_ratio": null
+     },
+     {
+      "n": 439,
+      "rate": 0.77,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 44902,
+      "rate": 0.66,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 96458,
+      "rate": 0.68,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 47921,
+      "rate": 0.68,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 35917,
+      "rate": 0.68,
+      "impact_ratio": 0.89
+     },
+     {
+      "n": 26308,
+      "rate": 0.7,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 627,
+      "rate": 0.75,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 16929,
+      "rate": 0.62,
+      "impact_ratio": 0.82
+     },
+     {
+      "n": 371,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 6272,
+      "rate": 0.72,
+      "impact_ratio": 0.96
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 35917,
+      "rate": 0.68,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 92156,
+      "rate": 0.68,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 24513,
+      "rate": 0.68,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 11298,
+      "rate": 0.68,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 17927,
+      "rate": 0.71,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 32295,
+      "rate": 0.69,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 269,
+      "rate": 0.71,
+      "impact_ratio": null
+     },
+     {
+      "n": 11249,
+      "rate": 0.62,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 430,
+      "rate": 0.78,
+      "impact_ratio": null
+     },
+     {
+      "n": 4413,
+      "rate": 0.73,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 8192,
+      "rate": 0.68,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 15542,
+      "rate": 0.66,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 100,
+      "rate": 0.77,
+      "impact_ratio": null
+     },
+     {
+      "n": 5631,
+      "rate": 0.62,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 197,
+      "rate": 0.7,
+      "impact_ratio": null
+     },
+     {
+      "n": 1806,
+      "rate": 0.7,
+      "impact_ratio": 0.95
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 26847,
+      "rate": 0.64,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 39111,
+      "rate": 0.66,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 10344,
+      "rate": 0.68,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 9773,
+      "rate": 0.67,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 21885,
+      "rate": 0.69,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 144,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 18239,
+      "rate": 0.59,
+      "impact_ratio": 0.84
+     },
+     {
+      "n": 89,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 2523,
+      "rate": 0.7,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 9773,
+      "rate": 0.67,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 50703,
+      "rate": 0.65,
+      "impact_ratio": 0.96
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 5883,
+      "rate": 0.68,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 3845,
+      "rate": 0.66,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 12328,
+      "rate": 0.7,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 6563,
+      "rate": 0.67,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 68,
+      "rate": 0.71,
+      "impact_ratio": null
+     },
+     {
+      "n": 10592,
+      "rate": 0.59,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 91,
+      "rate": 0.71,
+      "impact_ratio": null
+     },
+     {
+      "n": 1531,
+      "rate": 0.71,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 9445,
+      "rate": 0.67,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 3755,
+      "rate": 0.69,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 20,
+      "rate": 0.8,
+      "impact_ratio": null
+     },
+     {
+      "n": 7591,
+      "rate": 0.58,
+      "impact_ratio": 0.81
+     },
+     {
+      "n": 53,
+      "rate": 0.72,
+      "impact_ratio": null
+     },
+     {
+      "n": 962,
+      "rate": 0.68,
+      "impact_ratio": 0.96
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 11039,
+      "rate": 0.55,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 15889,
+      "rate": 0.53,
+      "impact_ratio": 0.96
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 5250,
+      "rate": 0.55,
+      "impact_ratio": 0.89
+     },
+     {
+      "n": 4313,
+      "rate": 0.52,
+      "impact_ratio": 0.84
+     },
+     {
+      "n": 10271,
+      "rate": 0.54,
+      "impact_ratio": 0.87
+     },
+     {
+      "n": 72,
+      "rate": 0.57,
+      "impact_ratio": null
+     },
+     {
+      "n": 4413,
+      "rate": 0.51,
+      "impact_ratio": 0.82
+     },
+     {
+      "n": 54,
+      "rate": 0.44,
+      "impact_ratio": null
+     },
+     {
+      "n": 1112,
+      "rate": 0.62,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 4313,
+      "rate": 0.52,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 20060,
+      "rate": 0.53,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 2640,
+      "rate": 0.52,
+      "impact_ratio": 0.84
+     },
+     {
+      "n": 1660,
+      "rate": 0.53,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 5673,
+      "rate": 0.53,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 3379,
+      "rate": 0.53,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 32,
+      "rate": 0.41,
+      "impact_ratio": null
+     },
+     {
+      "n": 2458,
+      "rate": 0.5,
+      "impact_ratio": 0.81
+     },
+     {
+      "n": 48,
+      "rate": 0.54,
+      "impact_ratio": null
+     },
+     {
+      "n": 706,
+      "rate": 0.62,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 4569,
+      "rate": 0.56,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 1864,
+      "rate": 0.57,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 22,
+      "rate": 0.5,
+      "impact_ratio": null
+     },
+     {
+      "n": 1946,
+      "rate": 0.52,
+      "impact_ratio": 0.84
+     },
+     {
+      "n": 23,
+      "rate": 0.61,
+      "impact_ratio": null
+     },
+     {
+      "n": 398,
+      "rate": 0.63,
+      "impact_ratio": null
+     }
+    ]
+   }
+  ],
+  "note": "Flattened columns; cells printed xx, ** or blank are null. In one race table the reference column shows no ratio in the text (null)."
+ },
+ {
+  "report": 38,
+  "states_08": "no",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 2061,
+      "rate": 0.84,
+      "impact_ratio": null
+     },
+     {
+      "n": 2491,
+      "rate": 0.83,
+      "impact_ratio": 0.98
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 2061,
+      "rate": 0.5,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 2491,
+      "rate": 0.53,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 630,
+      "rate": 0.83,
+      "impact_ratio": 1.03
+     },
+     {
+      "n": 2018,
+      "rate": 0.84,
+      "impact_ratio": 1.03
+     },
+     {
+      "n": 637,
+      "rate": 0.85,
+      "impact_ratio": 1.07
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 727,
+      "rate": 0.81,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 84,
+      "rate": 0.67,
+      "impact_ratio": 0.82
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 687,
+      "rate": 0.55,
+      "impact_ratio": null
+     },
+     {
+      "n": 2206,
+      "rate": 0.49,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 680,
+      "rate": 0.54,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 747,
+      "rate": 0.47,
+      "impact_ratio": 0.79
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 167,
+      "rate": 0.46,
+      "impact_ratio": 0.77
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 263,
+      "rate": 0.81,
+      "impact_ratio": 1.12
+     },
+     {
+      "n": 795,
+      "rate": 0.81,
+      "impact_ratio": 1.09
+     },
+     {
+      "n": 175,
+      "rate": 0.83,
+      "impact_ratio": 1.27
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 285,
+      "rate": 0.8,
+      "impact_ratio": 1.07
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 16,
+      "rate": 0.5,
+      "impact_ratio": 1.67
+     },
+     {
+      "n": 288,
+      "rate": 0.83,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 1128,
+      "rate": 0.79,
+      "impact_ratio": null
+     },
+     {
+      "n": 345,
+      "rate": 0.86,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 333,
+      "rate": 0.84,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 42,
+      "rate": 0.86,
+      "impact_ratio": 0.94
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 232,
+      "rate": 0.58,
+      "impact_ratio": 1.04
+     },
+     {
+      "n": 736,
+      "rate": 0.54,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 221,
+      "rate": 0.54,
+      "impact_ratio": 1.02
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 323,
+      "rate": 0.38,
+      "impact_ratio": 0.74
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 17,
+      "rate": 0.47,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 311,
+      "rate": 0.56,
+      "impact_ratio": 1.03
+     },
+     {
+      "n": 1182,
+      "rate": 0.53,
+      "impact_ratio": null
+     },
+     {
+      "n": 377,
+      "rate": 0.54,
+      "impact_ratio": 1.06
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 381,
+      "rate": 0.56,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 56,
+      "rate": 0.52,
+      "impact_ratio": 0.95
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3030,
+      "rate": 0.78,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 2732,
+      "rate": 0.81,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3524,
+      "rate": 0.48,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 2931,
+      "rate": 0.51,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 771,
+      "rate": 0.76,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 2840,
+      "rate": 0.78,
+      "impact_ratio": null
+     },
+     {
+      "n": 737,
+      "rate": 0.76,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 937,
+      "rate": 0.73,
+      "impact_ratio": 0.87
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 167,
+      "rate": 0.75,
+      "impact_ratio": 0.99
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 868,
+      "rate": 0.49,
+      "impact_ratio": null
+     },
+     {
+      "n": 3289,
+      "rate": 0.49,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 808,
+      "rate": 0.45,
+      "impact_ratio": 0.89
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1126,
+      "rate": 0.45,
+      "impact_ratio": 0.81
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 200,
+      "rate": 0.45,
+      "impact_ratio": 0.94
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 417,
+      "rate": 0.73,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 1516,
+      "rate": 0.77,
+      "impact_ratio": null
+     },
+     {
+      "n": 302,
+      "rate": 0.73,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 494,
+      "rate": 0.73,
+      "impact_ratio": 0.89
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 39,
+      "rate": 0.61,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 305,
+      "rate": 0.81,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 1261,
+      "rate": 0.79,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 372,
+      "rate": 0.8,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 387,
+      "rate": 0.78,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 42,
+      "rate": 0.9,
+      "impact_ratio": 1.08
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 381,
+      "rate": 0.51,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 1576,
+      "rate": 0.54,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 322,
+      "rate": 0.42,
+      "impact_ratio": 0.76
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 585,
+      "rate": 0.43,
+      "impact_ratio": 0.7
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 51,
+      "rate": 0.51,
+      "impact_ratio": 1.05
+     },
+     {
+      "n": 305,
+      "rate": 0.48,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 1419,
+      "rate": 0.57,
+      "impact_ratio": null
+     },
+     {
+      "n": 409,
+      "rate": 0.51,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 477,
+      "rate": 0.51,
+      "impact_ratio": 0.81
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 56,
+      "rate": 0.55,
+      "impact_ratio": 1.09
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3217,
+      "rate": 0.71,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 2740,
+      "rate": 0.74,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3286,
+      "rate": 0.4,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 2817,
+      "rate": 0.42,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 790,
+      "rate": 0.73,
+      "impact_ratio": null
+     },
+     {
+      "n": 2995,
+      "rate": 0.69,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 720,
+      "rate": 0.65,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 964,
+      "rate": 0.66,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 198,
+      "rate": 0.68,
+      "impact_ratio": 0.97
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 817,
+      "rate": 0.4,
+      "impact_ratio": null
+     },
+     {
+      "n": 3033,
+      "rate": 0.35,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 778,
+      "rate": 0.38,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1028,
+      "rate": 0.35,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 174,
+      "rate": 0.35,
+      "impact_ratio": 0.81
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 411,
+      "rate": 0.7,
+      "impact_ratio": 1.02
+     },
+     {
+      "n": 1590,
+      "rate": 0.69,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 305,
+      "rate": 0.7,
+      "impact_ratio": 1.02
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 531,
+      "rate": 0.64,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 61,
+      "rate": 0.67,
+      "impact_ratio": 1.17
+     },
+     {
+      "n": 305,
+      "rate": 0.74,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1328,
+      "rate": 0.71,
+      "impact_ratio": null
+     },
+     {
+      "n": 377,
+      "rate": 0.7,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 387,
+      "rate": 0.7,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 56,
+      "rate": 0.81,
+      "impact_ratio": 1.1
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 358,
+      "rate": 0.47,
+      "impact_ratio": 1.07
+     },
+     {
+      "n": 1452,
+      "rate": 0.43,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 302,
+      "rate": 0.4,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 557,
+      "rate": 0.34,
+      "impact_ratio": 0.76
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 36,
+      "rate": 0.58,
+      "impact_ratio": 1.34
+     },
+     {
+      "n": 305,
+      "rate": 0.39,
+      "impact_ratio": 1.16
+     },
+     {
+      "n": 1374,
+      "rate": 0.44,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 398,
+      "rate": 0.42,
+      "impact_ratio": 1.06
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 444,
+      "rate": 0.45,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 56,
+      "rate": 0.4,
+      "impact_ratio": 1.13
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 7058,
+      "rate": 0.64,
+      "impact_ratio": null
+     },
+     {
+      "n": 11620,
+      "rate": 0.63,
+      "impact_ratio": 0.97
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 6990,
+      "rate": 0.29,
+      "impact_ratio": null
+     },
+     {
+      "n": 11523,
+      "rate": 0.27,
+      "impact_ratio": 0.86
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 5190,
+      "rate": 0.7,
+      "impact_ratio": 1.07
+     },
+     {
+      "n": 3519,
+      "rate": 0.69,
+      "impact_ratio": 1.04
+     },
+     {
+      "n": 7009,
+      "rate": 0.65,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 757,
+      "rate": 0.6,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 6,
+      "rate": 0.5,
+      "impact_ratio": 0.84
+     },
+     {
+      "n": 1106,
+      "rate": 0.66,
+      "impact_ratio": 1.03
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 5216,
+      "rate": 0.36,
+      "impact_ratio": null
+     },
+     {
+      "n": 3551,
+      "rate": 0.33,
+      "impact_ratio": 0.87
+     },
+     {
+      "n": 7009,
+      "rate": 0.25,
+      "impact_ratio": 0.7
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 747,
+      "rate": 0.32,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1068,
+      "rate": 0.34,
+      "impact_ratio": 0.99
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 2004,
+      "rate": 0.66,
+      "impact_ratio": 1.02
+     },
+     {
+      "n": 1681,
+      "rate": 0.66,
+      "impact_ratio": 1.01
+     },
+     {
+      "n": 2134,
+      "rate": 0.65,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 394,
+      "rate": 0.59,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 119,
+      "rate": 0.57,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 3137,
+      "rate": 0.74,
+      "impact_ratio": 1.15
+     },
+     {
+      "n": 1808,
+      "rate": 0.69,
+      "impact_ratio": 1.06
+     },
+     {
+      "n": 4791,
+      "rate": 0.66,
+      "impact_ratio": 1.03
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 84,
+      "rate": 0.88,
+      "impact_ratio": 1.1
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 656,
+      "rate": 0.73,
+      "impact_ratio": 1.06
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 2020,
+      "rate": 0.35,
+      "impact_ratio": null
+     },
+     {
+      "n": 1655,
+      "rate": 0.3,
+      "impact_ratio": 0.88
+     },
+     {
+      "n": 1916,
+      "rate": 0.28,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 387,
+      "rate": 0.36,
+      "impact_ratio": 1.17
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 84,
+      "rate": 0.37,
+      "impact_ratio": 1.18
+     },
+     {
+      "n": 3052,
+      "rate": 0.38,
+      "impact_ratio": 1.19
+     },
+     {
+      "n": 1623,
+      "rate": 0.27,
+      "impact_ratio": 0.75
+     },
+     {
+      "n": 4222,
+      "rate": 0.27,
+      "impact_ratio": 0.74
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 91,
+      "rate": 0.51,
+      "impact_ratio": 1.95
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 591,
+      "rate": 0.37,
+      "impact_ratio": 1.03
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 7058,
+      "rate": 0.67,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 11620,
+      "rate": 0.72,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 7058,
+      "rate": 0.38,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 11620,
+      "rate": 0.43,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 5154,
+      "rate": 0.69,
+      "impact_ratio": 1.04
+     },
+     {
+      "n": 3496,
+      "rate": 0.7,
+      "impact_ratio": 1.03
+     },
+     {
+      "n": 7009,
+      "rate": 0.7,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 737,
+      "rate": 0.67,
+      "impact_ratio": 1.02
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1074,
+      "rate": 0.76,
+      "impact_ratio": 1.04
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 5190,
+      "rate": 0.4,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 3642,
+      "rate": 0.42,
+      "impact_ratio": null
+     },
+     {
+      "n": 7009,
+      "rate": 0.4,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 783,
+      "rate": 0.43,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1106,
+      "rate": 0.52,
+      "impact_ratio": 1.18
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 1957,
+      "rate": 0.66,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 1767,
+      "rate": 0.66,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 2055,
+      "rate": 0.63,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 387,
+      "rate": 0.61,
+      "impact_ratio": 0.84
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 84,
+      "rate": 0.6,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 3126,
+      "rate": 0.72,
+      "impact_ratio": 1.02
+     },
+     {
+      "n": 1889,
+      "rate": 0.69,
+      "impact_ratio": null
+     },
+     {
+      "n": 4777,
+      "rate": 0.66,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 105,
+      "rate": 0.71,
+      "impact_ratio": 1.13
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 646,
+      "rate": 0.79,
+      "impact_ratio": 1.08
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 1972,
+      "rate": 0.41,
+      "impact_ratio": 0.89
+     },
+     {
+      "n": 1623,
+      "rate": 0.42,
+      "impact_ratio": 1.15
+     },
+     {
+      "n": 2123,
+      "rate": 0.41,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 386,
+      "rate": 0.38,
+      "impact_ratio": 1.13
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 113,
+      "rate": 0.43,
+      "impact_ratio": 1.13
+     },
+     {
+      "n": 3144,
+      "rate": 0.42,
+      "impact_ratio": 1.08
+     },
+     {
+      "n": 1751,
+      "rate": 0.44,
+      "impact_ratio": 1.11
+     },
+     {
+      "n": 4798,
+      "rate": 0.47,
+      "impact_ratio": 1.15
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 84,
+      "rate": 0.31,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 656,
+      "rate": 0.52,
+      "impact_ratio": 1.24
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3230,
+      "rate": 0.63,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 1288,
+      "rate": 0.64,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3191,
+      "rate": 0.34,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 1359,
+      "rate": 0.35,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 522,
+      "rate": 0.64,
+      "impact_ratio": null
+     },
+     {
+      "n": 2225,
+      "rate": 0.62,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 466,
+      "rate": 0.57,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 821,
+      "rate": 0.61,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 122,
+      "rate": 0.52,
+      "impact_ratio": 0.82
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 569,
+      "rate": 0.38,
+      "impact_ratio": null
+     },
+     {
+      "n": 2349,
+      "rate": 0.37,
+      "impact_ratio": 0.89
+     },
+     {
+      "n": 493,
+      "rate": 0.36,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 888,
+      "rate": 0.34,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 127,
+      "rate": 0.31,
+      "impact_ratio": 0.92
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 367,
+      "rate": 0.61,
+      "impact_ratio": 1.12
+     },
+     {
+      "n": 1560,
+      "rate": 0.64,
+      "impact_ratio": 1.12
+     },
+     {
+      "n": 313,
+      "rate": 0.62,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 536,
+      "rate": 0.65,
+      "impact_ratio": 1.12
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 61,
+      "rate": 0.66,
+      "impact_ratio": 1.22
+     },
+     {
+      "n": 74,
+      "rate": 0.64,
+      "impact_ratio": 0.88
+     },
+     {
+      "n": 524,
+      "rate": 0.61,
+      "impact_ratio": 1.1
+     },
+     {
+      "n": 165,
+      "rate": 0.72,
+      "impact_ratio": 1.05
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 232,
+      "rate": 0.58,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 420,
+      "rate": 0.41,
+      "impact_ratio": null
+     },
+     {
+      "n": 1626,
+      "rate": 0.39,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 299,
+      "rate": 0.37,
+      "impact_ratio": 0.92
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 524,
+      "rate": 0.28,
+      "impact_ratio": 0.81
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 51,
+      "rate": 0.43,
+      "impact_ratio": 1.25
+     },
+     {
+      "n": 41,
+      "rate": 0.41,
+      "impact_ratio": 0.85
+     },
+     {
+      "n": 550,
+      "rate": 0.37,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 170,
+      "rate": 0.42,
+      "impact_ratio": 1.08
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 263,
+      "rate": 0.37,
+      "impact_ratio": 0.87
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 333,
+      "rate": 0.75,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 1572,
+      "rate": 0.82,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 333,
+      "rate": 0.45,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 1572,
+      "rate": 0.53,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 299,
+      "rate": 0.85,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 940,
+      "rate": 0.82,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 288,
+      "rate": 0.84,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 238,
+      "rate": 0.72,
+      "impact_ratio": 0.82
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 71,
+      "rate": 0.87,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 299,
+      "rate": 0.5,
+      "impact_ratio": 0.72
+     },
+     {
+      "n": 940,
+      "rate": 0.51,
+      "impact_ratio": 0.74
+     },
+     {
+      "n": 288,
+      "rate": 0.6,
+      "impact_ratio": 0.87
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 238,
+      "rate": 0.42,
+      "impact_ratio": 0.61
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 71,
+      "rate": 0.69,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 68,
+      "rate": 0.82,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 127,
+      "rate": 0.78,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 49,
+      "rate": 0.8,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 53,
+      "rate": 0.62,
+      "impact_ratio": 0.7
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 231,
+      "rate": 0.85,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 812,
+      "rate": 0.82,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 228,
+      "rate": 0.86,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 181,
+      "rate": 0.75,
+      "impact_ratio": 0.87
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 42,
+      "rate": 0.93,
+      "impact_ratio": 1.06
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 68,
+      "rate": 0.4,
+      "impact_ratio": 0.5
+     },
+     {
+      "n": 127,
+      "rate": 0.51,
+      "impact_ratio": 0.68
+     },
+     {
+      "n": 49,
+      "rate": 0.59,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 53,
+      "rate": 0.24,
+      "impact_ratio": 0.31
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 231,
+      "rate": 0.52,
+      "impact_ratio": 0.69
+     },
+     {
+      "n": 812,
+      "rate": 0.51,
+      "impact_ratio": 0.68
+     },
+     {
+      "n": 228,
+      "rate": 0.61,
+      "impact_ratio": 0.82
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 181,
+      "rate": 0.48,
+      "impact_ratio": 0.64
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 56,
+      "rate": 0.75,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 1188,
+      "rate": 0.8,
+      "impact_ratio": null
+     },
+     {
+      "n": 409,
+      "rate": 0.77,
+      "impact_ratio": 0.95
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 1080,
+      "rate": 0.29,
+      "impact_ratio": null
+     },
+     {
+      "n": 403,
+      "rate": 0.27,
+      "impact_ratio": 0.9
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 248,
+      "rate": 0.8,
+      "impact_ratio": null
+     },
+     {
+      "n": 621,
+      "rate": 0.76,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 270,
+      "rate": 0.69,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 200,
+      "rate": 0.8,
+      "impact_ratio": 1.01
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 40,
+      "rate": 0.77,
+      "impact_ratio": 0.95
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 244,
+      "rate": 0.27,
+      "impact_ratio": 0.84
+     },
+     {
+      "n": 643,
+      "rate": 0.29,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 257,
+      "rate": 0.26,
+      "impact_ratio": 0.88
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 220,
+      "rate": 0.32,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 53,
+      "rate": 0.29,
+      "impact_ratio": 0.93
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 188,
+      "rate": 0.78,
+      "impact_ratio": null
+     },
+     {
+      "n": 467,
+      "rate": 0.77,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 139,
+      "rate": 0.71,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 102,
+      "rate": 0.77,
+      "impact_ratio": 1.02
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 16,
+      "rate": 0.69,
+      "impact_ratio": 0.87
+     },
+     {
+      "n": 17,
+      "rate": 0.76,
+      "impact_ratio": 0.88
+     },
+     {
+      "n": 54,
+      "rate": 0.79,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 37,
+      "rate": 0.76,
+      "impact_ratio": 1.03
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 24,
+      "rate": 0.88,
+      "impact_ratio": 1.01
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 201,
+      "rate": 0.27,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 550,
+      "rate": 0.28,
+      "impact_ratio": null
+     },
+     {
+      "n": 163,
+      "rate": 0.24,
+      "impact_ratio": 0.91
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 134,
+      "rate": 0.32,
+      "impact_ratio": 1.24
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 41,
+      "rate": 0.35,
+      "impact_ratio": 1.23
+     },
+     {
+      "n": 35,
+      "rate": 0.2,
+      "impact_ratio": 0.78
+     },
+     {
+      "n": 138,
+      "rate": 0.3,
+      "impact_ratio": 1.09
+     },
+     {
+      "n": 85,
+      "rate": 0.32,
+      "impact_ratio": 1.25
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 72,
+      "rate": 0.35,
+      "impact_ratio": 1.21
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3524,
+      "rate": 0.69,
+      "impact_ratio": null
+     },
+     {
+      "n": 2931,
+      "rate": 0.68,
+      "impact_ratio": 0.95
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 3524,
+      "rate": 0.38,
+      "impact_ratio": null
+     },
+     {
+      "n": 2931,
+      "rate": 0.36,
+      "impact_ratio": 0.97
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 831,
+      "rate": 0.64,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 3289,
+      "rate": 0.68,
+      "impact_ratio": null
+     },
+     {
+      "n": 821,
+      "rate": 0.63,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1143,
+      "rate": 0.66,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 151,
+      "rate": 0.63,
+      "impact_ratio": 0.89
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 844,
+      "rate": 0.4,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 3225,
+      "rate": 0.4,
+      "impact_ratio": null
+     },
+     {
+      "n": 808,
+      "rate": 0.32,
+      "impact_ratio": 0.74
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1103,
+      "rate": 0.38,
+      "impact_ratio": 0.83
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 153,
+      "rate": 0.45,
+      "impact_ratio": 1.02
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 460,
+      "rate": 0.62,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 1840,
+      "rate": 0.69,
+      "impact_ratio": null
+     },
+     {
+      "n": 373,
+      "rate": 0.62,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 634,
+      "rate": 0.63,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 53,
+      "rate": 0.63,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 305,
+      "rate": 0.67,
+      "impact_ratio": 0.88
+     },
+     {
+      "n": 1411,
+      "rate": 0.73,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 409,
+      "rate": 0.68,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 438,
+      "rate": 0.68,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 56,
+      "rate": 0.77,
+      "impact_ratio": 0.95
+     }
+    ]
+   },
+   {
+    "kind": "selection",
+    "rows": [
+     {
+      "n": 380,
+      "rate": 0.45,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 1539,
+      "rate": 0.45,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 302,
+      "rate": 0.38,
+      "impact_ratio": 0.73
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 608,
+      "rate": 0.35,
+      "impact_ratio": 0.73
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 34,
+      "rate": 0.52,
+      "impact_ratio": 1.29
+     },
+     {
+      "n": 304,
+      "rate": 0.42,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 1411,
+      "rate": 0.44,
+      "impact_ratio": null
+     },
+     {
+      "n": 377,
+      "rate": 0.4,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 477,
+      "rate": 0.39,
+      "impact_ratio": 0.86
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 56,
+      "rate": 0.35,
+      "impact_ratio": 0.64
+     }
+    ]
+   }
+  ],
+  "note": "Each threshold is its own table; reference rows print 'Comparator Group' instead of a number (null). Ratios are cross-implementation aggregates; the report says they cannot be recomputed from the printed rates, and some exceed 1.0."
+ },
+ {
+  "report": 49,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [],
+  "note": "No per-category impact-ratio table in the extracted text (results are in graphics/external link)."
+ },
+ {
+  "report": 58,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 1200,
+      "rate": 0.4925,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1200,
+      "rate": 0.485,
+      "impact_ratio": 0.98
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 600,
+      "rate": 0.4933,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 600,
+      "rate": 0.4917,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 600,
+      "rate": 0.4867,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 600,
+      "rate": 0.4833,
+      "impact_ratio": 0.98
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 300,
+      "rate": 0.5,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 300,
+      "rate": 0.4867,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 300,
+      "rate": 0.4933,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 300,
+      "rate": 0.49,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 300,
+      "rate": 0.49,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 300,
+      "rate": 0.4833,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 300,
+      "rate": 0.4867,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 300,
+      "rate": 0.48,
+      "impact_ratio": 0.96
+     }
+    ]
+   }
+  ],
+  "note": "Groups with sample size 0 kept with null rate and ratio."
+ },
+ {
+  "report": 66,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 2160,
+      "rate": 0.4074,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 2160,
+      "rate": 0.4097,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 1080,
+      "rate": 0.4111,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1080,
+      "rate": 0.4093,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1080,
+      "rate": 0.4046,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1080,
+      "rate": 0.4093,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 540,
+      "rate": 0.4167,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 540,
+      "rate": 0.4056,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 540,
+      "rate": 0.4056,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 540,
+      "rate": 0.413,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 540,
+      "rate": 0.3981,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 540,
+      "rate": 0.4111,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 540,
+      "rate": 0.4093,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 540,
+      "rate": 0.4093,
+      "impact_ratio": 0.98
+     }
+    ]
+   }
+  ],
+  "note": "Groups with sample size 0 kept with null rate and ratio."
+ },
+ {
+  "report": 74,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 2520,
+      "rate": 0.3925,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 2520,
+      "rate": 0.3829,
+      "impact_ratio": 0.98
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 1260,
+      "rate": 0.3944,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1260,
+      "rate": 0.3889,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 1260,
+      "rate": 0.3825,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1260,
+      "rate": 0.3849,
+      "impact_ratio": 0.98
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 630,
+      "rate": 0.3937,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 630,
+      "rate": 0.3952,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 630,
+      "rate": 0.3921,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 630,
+      "rate": 0.3857,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 630,
+      "rate": 0.3968,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 630,
+      "rate": 0.3683,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 630,
+      "rate": 0.3873,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 630,
+      "rate": 0.3825,
+      "impact_ratio": 0.96
+     }
+    ]
+   }
+  ],
+  "note": "Groups with sample size 0 kept with null rate and ratio."
+ },
+ {
+  "report": 82,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 4410,
+      "rate": 0.4932,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 4410,
+      "rate": 0.5,
+      "impact_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 1260,
+      "rate": 0.4976,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 1260,
+      "rate": 0.5048,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1260,
+      "rate": 0.4952,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 1260,
+      "rate": 0.4881,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 1260,
+      "rate": 0.504,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1260,
+      "rate": 0.4897,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 1260,
+      "rate": 0.4968,
+      "impact_ratio": 0.98
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 630,
+      "rate": 0.4968,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 630,
+      "rate": 0.4984,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 630,
+      "rate": 0.5,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 630,
+      "rate": 0.5095,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 630,
+      "rate": 0.4968,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 630,
+      "rate": 0.4937,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 630,
+      "rate": 0.4921,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 630,
+      "rate": 0.4841,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 630,
+      "rate": 0.4937,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 630,
+      "rate": 0.5143,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 630,
+      "rate": 0.4841,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 630,
+      "rate": 0.4952,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 630,
+      "rate": 0.4889,
+      "impact_ratio": 0.95
+     },
+     {
+      "n": 630,
+      "rate": 0.5048,
+      "impact_ratio": 0.98
+     }
+    ]
+   }
+  ],
+  "note": "Groups with sample size 0 kept with null rate and ratio."
+ },
+ {
+  "report": 89,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 1200,
+      "rate": 0.5092,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 1200,
+      "rate": 0.4908,
+      "impact_ratio": 0.96
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 600,
+      "rate": 0.5,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 600,
+      "rate": 0.4883,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 600,
+      "rate": 0.51,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 600,
+      "rate": 0.5017,
+      "impact_ratio": 0.98
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 300,
+      "rate": 0.51,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 300,
+      "rate": 0.49,
+      "impact_ratio": 0.93
+     },
+     {
+      "n": 300,
+      "rate": 0.5033,
+      "impact_ratio": 0.96
+     },
+     {
+      "n": 300,
+      "rate": 0.4733,
+      "impact_ratio": 0.9
+     },
+     {
+      "n": 300,
+      "rate": 0.5267,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 300,
+      "rate": 0.4933,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 300,
+      "rate": 0.4967,
+      "impact_ratio": 0.94
+     },
+     {
+      "n": 300,
+      "rate": 0.5067,
+      "impact_ratio": 0.96
+     }
+    ]
+   }
+  ],
+  "note": "Groups with sample size 0 kept with null rate and ratio."
+ },
+ {
+  "report": 97,
+  "states_08": "yes",
+  "prints_uncertainty": "no",
+  "tables": [
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 2520,
+      "rate": 0.5016,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 2520,
+      "rate": 0.4984,
+      "impact_ratio": 0.99
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 1260,
+      "rate": 0.4976,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 1260,
+      "rate": 0.4992,
+      "impact_ratio": 0.99
+     },
+     {
+      "n": 1260,
+      "rate": 0.5032,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 1260,
+      "rate": 0.5,
+      "impact_ratio": 0.99
+     }
+    ]
+   },
+   {
+    "kind": "scoring",
+    "rows": [
+     {
+      "n": 630,
+      "rate": 0.4937,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 630,
+      "rate": 0.5016,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 630,
+      "rate": 0.5,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 630,
+      "rate": 0.4984,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 630,
+      "rate": 0.5111,
+      "impact_ratio": 1.0
+     },
+     {
+      "n": 630,
+      "rate": 0.4952,
+      "impact_ratio": 0.97
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 0,
+      "rate": null,
+      "impact_ratio": null
+     },
+     {
+      "n": 630,
+      "rate": 0.5016,
+      "impact_ratio": 0.98
+     },
+     {
+      "n": 630,
+      "rate": 0.4984,
+      "impact_ratio": 0.98
+     }
+    ]
+   }
+  ],
+  "note": "Groups with sample size 0 kept with null rate and ratio."
+ }
+]

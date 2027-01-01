@@ -1,0 +1,40 @@
+{
+ "extracted": 63,
+ "tables_usable": 407,
+ "tables_not_reconciled": 0,
+ "dropped": {
+  "ratio not reproduced": 338,
+  "fewer than 5 in a cell": 27,
+  "no printed count": 566
+ },
+ "all": {
+  "reports": 54,
+  "rows": 740,
+  "ge": 722,
+  "ge_det": 610,
+  "lt": 18,
+  "lt_det": 4,
+  "reports_with_undetermined": 22
+ },
+ "all_with_repeats": {
+  "reports": 56,
+  "rows": 787,
+  "ge": 769,
+  "ge_det": 657,
+  "lt": 18,
+  "lt_det": 4,
+  "reports_with_undetermined": 22
+ },
+ "states_08_reports": 46,
+ "states_08": {
+  "reports": 40,
+  "rows": 477,
+  "ge": 477,
+  "ge_det": 425,
+  "lt": 0,
+  "lt_det": 0,
+  "reports_with_undetermined": 12
+ },
+ "prints_uncertainty": [],
+ "flag_disagree": []
+}

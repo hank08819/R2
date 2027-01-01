@@ -1,0 +1,7 @@
+agent,role,model,seconds
+b1,internal model validator,sonnet,225.222
+b2,external compliance auditor,sonnet,303.315
+b3,regulator's examiner,opus,225.180
+b4,analyst for an affected party,opus,222.189
+b5,vendor's representative,haiku,143.056
+b6,data journalist,haiku,82.074
