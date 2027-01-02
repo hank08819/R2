@@ -317,6 +317,11 @@ record, not the deployment regret test.
 step-2 certification of the three studies at a new place or time, under all three estimated
 weights, to the end of the tree (`results/after_step4_all.csv`, `results/after_step4_all_choices.json`). It reads existing result files only.
 
+**More labeled records at step 4.** `code/u106_e2e_commute_more.py`, `code/u107_e2e_weather_more.py` and
+`code/u108_e2e_income_more.py` are the three end-to-end scripts with 2,000 and 5,000 labeled records
+and no other change (`results/e2e_*_more.csv`). `code/u156_after_step4_more_labels.py` follows the 70
+costly certifications of `u143` at these sizes (`results/after_step4_more_labels.json`).
+
 **A weight set by a third party.** `code/u144_msb_external_weight.py` repeats the Multi-SWE-bench
 study with the deployment weight taken from the language shares of the Stack Overflow Developer
 Survey 2024, for each of its three groups of respondents (`results/msb_external_weight.csv`). The
@@ -353,11 +358,11 @@ agent, the pilot records, the read-out and the durations; unzip it inside `audit
 
 All of these are simulations by AI agents; no human auditor took part.
 
-**Audit of the numbers.** `code/u10_audit_facct_v3.py` now covers 423 items.
+**Audit of the numbers.** `code/u10_audit_facct_v3.py` now covers 428 items.
 
 ## Changes
 
-- 2027-01-01 (second update): added `audit_packet_v3/`, `audit_packet_v4/`, `audit_packet_v5/` and `fda_study/` (three further simulated audits), their read-outs in `results/`, and the audit script at 423 items.
+- 2027-01-01 (second update): added `audit_packet_v3/`, `audit_packet_v4/`, `audit_packet_v5/` and `fda_study/` (three further simulated audits), their read-outs in `results/`, and the audit script at 428 items.
 
 - 2027-01-01: added `u137`, `u138`, `u141` with their result files, the Multi-SWE-bench results, `audit_packet_v2/` (second simulated audit), and `ll144_study/u142_ll144_recalc.py` with `ll144_study/recalc/`. See "Additions of 2027-01-01" above.
 

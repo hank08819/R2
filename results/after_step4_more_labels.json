@@ -1,0 +1,74 @@
+{
+ "income_2000": {
+  "costly": 12,
+  "with_result": 10,
+  "below_1000": 4,
+  "median_1000": 5.1,
+  "below_2000": 8,
+  "median_2000": 0.0,
+  "median_keep": 8.9
+ },
+ "income_5000": {
+  "costly": 12,
+  "with_result": 4,
+  "below_1000": 0,
+  "median_1000": 5.7,
+  "below_5000": 4,
+  "median_5000": 2.3,
+  "median_keep": 6.2
+ },
+ "commute_2000": {
+  "costly": 27,
+  "with_result": 11,
+  "below_1000": 11,
+  "median_1000": 0.9,
+  "below_2000": 11,
+  "median_2000": 0.3,
+  "median_keep": 6.0
+ },
+ "commute_5000": {
+  "costly": 27,
+  "with_result": 10,
+  "below_1000": 10,
+  "median_1000": 0.7,
+  "below_5000": 10,
+  "median_5000": 0.0,
+  "median_keep": 6.0
+ },
+ "weather_2000": {
+  "costly": 31,
+  "with_result": 31,
+  "below_1000": 15,
+  "median_1000": 5.5,
+  "below_2000": 22,
+  "median_2000": 4.7,
+  "median_keep": 23.2
+ },
+ "weather_5000": {
+  "costly": 31,
+  "with_result": 30,
+  "below_1000": 15,
+  "median_1000": 5.1,
+  "below_5000": 27,
+  "median_5000": 0.1,
+  "median_keep": 23.2
+ },
+ "pooled_2000": {
+  "costly": 70,
+  "with_result": 52,
+  "below_1000": 30,
+  "median_1000": 4.6,
+  "below_2000": 41,
+  "median_2000": 0.6,
+  "median_keep": 11.9
+ },
+ "pooled_5000": {
+  "costly": 70,
+  "with_result": 44,
+  "below_1000": 25,
+  "median_1000": 4.3,
+  "below_5000": 41,
+  "median_5000": 0.0,
+  "median_keep": 11.5
+ }
+}

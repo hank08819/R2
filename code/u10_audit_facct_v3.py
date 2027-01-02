@@ -330,7 +330,7 @@ C = [
                           f'moves its answer in ${100*ii.flips_w.sum()/ii.drops_w.sum():.1f}$ percent of drops'),
     # ------------------------- winners and certificate on the leaderboard (u50)
     ('LLM certified',     f'${int(le.certified_pairs)}$ comparisons are certified', f'${int(le.certified_pairs)}$ comparisons are certified'),
-    ('LLM cert reverse',  'the ordering holds whatever the direction of the shift', 'the ordering holds whatever the direction of the shift' if le.certified_reversals == 0 else 'SOME REVERSE'),
+    ('LLM cert reverse',  'the order holds under every weight of that size, whatever its direction', 'the order holds under every weight of that size, whatever its direction' if le.certified_reversals == 0 else 'SOME REVERSE'),
     ('LLM exposed rate',  f'${le.exposed_reversal_pct:.1f}$ percent of the uncertified comparisons reverse',
                           f'${le.exposed_reversal_pct:.1f}$ percent of the uncertified comparisons reverse'),
     # ------------------------------------------------ the model list (u53)
@@ -403,7 +403,7 @@ C = [
     ('certified pairs',    'none of the $1{,}229$ certified comparisons reverses', f'none of the ${(sc.e_mu.abs()/sc.sd_d >= sc.sd_r).sum():,}$ certified comparisons reverses'.replace(',', '{,}')),
     ('second split',       'five reversals among $1{,}282$ certified comparisons, against $19.7$ percent',
      '{} reversals among ${}$ certified comparisons, against ${:.1f}$ percent'.format(['zero','one','two','three','four','five','six','seven','eight','nine','ten'][sh_full.rev_out[sh_full.kappa_A >= sh_full.sd_rA].sum()], f'{(sh_full.kappa_A >= sh_full.sd_rA).sum():,}'.replace(',', '{,}'), 100*sh_full.rev_out[sh_full.kappa_A < sh_full.sd_rA].mean())),
-    ('certified reverse',  'the ordering holds whatever the direction of the shift', 'the ordering holds whatever the direction of the shift' if sc[sc.e_mu.abs()/sc.sd_d >= sc.sd_r].inverted.sum()==0 else 'SOME REVERSE'),
+    ('certified reverse',  'the order holds under every weight of that size, whatever its direction', 'the order holds under every weight of that size, whatever its direction' if sc[sc.e_mu.abs()/sc.sd_d >= sc.sd_r].inverted.sum()==0 else 'SOME REVERSE'),
     ('exposed reverse',    '$15.1$ percent of the remaining',     f'${100*sc[sc.e_mu.abs()/sc.sd_d < sc.sd_r].inverted.mean():.1f}$ percent of the remaining'),
     # -------------------------------------------- what a benchmark sees (u20)
     ('visible share',      '$0.39$',                 f'${(vm.visible/vm.sd_r).median():.2f}$'),
@@ -461,8 +461,8 @@ C = [
     ('real max regret',    'suboptimal in $63.5$ percent of commute choices, with regret ratios reaching $29.2$ percent',
      f"suboptimal in ${100*(cm_q.opt_true==0).mean():.1f}$ percent of commute choices, with regret ratios reaching ${100*cm_q.rr_true.max():.1f}$ percent"),
     ('real acs cover',     'Its bound holds in at\nleast $99.4$ percent of tests with positive regret', f'Its bound holds in at\nleast ${rs_cov:.1f}$ percent of tests with positive regret'),
-    ('commute flag',       'Of right choices (regret within it), $0.4$ percent were flagged',
-     (lambda a: f"Of right choices (regret within it), ${100*a.false_alarm_rule:.1f}$ percent were flagged" if (a.wrong_pass_rule < a.wrong_pass_no_rule and a.false_alarm_rule <= .05) else 'CRITERION NOT MET')
+    ('commute flag',       "Of right choices (the deployment's best), $0.4$ percent were flagged",
+     (lambda a: f"Of right choices (the deployment's best), ${100*a.false_alarm_rule:.1f}$ percent were flagged" if (a.wrong_pass_rule < a.wrong_pass_no_rule and a.false_alarm_rule <= .05) else 'CRITERION NOT MET')
      (cm_sum[(cm_sum.eps == .05) & (cm_sum.n == 1000) & (cm_sum.weight == 'all')].iloc[0])),
     ('commute ten',        'At a $10$ percent tolerance, none of the costly choices passed',
      'At a $10$ percent tolerance, none of the costly choices passed' if cm_sum[(cm_sum.eps == .1) & (cm_sum.n == 1000) & (cm_sum.weight == 'all')].wrong_pass_rule.iloc[0] == 0 else 'SOME PASS'),
@@ -708,6 +708,8 @@ _S3 = __import__('json').load(open(R / 'sim3_readout.json'))['record']
 _S4 = __import__('json').load(open(R / 'sim4_readout_both.json'))['total']; _S4E = __import__('json').load(open(R / 'sim4_readout_both.json'))['entries_stated_of_audits']; _S4D = pd.read_csv(R / 'sim4_durations.csv'); _S4M = _S4D.seconds / 60
 _S4C = __import__('json').load(open(R / 'sim4_checks.json'))
 _F5 = __import__('json').load(open(R / 'sim5fda_readout.json'))['total']; _F5M = pd.read_csv(R / 'sim5fda_durations.csv').seconds / 60; _F5L = list(__import__('csv').DictReader(open(R.parent.parent.parent / 'universal_metric' / 'FAccT2027_R2' / 'fda_study' / 'ai_enabled_devices_list.csv', encoding='utf-8-sig')))
+_LLC = {int(r['row']): r['data'] for r in __import__('csv').DictReader(open(R.parent.parent.parent / 'universal_metric' / 'FAccT2027_R2' / 'll144_study' / 'll144_codes.csv'))}; _LLK = {int(r['report']) for r in __import__('csv').DictReader(open(R.parent.parent.parent / 'universal_metric' / 'FAccT2027_R2' / 'll144_study' / 'recalc' / 'll144_recalc_rows.csv'))}
+_ML = __import__('json').load(open(R / 'after_step4_more_labels.json'))
 _LL = pd.read_csv(P / 'll144_study' / 'll144_codes.csv'); _LL = _LL[_LL.duplicate_of.isna()]
 _lly = lambda k: int((_LL[k] == 'yes').sum()); _lla = lambda k: int((_LL[k].astype(str) != 'na').sum())
 _cd = pd.read_csv(R.parent.parent / 'data' / 'compas' / 'compas-scores-two-years.csv')
@@ -733,11 +735,11 @@ _nw = sum(int(((D['c' + e] == 1) & (D[k] > t)).sum() + ((D['x' + e] == 1) & (D[k
 _Lt, _Nt = _L[_L.NB == _L.NB.max()], _N[_N.NB == _N.NB.max()]
 _nbL = sorted(_L.NB.unique()); _nbN = _N.groupby('NB').n_bench.first().tolist()
 C += [
-    ('scale lending 5', 'At a $5$ percent tolerance the DRT returns a verdict for $15.8$, $39.8$, $86.2$ and $97.8$ percent of deployments as the benchmark grows from $5{,}000$ to $20{,}000$, $80{,}000$ and $212{,}695$ loans',
-     f"At a $5$ percent tolerance the DRT returns a verdict for {_l(_det(_L, '05'))} percent of deployments as the benchmark grows from ${_c(_nbL[0])}$ to ${_c(_nbL[1])}$, ${_c(_nbL[2])}$ and ${_c(_nbL[3])}$ loans"),
+    ('scale lending 5', 'At a $5$ percent tolerance the DRT is determinate for $15.8$, $39.8$, $86.2$ and $97.8$ percent of deployments as the benchmark grows from $5{,}000$ to $20{,}000$, $80{,}000$ and $212{,}695$ loans',
+     f"At a $5$ percent tolerance the DRT is determinate for {_l(_det(_L, '05'))} percent of deployments as the benchmark grows from ${_c(_nbL[0])}$ to ${_c(_nbL[1])}$, ${_c(_nbL[2])}$ and ${_c(_nbL[3])}$ loans"),
     ('scale lending groups', 'up to $61$ deployments stated on borrower attributes', f"up to ${_L.group.nunique()}$ deployments stated on borrower attributes"),
-    ('scale census 10', 'At a $10$ percent tolerance the DRT returns a verdict for $9.3$, $38.0$, $66.7$ and $84.7$ percent of deployments as the benchmark grows from $30{,}000$ to $100{,}000$, $300{,}000$ and $777{,}699$ records',
-     f"At a $10$ percent tolerance the DRT returns a verdict for {_l(_det(_N, '10'))} percent of deployments as the benchmark grows from ${_c(round(_nbN[0], -3))}$ to ${_c(round(_nbN[1], -3))}$, ${_c(round(_nbN[2], -3))}$ and ${_c(_nbN[3])}$ records"),
+    ('scale census 10', 'At a $10$ percent tolerance the DRT is determinate for $9.3$, $38.0$, $66.7$ and $84.7$ percent of deployments as the benchmark grows from $30{,}000$ to $100{,}000$, $300{,}000$ and $777{,}699$ records',
+     f"At a $10$ percent tolerance the DRT is determinate for {_l(_det(_N, '10'))} percent of deployments as the benchmark grows from ${_c(round(_nbN[0], -3))}$ to ${_c(round(_nbN[1], -3))}$, ${_c(round(_nbN[2], -3))}$ and ${_c(_nbN[3])}$ records"),
     ('scale 1386', 'All $1{,}386$ determinate verdicts at the $5$ and $10$ percent tolerances agree with the regret realized on held-out records',
      f"{'All' if _nw == 0 else str(_nw) + ' WRONG OF'} ${_c(_nd)}$ determinate verdicts at the $5$ and $10$ percent tolerances agree with the regret realized on held-out records"),
     ('scale abstract', 'On two benchmarks of up to $778{,}000$ records, all $1{,}386$ determinate DRT verdicts agree with held-out deployment data',
@@ -765,12 +767,12 @@ _mn = pd.cut(_M.n, [0, 200, 400, 801], right=False)
 _mdet = (100 * (_mc + _mx)).groupby(_mn, observed=True).mean().tolist()
 C += [
     ('mcs draws', 'On the same $9{,}960$ draws', f"On the same ${_c(len(_M))}$ draws"),
-    ('mcs clears', 'the DRT clears $18.5$ percent of choices; the model confidence set reduces to the winner in $10.6$ percent, and the rank set to rank one in $11.9$ percent',
-     f"the DRT clears ${100 * _mc.mean():.1f}$ percent of choices; the model confidence set reduces to the winner in ${100 * ((_M.mcs_size == 1) & (_M.mcs_has_win == 1)).mean():.1f}$ percent, and the rank set to rank one in ${100 * (_M.rank_up == 1).mean():.1f}$ percent"),
-    ('mcs exceeds', 'Of the choices the DRT marks as exceeding the tolerance, $98.4$ percent are above it, with a mean regret ratio of $125$ percent',
-     f"Of the choices the DRT marks as exceeding the tolerance, ${100 * (_M.rr_pop_win[_mx == 1] > .1).mean():.1f}$ percent are above it, with a mean regret ratio of ${100 * _M.rr_pop_win[_mx == 1].mean():.0f}$ percent"),
-    ('mcs alarms', 'Of those the model confidence set drops, $42.4$ percent are above it; for a rank set that excludes rank one, $65.4$ percent',
-     f"Of those the model confidence set drops, ${100 * (_md.rr_pop_win > .1).mean():.1f}$ percent are above it; for a rank set that excludes rank one, ${100 * (_mr.rr_pop_win > .1).mean():.1f}$ percent"),
+    ('mcs clears', 'the DRT certifies $18.5$ percent of choices; the model confidence set reduces to the winner in $10.6$ percent, and the rank set to rank one in $11.9$ percent',
+     f"the DRT certifies ${100 * _mc.mean():.1f}$ percent of choices; the model confidence set reduces to the winner in ${100 * ((_M.mcs_size == 1) & (_M.mcs_has_win == 1)).mean():.1f}$ percent, and the rank set to rank one in ${100 * (_M.rank_up == 1).mean():.1f}$ percent"),
+    ('mcs exceeds', 'Of the choices the DRT marks as exceeding the tolerance, $98.4$ percent are above it',
+     f"Of the choices the DRT marks as exceeding the tolerance, ${100 * (_M.rr_pop_win[_mx == 1] > .1).mean():.1f}$ percent are above it"),
+    ('mcs alarms', 'Of the choices the model confidence set drops, $42.4$ percent exceed it; for a rank set that excludes rank one, $65.4$ percent',
+     f"Of the choices the model confidence set drops, ${100 * (_md.rr_pop_win > .1).mean():.1f}$ percent exceed it; for a rank set that excludes rank one, ${100 * (_mr.rr_pop_win > .1).mean():.1f}$ percent"),
     ('mcs mean regret', 'the choices whose winner the confidence set drops have a mean regret ratio of $44$ percent, and those for which the rank set excludes rank one have $49$ percent, against $125$ percent',
      f"the choices whose winner the confidence set drops have a mean regret ratio of ${100 * _md.rr_pop_win.mean():.0f}$ percent, and those for which the rank set excludes rank one have ${100 * _mr.rr_pop_win.mean():.0f}$ percent, against ${100 * _M.rr_pop_win[_mx == 1].mean():.0f}$ percent"),
     ('verdict undetermined within', 'Of those, $73.3$ percent are within the tolerance', f"Of those, ${100 * (_mu.rr_pop_win <= .1).mean():.1f}$ percent are within the tolerance"),
@@ -778,7 +780,7 @@ C += [
      f"The certified choices cost ${100 * _M.rr_pop_win[_mc == 1].mean():.1f}$ percent on average, and the choices found to exceed cost ${100 * _M.rr_pop_win[_mx == 1].mean():.0f}$ percent"),
     ('verdict by size', 'returns a determinate verdict for $1.9$ percent of benchmarks below $200$ cases, $13.8$ percent from $200$ to $399$ and $27.1$ percent from $400$ to $800$',
      f"returns a determinate verdict for ${_mdet[0]:.1f}$ percent of benchmarks below $200$ cases, ${_mdet[1]:.1f}$ percent from $200$ to $399$ and ${_mdet[2]:.1f}$ percent from $400$ to ${int(_M.n.max())}$"),
-    ('verdict small limitations', 'On the suite, $1.9$ percent of benchmarks below $200$ cases receive a verdict at step~2', f"On the suite, ${_mdet[0]:.1f}$ percent of benchmarks below $200$ cases receive a verdict at step~2"),
+    ('verdict small limitations', 'On the suite, $1.9$ percent of benchmarks below $200$ cases receive a determinate verdict at step~2', f"On the suite, ${_mdet[0]:.1f}$ percent of benchmarks below $200$ cases receive a determinate verdict at step~2"),
     ('verdict by tolerance', 'Across tolerances the share runs from $15.4$ percent at $1$ percent to $27.9$ percent at $20$',
      f"Across tolerances the share runs from ${100 * (_M['cert_win_0.01'] + _M['exceed_win_0.01']).mean():.1f}$ percent at $1$ percent to ${100 * (_M['cert_win_0.2'] + _M['exceed_win_0.2']).mean():.1f}$ percent at $20$"),
     ('steps table drt', 'certifies $18.5$ percent of choices, which cost $0.2$ percent on average; marks $2.5$ percent as exceeding, which cost $125$ percent',
@@ -796,8 +798,8 @@ C += [
     ('e2e choices', 'All $396$ choices end in a decision', f"All ${sum(_nch.values())}$ choices end in a decision"),
     ('e2e main', 'the mean realized regret falls from $33.8$ to $7.7$ percent of benchmark risk in the weather study. It falls from $1.70$ to $1.00$ percent in the commute study and from $0.55$ to $0.34$ percent in the income study',
      f"the mean realized regret falls from ${_em['weather'].rr_keep[1000]:.1f}$ to ${_em['weather'].rr_tree[1000]:.1f}$ percent of benchmark risk in the weather study. It falls from ${_em['commute'].rr_keep[1000]:.2f}$ to ${_em['commute'].rr_tree[1000]:.2f}$ percent in the commute study and from ${_em['income'].rr_keep[1000]:.2f}$ to ${_em['income'].rr_tree[1000]:.2f}$ percent in the income study"),
-    ('e2e abstract', 'the tree lowers realized regret from $33.8$ to $7.7$ percent with $1{,}000$ labeled records',
-     f"the tree lowers realized regret from ${_em['weather'].rr_keep[1000]:.1f}$ to ${_em['weather'].rr_tree[1000]:.1f}$ percent with $1{{,}}000$ labeled records"),
+    ('e2e abstract', 'the tree lowers realized regret from $33.8$ to $7.7$ percent of benchmark risk with $1{,}000$ labeled records',
+     f"the tree lowers realized regret from ${_em['weather'].rr_keep[1000]:.1f}$ to ${_em['weather'].rr_tree[1000]:.1f}$ percent of benchmark risk with $1{{,}}000$ labeled records"),
     ('e2e winner best', "the tree's cost is at most $0.11$ percent with $100$ labeled records and below $0.01$ percent with $500$ or more",
      f"the tree's cost is at most ${max(v[100] for v in _eb.values()):.2f}$ percent with $100$ labeled records and {'below $0.01$' if max(max(v[500], v[1000]) for v in _eb.values()) < 0.01 else 'NOT BELOW $0.01$'} percent with $500$ or more"),
     ('e2e costly', 'the regret falls from $73.6$ to $16.0$ percent in the weather study and from $10.7$ to $1.0$ percent in the commute study',
@@ -822,8 +824,8 @@ C += [
     ('compas verdicts', 'Over $20$ random splits and tolerances of $5$ and $10$ percent ($160$ tests), the DRT returns $64$ determinate verdicts, $29$ certified and $35$ exceeds, and all $64$ agree with held-out records',
      f"Over ${_CP.seed.nunique()}$ random splits and tolerances of $5$ and $10$ percent (${2 * len(_CP)}$ tests), the DRT returns ${_cpc + _cpx}$ determinate verdicts, ${_cpc}$ certified and ${_cpx}$ exceeds, and {'all' if _cpw == 0 else 'NOT ALL'} ${_cpc + _cpx}$ agree with held-out records"),
     ('letters compas uoJS', "on the audit's public records of 6,172 defendants", f"on the audit's public records of {_CPN:,} defendants"),
-    ('letters compas uoJS verdicts', 'Over 20 random splits and two tolerances the test returns 64 verdicts, 29 certified and 35 exceeds, and all 64 agree with held-out records',
-     f"Over {_CP.seed.nunique()} random splits and two tolerances the test returns {_cpc + _cpx} verdicts, {_cpc} certified and {_cpx} exceeds, and {'all' if _cpw == 0 else 'NOT ALL'} {_cpc + _cpx} agree with held-out records"),
+    ('letters compas uoJS verdicts', 'Over 20 random splits and two tolerances the test returns 64 determinate verdicts, 29 certified and 35 exceeds, and all 64 agree with held-out records',
+     f"Over {_CP.seed.nunique()} random splits and two tolerances the test returns {_cpc + _cpx} determinate verdicts, {_cpc} certified and {_cpx} exceeds, and {'all' if _cpw == 0 else 'NOT ALL'} {_cpc + _cpx} agree with held-out records"),
     ('letters compas AC', '6,172 Broward County defendants, six candidates, four contested weights', f"{_CPN:,} Broward County defendants, {_W[_CPK]} candidates, {_W[_CP.weight.nunique()]} contested weights"),
     ('sim reproduced', 'All six reproduced the issued record exactly', f"{'All' if _simrep == _simn else _simrep} {_W6[_simn]} reproduced the issued record exactly"),
     ('sim verdicts', 'All $20$ determinate verdicts among the contests agree with held-out records', f"{'All' if _simag == len(_simdet) else _simag} ${len(_simdet)}$ determinate verdicts among the contests agree with held-out records"),
@@ -880,6 +882,11 @@ C += [
     ('fda audits', '$72$ audits by $18$ agents, in three batches of $12$ summaries. All $72$ records were completed, and the two agents agree on $176$ of the $180$ coded entries', f"${_F5['audits']}$ audits by ${len(_F5M)}$ agents, in three batches of $12$ summaries. All ${_F5['completed']}$ records were completed, and the two agents agree on ${_F5['entry_pairs_agree']}$ of the ${_F5['entry_pairs']}$ coded entries"),
     ('fda entries', 'in $36$ of $72$, an acceptance criterion in $21$, a measure of sampling uncertainty in $25$ and the count behind a reported proportion in $15$', f"in ${_F5['yes_P1']}$ of ${_F5['audits']}$, an acceptance criterion in ${_F5['yes_A1']}$, a measure of sampling uncertainty in ${_F5['yes_U1']}$ and the count behind a reported proportion in ${_F5['yes_C1']}$"),
     ('fda time', 'in $0.4$ to $2.2$ minutes (median $1.5$)', f"in ${_F5M.min():.1f}$ to ${_F5M.max():.1f}$ minutes (median ${_F5M.median():.1f}$)"),
+    ('ll144 test data', '$38$ of the $54$ reports use test data', f"${sum(_LLC[r] == 'test' for r in _LLK)}$ of the ${len(_LLK)}$ reports use test data"),
+    ('more labels have', 'Of the $70$ costly certifications, $52$ have a deployment with $2{,}000$ records to label and $44$ with $5{,}000$', f"Of the ${_ML['pooled_2000']['costly']}$ costly certifications, ${_ML['pooled_2000']['with_result']}$ have a deployment with $2{{,}}000$ records to label and ${_ML['pooled_5000']['with_result']}$ with $5{{,}}000$"),
+    ('more labels 2000', '$41$ of the $52$ end below the tolerance ($30$ with $1{,}000$), at a median cost of $0.6$ percent', f"${_ML['pooled_2000']['below_2000']}$ of the ${_ML['pooled_2000']['with_result']}$ end below the tolerance (${_ML['pooled_2000']['below_1000']}$ with $1{{,}}000$), at a median cost of ${_ML['pooled_2000']['median_2000']}$ percent"),
+    ('more labels 5000', '$41$ of the $44$ do ($25$ with $1{,}000$), at a median of $0.0$ percent', f"${_ML['pooled_5000']['below_5000']}$ of the ${_ML['pooled_5000']['with_result']}$ do (${_ML['pooled_5000']['below_1000']}$ with $1{{,}}000$), at a median of ${_ML['pooled_5000']['median_5000']}$ percent"),
+    ('more labels weather', '$27$ of $30$ end below the tolerance with $5{,}000$ labeled records', f"${_ML['weather_5000']['below_5000']}$ of ${_ML['weather_5000']['with_result']}$ end below the tolerance with $5{{,}}000$ labeled records"),
     ('ll144 sample', '$63$ distinct reports from eleven auditing firms', f"${len(_LL)}$ distinct reports from {['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'][_LL.firm_id.nunique()]} auditing firms"),
     ('ll144 stated', 'Of the $63$, $61$ state the type of data and $45$ state a numerical threshold', f"Of the ${len(_LL)}$, ${_lly('W1')}$ state the type of data and ${_lly('T1')}$ state a numerical threshold"),
     ('ll144 uncertainty', 'None prints any measure of sampling uncertainty', f"{'None' if _lly('V2') == 0 else _lly('V2')} prints any measure of sampling uncertainty"),
@@ -887,8 +894,8 @@ C += [
     ('ll144 own', 'none of the $46$ computed on pooled or test data gives results', f"{'none' if _lly('S1') == 0 else _lly('S1')} of the ${_lla('S1')}$ computed on pooled or test data gives results"),
     ('letters compas AC verdicts', 'Across 20 splits at tolerances of 5 and 10 percent, all 64 determinate verdicts (29 certified, 35 exceeds) agree with held-out records', f"Across {_CP.seed.nunique()} splits at tolerances of 5 and 10 percent, {'all' if _cpw == 0 else 'NOT ALL'} {_cpc + _cpx} determinate verdicts ({_cpc} certified, {_cpx} exceeds) agree with held-out records"),
     ('compas body', 'Replayed on the published audit of the COMPAS risk score~\\cite{angwin2016}, all $64$ determinate verdicts agree with held-out records', f"Replayed on the published audit of the COMPAS risk score~\\cite{{angwin2016}}, {'all' if _cpw == 0 else 'NOT ALL'} ${_cpc + _cpx}$ determinate verdicts agree with held-out records"),
-    ('letters compas PVp6', 'with four contested weights and 20 random splits, the test returns 64 verdicts, 35 of them exceeds, and all 64 agree with held-out records',
-     f"with {_W[_CP.weight.nunique()]} contested weights and {_CP.seed.nunique()} random splits, the test returns {_cpc + _cpx} verdicts, {_cpx} of them exceeds, and {'all' if _cpw == 0 else 'NOT ALL'} {_cpc + _cpx} agree with held-out records"),
+    ('letters compas PVp6', 'with four contested weights and 20 random splits, the test returns 64 determinate verdicts, 35 of them exceeds, and all 64 agree with held-out records',
+     f"with {_W[_CP.weight.nunique()]} contested weights and {_CP.seed.nunique()} random splits, the test returns {_cpc + _cpx} determinate verdicts, {_cpx} of them exceeds, and {'all' if _cpw == 0 else 'NOT ALL'} {_cpc + _cpx} agree with held-out records"),
     ('letters labels only', '2.7, 4.7 and 101 percent', f"{_em['commute'].rr_labels[100]:.1f}, {_em['income'].rr_labels[100]:.1f} and {_em['weather'].rr_labels[100]:.0f} percent"),
 ]
 # Table e2e: the point values of each row (intervals: see the interval check below)
@@ -946,8 +953,8 @@ C += [
      f"On held-out halves, ${len(_sc) - int(_sc.rev_B.sum())}$ of ${len(_sc)}$ certified comparisons keep their order, and ${100 * _SP[_SP.cert_A == 0].rev_B.mean():.1f}$ percent of the uncertified ones reverse"),
     ('input coverage', 'The regret bound covers in $99.1$ percent of $10{,}500$ half draws, and the DRT certifies $0.07$ percent of the choices truly above a $10$ percent tolerance',
      f"The regret bound covers in ${100 * (_sh.rr_ucb_win >= _sh.rr_pop_win).mean():.1f}$ percent of ${_c(len(_sh))}$ half draws, and the DRT certifies ${100 * _sh['cert_win_0.1'][_sh.rr_pop_win > .1].mean():.2f}$ percent of the choices truly above a $10$ percent tolerance"),
-    ('input main text', 'we also reran all $35$ datasets using weights defined solely on input covariates. We also evaluated an additional speech benchmark (Open ASR, $54$ systems). The reversal rates hold, $863$ of $873$ held-out certified pairs keep their order, and the DRT bound covers in $99.1$ percent of draws',
-     f"we also reran all ${_S.dataset.nunique()}$ datasets using weights defined solely on input covariates. We also evaluated an additional speech benchmark (Open ASR, ${pd.read_csv(LB / 'open_asr_pairs.csv').pair.str.split('|').explode().nunique()}$ systems). The reversal rates hold, ${len(_sc) - int(_sc.rev_B.sum())}$ of ${len(_sc)}$ held-out certified pairs keep their order, and the DRT bound covers in ${100 * (_sh.rr_ucb_win >= _sh.rr_pop_win).mean():.1f}$ percent of draws"),
+    ('input main text', 'we also reran all $35$ datasets using weights defined solely on input covariates. On the rerun, the reversal rates hold, $863$ of $873$ held-out certified pairs keep their order, and the DRT bound covers in $99.1$ percent of draws. We also evaluated an additional speech benchmark (Open ASR, $54$ systems',
+     f"we also reran all ${_S.dataset.nunique()}$ datasets using weights defined solely on input covariates. On the rerun, the reversal rates hold, ${len(_sc) - int(_sc.rev_B.sum())}$ of ${len(_sc)}$ held-out certified pairs keep their order, and the DRT bound covers in ${100 * (_sh.rr_ucb_win >= _sh.rr_pop_win).mean():.1f}$ percent of draws. We also evaluated an additional speech benchmark (Open ASR, ${pd.read_csv(LB / 'open_asr_pairs.csv').pair.str.split('|').explode().nunique()}$ systems"),
 ]
 
 # u72 on the Open ASR board
@@ -1044,7 +1051,7 @@ C += [
      f"has a stability radius of ${lbk['medical'].kappa_star[0]:.2f}$ and stays first under {_W[int(lbs.loc['medical','leader_best_in'])]} of {_W[int(lbs.loc['medical','deployments'])]} weights"),
     ('v3 boards sizes', '($14$ models, $29$ datasets)', f"(${int(lbs.loc['finance','models'])}$ models, ${int(lbs.loc['finance','tasks'])}$ datasets)"),
     ('v3 livebench size', '($65$ models, $20$ tasks)', f"(${int(lbs.loc['livebench','models'])}$ models, ${int(lbs.loc['livebench','tasks'])}$ tasks)"),
-    ('v3 agents lead', 'pays $4$ percent on fresh tasks, where reweighting the benchmark pays $27$', f"pays ${100 * _atr.rr_leader_new.mean():.0f}$ percent on fresh tasks, where reweighting the benchmark pays ${100 * _atr.rr_reweight_new.mean():.0f}$"),
+    ('v3 agents lead', 'pays a mean regret of $4$ percent on fresh tasks, where reweighting the benchmark pays $27$', f"pays a mean regret of ${100 * _atr.rr_leader_new.mean():.0f}$ percent on fresh tasks, where reweighting the benchmark pays ${100 * _atr.rr_reweight_new.mean():.0f}$"),
     ('v3 fresh tasks', 'On the $1{,}764$ fresh tasks', f"On the ${_c(_atr.new_tasks.sum())}$ fresh tasks"),
     ('v3 readers', 'answer the six questions with $77$ percent accuracy on $600$ cards', f"answer the six questions with ${_el[_el.respondent != 'majority'].agree_truth.mean():.0f}$ percent accuracy on ${int(_el.cards.max())}$ cards"),
     ('v3 weather cell mean', 'costs $189$ percent of its benchmark risk on average over three random seeds',
@@ -1061,7 +1068,7 @@ C += [
     ('v3 lending groups', '($18$ borrower groups, $42$ states and the District of Columbia)', f"(${_L.group.nunique() - len(_st)}$ borrower groups, ${len(_st) - 1}$ states and the District of Columbia)" if 'state DC' in _st else 'NO DC'),
     ('v3 census states', 'deployment in each of the $50$ states', f"deployment in each of the ${_N.state.nunique()}$ states" if 'DC' not in set(_N.state) else 'DC INCLUDED'),
     ('v3 case variation', 'leaving $97.9$ percent in case-to-case variation', f"leaving ${100 - 100 * enc.median():.1f}$ percent in case-to-case variation"),
-    ('v3 appendix coverage', 'the bound covered positive regret in $97.6$ percent of $9{,}960$ draws', f"the bound covered positive regret in ${100 * (_mcov.rr_ucb_win >= _mcov.rr_pop_win).mean():.1f}$ percent of ${_c(len(_M))}$ draws"),
+    ('v3 appendix coverage', 'the bound covered the regret in $97.6$ percent of the draws with positive regret, among $9{,}960$ draws', f"the bound covered the regret in ${100 * (_mcov.rr_ucb_win >= _mcov.rr_pop_win).mean():.1f}$ percent of the draws with positive regret, among ${_c(len(_M))}$ draws"),
     ('v3 appendix verdicts', 'it certified $18.5$ percent of choices, found $2.5$ percent exceeding the tolerance, and sent $79.0$ percent to the labeled spot-check',
      f"it certified ${100 * _mc.mean():.1f}$ percent of choices, found ${100 * _mx.mean():.1f}$ percent exceeding the tolerance, and sent ${100 * (1 - _mc - _mx).mean():.1f}$ percent to the labeled spot-check"),
     ('v3 appendix entropy', 'centering leaves at most $38$ directions, of which $19.4$ are effective', f"centering leaves at most $38$ directions, of which ${le.effective_directions:.1f}$ are effective"),
@@ -1083,7 +1090,7 @@ _e2e_ci = _E2E_CI[('weather', 1000)]
 CR = [
     ('rebuttal length', 'at most 2,500 characters', 'at most 2,500 characters' if len(_rb_raw.rstrip('\n')) <= 2500 else f'{len(_rb_raw)} characters'),
     ('rebuttal w3b', 'The 25 costly weather choices end at a median 5.5% regret after step 4 (33.6% before).', f"The {_WM['costly_1000']['choices']} costly weather choices end at a median {_WM['costly_1000']['tree']}% regret after step 4 ({_WM['costly_1000']['keep']}% before)."),
-    ('rebuttal sim', 'Six AI agents in auditor roles, with no author help, reproduced the record; all 20 verdicts held', f"{_W6[_simrep].capitalize()} AI agents in auditor roles, with no author help, reproduced the record; all {_simag} verdicts held"),
+    ('rebuttal sim', 'AI agents as auditors filled the record on 54 of them; two models agree on each comparison; 21 have one undetermined', f"AI agents as auditors filled the record on {_S4['reports_two_audits']} of them; two models agree on each comparison; {_S4['reports_both_NOT_DETERMINATE']} have one undetermined" if _S4C['identical_comparison_lists'] == _S4['reports_two_audits'] else 'MISMATCH'),
     ('rebuttal 79', 'The 79% is the share at step 2', f"The {100 * (1 - _mc - _mx).mean():.0f}% is the share at step 2"),
     ('rebuttal choices', 'three real shifts, 396 choices', f"{_W[len(_nch)]} real shifts, {sum(_nch.values())} choices"),
     ('rebuttal e2e', "from 33.8% to 7.7% (weather; 95% interval [-49.5, -7.9]), 1.70% to 1.00% and 0.55% to 0.34%",
@@ -1110,7 +1117,7 @@ CR = [
      f"False certification is {_pc(_cp['50'])} at 50 cases and {int(_cf.cert_reversed['800'])} of {int(_cf.certified['800']):,} at 800"),
     ('rebuttal agents', 'keeps 24 agents, all with per-task results; its 4% vs 27% holds in all 2,000 bootstrap draws',
      f"keeps 24 agents, all with per-task results; its {100 * _fr.rr:.0f}% vs {100 * _fr.rr_alt:.0f}% holds in {'all' if _fr.diff_pos_share == 1 else 'NOT ALL'} 2,000 bootstrap draws"),
-    ('rebuttal comments', 'Replies to all 47 comments', f"Replies to all {_ncm} comments"),
+    ('rebuttal comments', 'Replies to all 48 comments', f"Replies to all {_ncm} comments"),
 ]
 import os
 if os.environ.get('AUDIT_DUMP'):
